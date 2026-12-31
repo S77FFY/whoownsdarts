@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <!--
-  Who Owns Darts  v1.0.0
+  Who Owns Darts  v1.0.1
   Copyright (c) 2026 Ben Stiff @ Room46.uk. All rights reserved.
   This file, its design, its code and its compiled data may not be copied,
   modified, redistributed or rehosted without written permission from the author.
 -->
-<html lang="en-GB" data-build="WOD·Ben Stiff @ Room46.uk·1.0.0·2026-12-30·d4a7c1">
+<html lang="en-GB" data-build="WOD·Ben Stiff @ Room46.uk·1.0.1·2026-12-31·d4a7c2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="app-repo" content="whoownsdarts">
-<meta name="app-version" content="1.0.0">
+<meta name="app-version" content="1.0.1">
 <meta name="theme-color" content="#0b0b0a">
 <title>Who Owns Darts: world ranking, prize money and results</title>
 <meta name="description" content="Who owns darts? The PDC world ranking, career prize money, World Championship results and fixtures, and profiles of Luke Littler, Luke Humphries, Beau Greaves and more.">
@@ -433,15 +433,15 @@ body::before{content:none}
 'use strict';
 
 /* ======================= Build & ownership protection ======================= */
-const APP_VERSION = '1.0.0';
-const BUILD_TAG = 'WOD·Ben Stiff @ Room46.uk·1.0.0·2026-12-30·d4a7c1';
+const APP_VERSION = '1.0.1';
+const BUILD_TAG = 'WOD·Ben Stiff @ Room46.uk·1.0.1·2026-12-31·d4a7c2';
 const LOCK_HOST = '';   // e.g. 'whoownsdarts.com'  (empty = no lock)
 const HOME_URL  = '';   // e.g. 'https://whoownsdarts.com/'
 const CREDIT = '© 2026 Ben Stiff @ Room46.uk';
 document.documentElement.setAttribute('data-build', BUILD_TAG);
 
 /* ======================= Dates the figures were taken: change these when the lists below are updated ======================= */
-const D_ASOF = '30/12/26', D_CAREER = '25/12/26';
+const D_ASOF = '31/12/26', D_CAREER = '12/26';
 
 const r3 = n => (+n).toFixed(3).replace(/\.?0+$/, '');
 const hStripes = (cols) => cols.map((c, i) => `<rect y="${r3(20 / cols.length * i)}" width="30" height="${r3(20 / cols.length + .03)}" fill="${c}"/>`).join('');
@@ -550,6 +550,7 @@ const D_DAG = '<sup class="dag" aria-hidden="true">†</sup><span class="vh"> (p
 const dLink = (t, u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
 const D_SRC = {
   rank: ['Darts Rankings', 'https://www.dartsrankings.com/'],
+  pdc: ['PDC player profiles', 'https://www.pdc.tv/players'],
   career: ['Compound, from PDC player profiles', 'https://compound.ie/sport/darts/world-darts-championship-prize-money-2027/'],
   gms: ['GiveMeSport', 'https://www.givemesport.com/richest-darts-players-history-net-worth-ranked/'],
   wc: ['Wikipedia, 2027 PDC World Darts Championship', 'https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship'],
@@ -566,22 +567,22 @@ const D_SRC = {
 const dSrc = ks => ks.map(k => dLink(...D_SRC[k])).join(', ');
 // name, country, ranking money in £ (prize money in ranking events over the last 2 years)
 const D_RANK = [
-  ['Luke Littler', 'gb-eng', 2547500], ['Gian van Veen', 'nl', 1151250], ['Gerwyn Price', 'gb-wls', 999500], ['Luke Humphries', 'gb-eng', 994500],
-  ['Ross Smith', 'gb-eng', 727000], ['Jonny Clayton', 'gb-wls', 726750], ['James Wade', 'gb-eng', 678000], ['Martin Schindler', 'de', 643000],
-  ['Wessel Nijman', 'nl', 609250], ['Nathan Aspinall', 'gb-eng', 599000], ['Ryan Searle', 'gb-eng', 591000], ['Danny Noppert', 'nl', 587000],
-  ['Josh Rock', 'gb-nir', 584250], ['Stephen Bunting', 'gb-eng', 582750], ['Gary Anderson', 'gb-sct', 564500], ['Jermaine Wattimena', 'nl', 546000],
+  ['Luke Littler', 'gb-eng', 2547500], ['Gian van Veen', 'nl', 1151250], ['Luke Humphries', 'gb-eng', 1034500], ['Gerwyn Price', 'gb-wls', 999500],
+  ['Ross Smith', 'gb-eng', 767000], ['Jonny Clayton', 'gb-wls', 726750], ['James Wade', 'gb-eng', 678000], ['Martin Schindler', 'de', 643000],
+  ['Wessel Nijman', 'nl', 609250], ['Gary Anderson', 'gb-sct', 604500], ['Nathan Aspinall', 'gb-eng', 599000], ['Ryan Searle', 'gb-eng', 591000],
+  ['Danny Noppert', 'nl', 587000], ['Josh Rock', 'gb-nir', 584250], ['Stephen Bunting', 'gb-eng', 582750], ['Jermaine Wattimena', 'nl', 546000],
   ['Kevin Doets', 'nl', 526750], ['Michael van Gerwen', 'nl', 519500], ['Krzysztof Ratajski', 'pl', 512750], ['Luke Woodhouse', 'gb-eng', 508000],
-  ['Chris Dobey', 'gb-eng', 490000], ['Rob Cross', 'gb-eng', 479250], ['Damon Heta', 'au', 423750], ['Dirk van Duijvenbode', 'nl', 413750],
-  ['Andrew Gilding', 'gb-eng', 394500], ['Niels Zonneveld', 'nl', 393750], ['Ryan Joyce', 'gb-eng', 390250], ['Cameron Menzies', 'gb-sct', 390000],
+  ['Chris Dobey', 'gb-eng', 490000], ['Rob Cross', 'gb-eng', 479250], ['Andrew Gilding', 'gb-eng', 434500], ['Ryan Joyce', 'gb-eng', 430250],
+  ['Damon Heta', 'au', 423750], ['Dirk van Duijvenbode', 'nl', 413750], ['Niels Zonneveld', 'nl', 393750], ['Cameron Menzies', 'gb-sct', 390000],
   ['Niko Springer', 'de', 325750], ['Dave Chisnall', 'gb-eng', 325250], ['Daryl Gurney', 'gb-nir', 319500], ['William O’Connor', 'ie', 309000]
 ];
 // name, country, career prize money in £, true = a rounded press figure
 const D_CASH = [
-  ['Michael van Gerwen', 'nl', 12580215], ['Phil Taylor', 'gb-eng', 8500000, true], ['Peter Wright', 'gb-sct', 6500000, true], ['Gary Anderson', 'gb-sct', 5747028],
-  ['James Wade', 'gb-eng', 5100000, true], ['Luke Littler', 'gb-eng', 4925425], ['Gerwyn Price', 'gb-wls', 4700000, true], ['Luke Humphries', 'gb-eng', 4550975],
-  ['Michael Smith', 'gb-eng', 4300000, true], ['Raymond van Barneveld', 'nl', 3688136], ['Rob Cross', 'gb-eng', 3683950], ['Adrian Lewis', 'gb-eng', 3600000, true],
-  ['Dave Chisnall', 'gb-eng', 3259700], ['Jonny Clayton', 'gb-wls', 3100000, true], ['Simon Whitlock', 'au', 2700000, true], ['Stephen Bunting', 'gb-eng', 2669500],
-  ['Nathan Aspinall', 'gb-eng', 2600000, true], ['Daryl Gurney', 'gb-nir', 2433900]
+  ['Michael van Gerwen', 'nl', 12580215], ['Phil Taylor', 'gb-eng', 8500000, true], ['Peter Wright', 'gb-sct', 6105255], ['Gary Anderson', 'gb-sct', 5747028],
+  ['Gerwyn Price', 'gb-wls', 5745750], ['James Wade', 'gb-eng', 5548482], ['Luke Littler', 'gb-eng', 4925425], ['Luke Humphries', 'gb-eng', 4550975],
+  ['Michael Smith', 'gb-eng', 4420050], ['Raymond van Barneveld', 'nl', 3688136], ['Rob Cross', 'gb-eng', 3683950], ['Adrian Lewis', 'gb-eng', 3600000, true],
+  ['Jonny Clayton', 'gb-wls', 3474250], ['Dave Chisnall', 'gb-eng', 3259700], ['Nathan Aspinall', 'gb-eng', 2887675], ['Stephen Bunting', 'gb-eng', 2669500],
+  ['Simon Whitlock', 'au', 2476635], ['Daryl Gurney', 'gb-nir', 2433900]
 ];
 const D_CC = Object.assign({ 'Cor Dekker':'no', 'Ritchie Edhouse':'gb-eng', 'Scott Williams':'gb-eng', 'Justin Hood':'gb-eng', 'Alan Soutar':'gb-sct', 'Cam Crabtree':'gb-eng',
   'Man Lok Leung':'hk', 'Max Hopp':'de', 'Adam Gawlas':'cz', 'Callan Rydz':'gb-eng', 'Jack Drayton':'gb-eng', 'Archie Self':'gb-eng', 'Beau Greaves':'gb-eng',
@@ -606,8 +607,8 @@ const D_SAVED = [
   dm(109,'20261229','12:30','Cam Crabtree','Man Lok Leung',4,2), dm(110,'20261229','12:30','Max Hopp','Dave Chisnall',2,4), dm(111,'20261229','12:30','Stephen Bunting','Raymond van Barneveld',4,1),
   dm(112,'20261229','19:00','Michael van Gerwen','Ryan Joyce',2,4), dm(113,'20261229','19:00','Beau Greaves','Rob Cross',2,4), dm(114,'20261229','19:00','Luke Littler','Cor Dekker',4,1),
   dm(115,'20261230','12:30','Alan Soutar','Cam Crabtree',4,3), dm(116,'20261230','12:30','Andrew Gilding','Martin Schindler',4,3), dm(117,'20261230','12:30','Daryl Gurney','Gary Anderson',0,4),
-  dm(118,'20261230','19:00','Ross Smith','Stephen Bunting'), dm(119,'20261230','19:00','Luke Humphries','Jermaine Wattimena'), dm(120,'20261230','19:00','Ryan Joyce','Dave Chisnall'),
-  dm(121,'20270101','','Luke Littler','Rob Cross'), dm(122,'20270101',''), dm(123,'20270101',''), dm(124,'20270101',''),
+  dm(118,'20261230','19:00','Ross Smith','Stephen Bunting',4,2), dm(119,'20261230','19:00','Luke Humphries','Jermaine Wattimena',4,1), dm(120,'20261230','19:00','Ryan Joyce','Dave Chisnall',4,3),
+  dm(121,'20270101','12:30','Alan Soutar','Ryan Joyce'), dm(122,'20270101','12:30','Gary Anderson','Ross Smith'), dm(123,'20270101','19:00','Luke Humphries','Andrew Gilding'), dm(124,'20270101','19:00','Luke Littler','Rob Cross'),
   dm(125,'20270102','19:30'), dm(126,'20270102','19:30'), dm(127,'20270103','20:00')
 ];
 const dRound = m => m <= 64 ? 0 : m <= 96 ? 1 : m <= 112 ? 2 : m <= 120 ? 3 : m <= 124 ? 4 : m <= 126 ? 5 : 6;
@@ -628,14 +629,41 @@ const D_PLAYERS = [
   { id:'van-gerwen', n:'Michael van Gerwen', cc:'nl', nick:'Mighty Mike', born:'1989-04-25', c:['#1f8f3a','#0b1f12'], hand:'Right', card:'Since 2011', dart:'21.5g Winmau Signature', brand:'Winmau', walk:'“Seven Nation Army”, The White Stripes', career:12580215, pl:'League stage',
     t:[['Premier League','2013, 2016, 2017, 2018, 2019, 2022, 2023'],['Players Championship Finals','2013, 2015, 2016, 2017, 2019, 2020, 2022'],['World Grand Prix','2012, 2014, 2016, 2018, 2019, 2022'],['World Series Finals','2015, 2016, 2017, 2019, 2023, 2025'],['Masters','2015, 2016, 2017, 2018, 2019'],['European Championship','2014, 2015, 2016, 2017'],['World Championship','2014, 2017, 2019'],['World Matchplay','2015, 2016, 2022'],['UK Open','2015, 2016, 2020'],['Grand Slam','2015, 2016, 2017'],['Champions League','2019']], o:[['World Cup','2014, 2017, 2018']],
     pts:['Has won more prize money than anyone else.','Out of the world’s top 16 for the first time since 10/12, after losing to Ryan Joyce on 29/12/26.'], w:'Michael_van_Gerwen' },
-  { id:'clayton', n:'Jonny Clayton', cc:'gb-wls', nick:'The Ferret', born:'1974-10-04', c:['#b3122b','#0f7a3c'], hand:'Right', card:'Since 2015', dart:'22g Red Dragon Signature', brand:'Red Dragon', walk:'“Johnny B. Goode”, Chuck Berry', career:3100000, careerDag:true, pl:'Semi-final',
+  { id:'clayton', n:'Jonny Clayton', cc:'gb-wls', nick:'The Ferret', born:'1974-10-04', c:['#b3122b','#0f7a3c'], hand:'Right', card:'Since 2015', dart:'22g Red Dragon Signature', brand:'Red Dragon', walk:'“Johnny B. Goode”, Chuck Berry', career:3474250, pdc:'jonny-clayton', wc:'Out in round 1: lost 3–2 to Joe Hunt.', pl:'Semi-final',
     t:[['Masters','2021'],['Premier League','2021'],['World Grand Prix','2021'],['World Series Finals','2021']], pts:['Won all 4 of his majors in 2021.','2nd in the 2026 Premier League table with 34 points.'], w:'Jonny_Clayton' },
   { id:'bunting', n:'Stephen Bunting', cc:'gb-eng', nick:'The Bullet', born:'1985-04-09', c:['#14306b','#c9d3df'], hand:'Right', card:'Since 2014', dart:'23g Target Signature', brand:'Target', walk:'“Titanium”, David Guetta and Sia', career:2669500, pl:'League stage',
     t:[['Masters','2024']], o:[['BDO World Championship','2014'],['BDO World Masters','2012, 2013'],['Finder Masters','2012']], pts:[], w:'Stephen_Bunting' },
-  { id:'rock', n:'Josh Rock', cc:'gb-nir', nick:'Rocky', born:'2001-04-13', c:['#0c6b74','#ffffff'], hand:'Right', card:'Since 2022', dart:'24g Target Signature Gen 1', brand:'Target', walk:'“Welcome to the Party”, DJ Krissy', pl:'8th',
+  { id:'rock', n:'Josh Rock', cc:'gb-nir', nick:'Rocky', born:'2001-04-13', c:['#0c6b74','#ffffff'], hand:'Right', card:'Since 2022', dart:'24g Target Signature Gen 1', brand:'Target', walk:'“Welcome to the Party”, DJ Krissy', career:1378500, pdc:'josh-rock', wc:'Out in round 1: lost 3–1 to Adam Gawlas.', pl:'8th',
     t:[], o:[['World Cup (with Gurney)','2025']], pts:['Semi-finals at the 2025 World Matchplay, and at the UK Open in 2025 and 2026.'], w:'Josh_Rock' },
-  { id:'price', n:'Gerwyn Price', cc:'gb-wls', nick:'The Iceman', born:'1985-03-07', c:['#0b2545','#8fd6ff'], hand:'Right', card:'Since 2014', dart:'23g Red Dragon Signature', brand:'Red Dragon', walk:'“Ice Ice Baby”, Vanilla Ice', career:4700000, careerDag:true, pl:'Semi-final',
+  { id:'price', n:'Gerwyn Price', cc:'gb-wls', nick:'The Iceman', born:'1985-03-07', c:['#0b2545','#8fd6ff'], hand:'Right', card:'Since 2014', dart:'23g Red Dragon Signature', brand:'Red Dragon', walk:'“Ice Ice Baby”, Vanilla Ice', career:5745750, pdc:'gerwyn-price', wc:'Out in round 1: lost 3–2 to Raymond Smith.', pl:'Semi-final',
     t:[['Grand Slam','2018, 2019, 2021, 2026'],['World Series Finals','2020, 2022'],['World Championship','2021'],['World Grand Prix','2020']], pts:['Played professional rugby before darts.'], w:'Gerwyn_Price' },
+  { id:'ross-smith', grp:'r', n:'Ross Smith', cc:'gb-eng', nick:'Smudger', born:'1989-01-12', c:['#6d1f3c','#f2c14e'], hand:'Right', card:'Since 2018', dart:'22g Unicorn', brand:'Unicorn', walk:'“Go Your Own Way”, Fleetwood Mac', career:1739370, pdc:'ross-smith',
+    t:[['European Championship','2022, 2026'],['World Series Finals','2026']], o:[['European Tour','2 titles in 2026'],['Players Championships','8 titles']],
+    pts:['Won 2 of his 3 majors in 2026.','Reached his first World Championship quarter-final in 12/26.'], w:'Ross_Smith_(darts_player)' },
+  { id:'wade', grp:'r', n:'James Wade', cc:'gb-eng', nick:'The Machine', born:'1983-04-06', c:['#515b66','#ff3b30'], hand:'Left', card:'Since 2011', dart:'20g Unicorn Signature', brand:'Unicorn', walk:'“I’m Still Standing”, Elton John', career:5548482, pdc:'james-wade', wc:'Out in round 1: lost 3–0 to Beau Greaves.',
+    t:[['UK Open','2008, 2011, 2021'],['World Grand Prix','2007, 2010'],['World Matchplay','2007'],['Premier League','2009'],['Championship League','2010'],['Masters','2014'],['European Championship','2018'],['World Series Finals','2018']], o:[['European Tour','3 titles'],['Players Championships','20 titles']],
+    pts:['4th on the all-time list of PDC major winners, behind Phil Taylor, Michael van Gerwen and Luke Littler.','World Championship semi-finalist in 2009, 2012, 2013 and 2022.'], w:'James_Wade' },
+  { id:'schindler', grp:'r', n:'Martin Schindler', cc:'de', nick:'The Wall', born:'1996-08-16', c:['#a3161b','#ffce00'], hand:'Right', card:'Since 2017', dart:'23g BEAZD Signature', brand:'BEAZD', walk:'“In the End”, Linkin Park', career:1442000, pdc:'martin-schindler',
+    t:[['Players Championship Finals','2026']], o:[['European Tour','2 titles in 2024, 1 in 2025'],['Players Championships','1 title in 2025']],
+    pts:['First German to win a PDC major.','First German to reach the world’s top 16, in 2025.','Hit a 9-dart finish at the World Championship in 12/26.'], w:'Martin_Schindler' },
+  { id:'nijman', grp:'r', n:'Wessel Nijman', cc:'nl', nick:'', born:'2000-06-26', c:['#1565a9','#ff7a00'], hand:'Right', card:'Since 2024', dart:'Mission Signature', brand:'Mission', walk:'“Summer of ’69”, Bryan Adams', career:796900, pdc:'wessel-nijman',
+    t:[], o:[['Players Championships','9 titles'],['European Tour','2 titles in 2026']],
+    pts:['Won 8 ranking titles in 2026.'], w:'Wessel_Nijman' },
+  { id:'anderson', grp:'r', n:'Gary Anderson', cc:'gb-sct', nick:'The Flying Scotsman', born:'1970-12-22', c:['#0b3d91','#ffffff'], hand:'Right', card:'Since 2011', dart:'23g Unicorn Signature', brand:'Unicorn', walk:'“Jump Around”, House of Pain', career:5747028, pdc:'gary-anderson',
+    t:[['World Championship','2015, 2016'],['Premier League','2011, 2015'],['Players Championship Finals','2014'],['World Matchplay','2018'],['UK Open','2018'],['Champions League','2018']], o:[['World Cup (with Wright)','2019'],['International Darts League','2007'],['World Darts Trophy','2007'],['Finder Masters','2007, 2008']],
+    pts:['Beat Phil Taylor and Adrian Lewis in his 2 winning World Championship finals.','Also a World Championship finalist in 2011, 2017 and 2021.'], w:'Gary_Anderson_(darts_player)' },
+  { id:'aspinall', grp:'r', n:'Nathan Aspinall', cc:'gb-eng', nick:'The Asp', born:'1991-07-15', c:['#0a5c36','#b7e04b'], hand:'Right', card:'Since 2018', dart:'26g Target Signature Gen 1', brand:'Target', walk:'“Mr. Brightside”, The Killers', career:2887675, pdc:'nathan-aspinall', wc:'Out in round 2: lost 3–1 to Callan Rydz.',
+    t:[['UK Open','2019'],['World Matchplay','2023']], o:[['US Darts Masters','2019'],['European Tour','4 titles']],
+    pts:['World Championship semi-finalist in 2019 and 2020.','Runner-up at the 2025 Players Championship Finals.'], w:'Nathan_Aspinall' },
+  { id:'searle', grp:'r', n:'Ryan Searle', cc:'gb-eng', nick:'Heavy Metal', born:'1987-10-21', c:['#3a3a46','#ff7a1a'], hand:'Right', card:'Since 2017', dart:'32g Harrows Signature', brand:'Harrows', walk:'“Paranoid”, Black Sabbath', career:1605850, pdc:'ryan-searle',
+    t:[], o:[['Players Championships','8 titles']],
+    pts:['World Championship semi-finalist in 2026.','Runner-up at the 2021 Players Championship Finals.'], w:'Ryan_Searle_(darts_player)' },
+  { id:'noppert', grp:'r', n:'Danny Noppert', cc:'nl', nick:'The Freeze', born:'1990-12-31', c:['#9fd8f0','#0d3b66'], hand:'Right', card:'Since 2018', dart:'23g Winmau Signature', brand:'Winmau', walk:'“High Hopes”, Panic! at the Disco', career:1976250, pdc:'danny-noppert', wc:'Out in round 2: lost 3–1 to Justin Hood.',
+    t:[['UK Open','2022']], o:[['Finder Masters','2017'],['Players Championships','5 titles']],
+    pts:['Runner-up at the 2017 BDO World Championship.','Reached world number 6 in 2025.'], w:'Danny_Noppert' },
+  { id:'wattimena', grp:'r', n:'Jermaine Wattimena', cc:'nl', nick:'The Machine Gun', born:'1988-03-09', c:['#4b5a24','#ffb200'], hand:'Right', card:'Since 2015', dart:'22g Winmau Signature', brand:'Winmau', walk:'“Bella Ciao”, Gunz for Hire', career:1325250, pdc:'jermaine-wattimena',
+    t:[], o:[['Players Championships','2 titles in 2025, 1 in 2026']],
+    pts:['Runner-up at the 2024 European Championship.','Reached the last 16 of the World Championship for the first time in 12/26.'], w:'Jermaine_Wattimena' },
   { id:'greaves', grp:'w', n:'Beau Greaves', cc:'gb-eng', nick:'Beau ’n’ Arrow', born:'2004-01-09', c:['#0e7c86','#ff5fa2'], hand:'Right', card:'Since 2026', dart:'23g Target Signature Gen 1', brand:'Target', walk:'“Bitter Sweet Symphony”, The Verve', career:366125, rank:[55,161750],
     t:[], o:[['WDF World Championship','2022, 2023, 2024'],['Women’s World Matchplay','2023, 2024, 2026'],['World Masters (women)','2022, 2024']],
     pts:['First woman to win a PDC ranking title: Players Championship 11 in 04/26.','First woman to reach the last 16 of the PDC World Championship, in 12/26.','First woman to hit a 9-dart finish on the PDC Pro Tour.'], w:'Beau_Greaves' },
@@ -837,7 +865,7 @@ function dScores() {
   if (!all.length) html += '<p class="sc-empty">No PDC ranking matches in the last 7 days or the next 7.</p>';
   else if (!coming) html += '<p class="sc-empty">No PDC ranking matches in the next 7 days.</p>';
   if (nx) html += `<p class="d-next">Next ranking major: <b>${esc(nx.n)}</b>, ${esc(nx.when)}, ${esc(nx.at)}.</p>`;
-  if (all.length) html += `<p class="sc-note">All ${D_EVENT}, Alexandra Palace. Scores are in sets and times are UK. Results from Wikipedia${D_LIVE ? `, last checked ${esc(UK_DAY.format(new Date(D_LIVE.t)))} at ${esc(UK_HM.format(new Date(D_LIVE.t)))}` : `, saved at 17:45 on ${D_ASOF}`}.</p>`;
+  if (all.length) html += `<p class="sc-note">All ${D_EVENT}, Alexandra Palace. Scores are in sets and times are UK. Results from Wikipedia${D_LIVE ? `, last checked ${esc(UK_DAY.format(new Date(D_LIVE.t)))} at ${esc(UK_HM.format(new Date(D_LIVE.t)))}` : `, saved at 13:45 on ${D_ASOF}`}.</p>`;
   return html;
 }
 const dLine = (i, r, amt) => {
@@ -861,7 +889,7 @@ document.addEventListener('click', e => { if (e.target instanceof Element && e.t
 function footer(lead = '') {
   return `<footer class="foot">
     <details class="foot-more"><summary>Sources and notes</summary><div class="foot-body">${lead}
-    <p>World ranking: ${dSrc(['rank'])}, as of the morning of ${D_ASOF}, counting World Championship money won by then. Career prize money: ${dSrc(['career'])} on ${D_CAREER}, and ${dSrc(['gms'])} in 12/26 for figures marked †. Results and fixtures: ${dSrc(['wc', 'ld', 'ap'])}. Next majors: ${dSrc(['cal'])}.</p>
+    <p>World ranking: ${dSrc(['rank'])}, as of ${D_ASOF}, counting World Championship money won so far. Career prize money: ${dSrc(['pdc', 'career'])}, read between 25/12/26 and 31/12/26, and ${dSrc(['gms'])} for figures marked †. Money from this World Championship may not all be in the career totals yet. Results and fixtures: ${dSrc(['wc', 'ld', 'ap'])}. Next majors: ${dSrc(['cal'])}.</p>
     <p>Only PDC ranking tournaments are in the results and fixtures. The Premier League, World Series and MODUS Super Series don’t count towards the ranking, so they’re left out. All money is prize money before tax. This site isn’t connected to the PDC or any player. For the football version, see <a href="https://whoownsfootball.com/">Who Owns Football</a>.</p>
     </div></details>
     <canvas class="credit" data-left="${esc(CREDIT)}" data-right="v${APP_VERSION}" role="img" aria-label="${esc(CREDIT)}, version ${APP_VERSION}"></canvas>
@@ -878,11 +906,12 @@ function renderHome() {
     <p class="lede top">${esc(lede)}</p>
     <section class="card scores" id="d-scores" aria-labelledby="h-dsc">${dScores()}</section>
     <section class="card" id="money" aria-labelledby="h-money"><h2 id="h-money">Most money earned</h2>
-      <p class="note">Prize money won over a whole career, as of ${D_CAREER}.</p>
+      <p class="note">Prize money won over a whole career, as of ${D_CAREER}. Money from this World Championship may not all be counted yet.</p>
       <div class="d-cash">${D_CASH.map((r, i) => dLine(i + 1, r, gbpC(r[2]) + (r[3] ? D_DAG : ''))).join('')}</div>
-      <p class="note dag-note">† Press figure, not from the PDC. The press list misses some players, so the lower places may not be complete.</p></section>
+      <p class="note dag-note">† Press figure, not from the PDC. We only have totals for some players, so the lower places may not be complete.</p></section>
     <section class="card" id="players" aria-labelledby="h-players"><h2 id="h-players">Player profiles</h2>
       <h3 class="d-sub" style="margin-top:0">2026 Premier League players</h3><ul class="d-players">${cards('')}</ul>
+      <h3 class="d-sub">The rest of the top 16</h3><ul class="d-players">${cards('r')}</ul>
       <h3 class="d-sub">Beau Greaves and Fallon Sherrock</h3><ul class="d-players">${cards('w')}</ul>
       <h3 class="d-sub">Upcoming talent</h3><ul class="d-players">${cards('t')}</ul></section>
     ${footer()}
@@ -908,11 +937,11 @@ function renderPlayer(p) {
     : `<p class="note" style="margin-top:0">${esc(p.noRank || 'No PDC ranking at the moment.')}</p>`);
   const kit = box('', 'Darts and sponsor', kv([['Darts', p.dart ? esc(p.dart) : ''], ['Dart sponsor', esc(p.brand)], ['Walk-on song', p.walk ? esc(p.walk) : '']])
       + (p.deal ? `<p class="note">${dg(p.deal)}</p>${p.deal.includes('†') ? '<p class="note dag-note">† Reported in the press, not confirmed.</p>' : ''}` : ''));
-  const wins = box('', 'Titles', (majors ? `<p class="fig">${majors} <small>PDC major${majors > 1 ? 's' : ''}</small></p>` : p.grp ? '' : '<p class="note" style="margin:0 0 12px">No PDC singles major yet.</p>')
+  const wins = box('', 'Titles', (majors ? `<p class="fig">${majors} <small>PDC major${majors > 1 ? 's' : ''}</small></p>` : p.grp && p.grp !== 'r' ? '' : '<p class="note" style="margin:0 0 12px">No PDC singles major yet.</p>')
       + kv(p.t.concat(p.o || []).map(x => [esc(x[0]), esc(x[1])]).concat(p.pl ? [['2026 Premier League', esc(p.pl)]] : [])));
   const pts = p.pts.length ? box('d-wide', 'Worth knowing', `<ul class="d-points">${p.pts.map(x => `<li>${dg(x)}</li>`).join('')}</ul>${p.pts.some(x => x.includes('†')) ? '<p class="note dag-note">† From 1 source, not confirmed by the PDC.</p>' : ''}`) : '';
   const run = p.id === 'walker' ? '' : `<section class="box d-wide" id="d-wc" data-id="${p.id}">${dRun(p)}</section>`;
-  const src = `<p class="sources">Sources. ${p.w ? dLink('Wikipedia, ' + p.n, 'https://en.wikipedia.org/wiki/' + p.w) + ', checked 12/26' : dSrc(p.src)}${p.pl ? '; ' + dSrc(['pl']) : ''}.</p>`;
+  const src = `<p class="sources">Sources. ${p.w ? dLink('Wikipedia, ' + p.n, 'https://en.wikipedia.org/wiki/' + p.w) + (p.pdc ? ', ' + dLink('PDC, ' + p.n, 'https://www.pdc.tv/players/' + p.pdc) : '') + ', checked 12/26' : dSrc(p.src)}${p.pl ? '; ' + dSrc(['pl']) : ''}.</p>`;
   $('#main').innerHTML = `<article class="club dart" style="--c1:${p.c[0]};--c2:${p.c[1]};--on1:${onOf(p.c[0])};--cp:${p.c[0]};--onp:${onOf(p.c[0])}" aria-labelledby="club-name">
     <canvas class="credit-top" data-center="${esc(CREDIT)}" aria-hidden="true"></canvas>
     <a class="back" href="#/">All players</a>
