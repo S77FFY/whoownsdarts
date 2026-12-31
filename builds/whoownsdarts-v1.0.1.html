@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<!--
+  Who Owns Darts  v1.0.1
+  Copyright (c) 2026 Ben Stiff @ Room46.uk. All rights reserved.
+  This file, its design, its code and its compiled data may not be copied,
+  modified, redistributed or rehosted without written permission from the author.
+-->
+<html lang="en-GB" data-build="WOD·Ben Stiff @ Room46.uk·1.0.1·2026-12-31·d4a7c2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="app-repo" content="whoownsdarts">
+<meta name="app-version" content="1.0.1">
+<meta name="theme-color" content="#0b0b0a">
+<title>Who Owns Darts: world ranking, prize money and results</title>
+<meta name="description" content="Who owns darts? The PDC world ranking, career prize money, World Championship results and fixtures, and profiles of Luke Littler, Luke Humphries, Beau Greaves and more.">
+<link rel="canonical" href="https://whoownsdarts.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Who Owns Darts">
+<meta property="og:title" content="Who Owns Darts">
+<meta property="og:description" content="Pick a player and follow the money: the world ranking, career prize money, results and fixtures.">
+<meta property="og:url" content="https://whoownsdarts.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23c8102e'/%3E%3Cg transform='translate(8 10) scale(.82)'%3E%3Cpath d='M43.2 7A43.5 43.5 0 0 1 56.8 7L51.3 42.1A8 8 0 0 0 48.7 42.1ZM93 56.8A43.5 43.5 0 0 1 88.8 69.7L57.1 53.6A8 8 0 0 0 57.9 51.3ZM80.8 80.8A43.5 43.5 0 0 1 69.7 88.8L53.6 57.1A8 8 0 0 0 55.7 55.7ZM56.8 93A43.5 43.5 0 0 1 43.2 93L48.7 57.9A8 8 0 0 0 51.3 57.9ZM30.3 88.8A43.5 43.5 0 0 1 19.2 80.8L44.3 55.7A8 8 0 0 0 46.4 57.1ZM11.2 69.7A43.5 43.5 0 0 1 7 56.8L42.1 51.3A8 8 0 0 0 42.9 53.6ZM7 43.2A43.5 43.5 0 0 1 11.2 30.3L42.9 46.4A8 8 0 0 0 42.1 48.7ZM19.2 19.2A43.5 43.5 0 0 1 30.3 11.2L46.4 42.9A8 8 0 0 0 44.3 44.3Z' fill='%2306140d'/%3E%3Cpath d='M93 43.2A43.5 43.5 0 0 1 93 56.8L57.9 51.3A8 8 0 0 0 57.9 48.7ZM88.8 69.7A43.5 43.5 0 0 1 80.8 80.8L55.7 55.7A8 8 0 0 0 57.1 53.6ZM69.7 88.8A43.5 43.5 0 0 1 56.8 93L51.3 57.9A8 8 0 0 0 53.6 57.1ZM43.2 93A43.5 43.5 0 0 1 30.3 88.8L46.4 57.1A8 8 0 0 0 48.7 57.9ZM19.2 80.8A43.5 43.5 0 0 1 11.2 69.7L42.9 53.6A8 8 0 0 0 44.3 55.7ZM7 56.8A43.5 43.5 0 0 1 7 43.2L42.1 48.7A8 8 0 0 0 42.1 51.3ZM11.2 30.3A43.5 43.5 0 0 1 19.2 19.2L44.3 44.3A8 8 0 0 0 42.9 46.4ZM30.3 11.2A43.5 43.5 0 0 1 43.2 7L48.7 42.1A8 8 0 0 0 46.4 42.9Z' fill='%23f4f1e3'/%3E%3Cpath d='M43.2 7A43.5 43.5 0 0 1 56.8 7L55.9 13A37.5 37.5 0 0 0 44.1 13ZM45.8 23.3A27 27 0 0 1 54.2 23.3L53.4 28.3A22 22 0 0 0 46.6 28.3ZM93 56.8A43.5 43.5 0 0 1 88.8 69.7L83.4 67A37.5 37.5 0 0 0 87 55.9ZM76.7 54.2A27 27 0 0 1 74.1 62.3L69.6 60A22 22 0 0 0 71.7 53.4ZM80.8 80.8A43.5 43.5 0 0 1 69.7 88.8L67 83.4A37.5 37.5 0 0 0 76.5 76.5ZM69.1 69.1A27 27 0 0 1 62.3 74.1L60 69.6A22 22 0 0 0 65.6 65.6ZM56.8 93A43.5 43.5 0 0 1 43.2 93L44.1 87A37.5 37.5 0 0 0 55.9 87ZM54.2 76.7A27 27 0 0 1 45.8 76.7L46.6 71.7A22 22 0 0 0 53.4 71.7ZM30.3 88.8A43.5 43.5 0 0 1 19.2 80.8L23.5 76.5A37.5 37.5 0 0 0 33 83.4ZM37.7 74.1A27 27 0 0 1 30.9 69.1L34.4 65.6A22 22 0 0 0 40 69.6ZM11.2 69.7A43.5 43.5 0 0 1 7 56.8L13 55.9A37.5 37.5 0 0 0 16.6 67ZM25.9 62.3A27 27 0 0 1 23.3 54.2L28.3 53.4A22 22 0 0 0 30.4 60ZM7 43.2A43.5 43.5 0 0 1 11.2 30.3L16.6 33A37.5 37.5 0 0 0 13 44.1ZM23.3 45.8A27 27 0 0 1 25.9 37.7L30.4 40A22 22 0 0 0 28.3 46.6ZM19.2 19.2A43.5 43.5 0 0 1 30.3 11.2L33 16.6A37.5 37.5 0 0 0 23.5 23.5ZM30.9 30.9A27 27 0 0 1 37.7 25.9L40 30.4A22 22 0 0 0 34.4 34.4Z' fill='%23e0202f'/%3E%3Cpath d='M93 43.2A43.5 43.5 0 0 1 93 56.8L87 55.9A37.5 37.5 0 0 0 87 44.1ZM76.7 45.8A27 27 0 0 1 76.7 54.2L71.7 53.4A22 22 0 0 0 71.7 46.6ZM88.8 69.7A43.5 43.5 0 0 1 80.8 80.8L76.5 76.5A37.5 37.5 0 0 0 83.4 67ZM74.1 62.3A27 27 0 0 1 69.1 69.1L65.6 65.6A22 22 0 0 0 69.6 60ZM69.7 88.8A43.5 43.5 0 0 1 56.8 93L55.9 87A37.5 37.5 0 0 0 67 83.4ZM62.3 74.1A27 27 0 0 1 54.2 76.7L53.4 71.7A22 22 0 0 0 60 69.6ZM43.2 93A43.5 43.5 0 0 1 30.3 88.8L33 83.4A37.5 37.5 0 0 0 44.1 87ZM45.8 76.7A27 27 0 0 1 37.7 74.1L40 69.6A22 22 0 0 0 46.6 71.7ZM19.2 80.8A43.5 43.5 0 0 1 11.2 69.7L16.6 67A37.5 37.5 0 0 0 23.5 76.5ZM30.9 69.1A27 27 0 0 1 25.9 62.3L30.4 60A22 22 0 0 0 34.4 65.6ZM7 56.8A43.5 43.5 0 0 1 7 43.2L13 44.1A37.5 37.5 0 0 0 13 55.9ZM23.3 54.2A27 27 0 0 1 23.3 45.8L28.3 46.6A22 22 0 0 0 28.3 53.4ZM11.2 30.3A43.5 43.5 0 0 1 19.2 19.2L23.5 23.5A37.5 37.5 0 0 0 16.6 33ZM25.9 37.7A27 27 0 0 1 30.9 30.9L34.4 34.4A22 22 0 0 0 30.4 40ZM30.3 11.2A43.5 43.5 0 0 1 43.2 7L44.1 13A37.5 37.5 0 0 0 33 16.6ZM37.7 25.9A27 27 0 0 1 45.8 23.3L46.6 28.3A22 22 0 0 0 40 30.4Z' fill='%230b9a4a'/%3E%3Cpath d='M50 50L93 43.2A43.5 43.5 0 1 1 56.8 7Z' fill='none' stroke='%23fff' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='50' cy='50' r='8.5' fill='%230b9a4a'/%3E%3Ccircle cx='50' cy='50' r='4' fill='%23e0202f'/%3E%3Cpath d='M62 38L61.8 2.1A43.5 43.5 0 0 1 97.9 38.2Z' fill='%23ffe01b'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAQAElEQVR4AexdBVxUSxffLpbulg4FFbC7FbsDEwPjmVjPpz712d2BBXbie3YnJgpKqHR3wy7bu9/gxbt3795ddnER/MTfMJ45c+ZM3P+dORN3lvBGz7PRNbYAZgsQcI3/GltAQQs0gkNBwzSycbhGcDSiQGELNIJDYdM0RjSCoxEDClugERwKm6YxohEctcDA75KkERy/y5OuRT0bwVGLRvtdkjSC43d50rWoZyM4atFov0uSRnD8Lk+6FvVsBEctGu13SdIIjt/lSdeinhoFRy3yb0zSgFugERwN+OHUd9EawVHfT6AB598Ijgb8cOq7aI3gqO8n0IDzbwRHA3449V20RnDU/gkY9ec2O1Nqs4il35VH1BbXXlFDTdkIjto/GTwRp9VMZD6R57yb5fO82ONiaZPlLIPePLKhSA2lDVi0ERwaejh4PMNFZDqG57SV5fWotGlIqfEgLp4q0ZD2+lHTCI46aXdmc5H9Orb3w5Imy1gMF2Gd5FH3Sn8vcFCszXW7tjUY3Mtk4jDzuZOsV85tsm2FY9Aml4v73f4Ncj672+HIRrudK23WLbJYONVwaB+tFu4EOq3WT4GoLTEdy/O4WNbsfKnJCA6B8YvZJf/n4GA0dTIaM9BmfaDb9aM+qWEto+66XjviFLzdbs/fVQgInGY6bbThSF+93p10urTR9+1mNKq/yZSRVbhZPc/xxNZmT863yn7rFfcYQEfft2utUaLlJrJbWen9oMRuFUvLXVBrPT854f8hOJitPEGXAJ5rm5JPHmFXHA6tN58zUadTa6Kudu0al2xiCKDjfHaPVsumtdMApSJo4UyG85qdK/e8XGo6lkNs8BOc/xNw4GlU8GY7HFzvnfSs6f3TFoHTwIiA0/Q/urMdUqWYh0cGVafpTqImS9m2gewGPq/55cHBaOZst+dvn6Rn4M02GjuQZKCn+kMCkuLyCmF6Jj/6M+9dhOBrgjAzW1xSCviYTlhajuSL+ciQmjQebzyE3/zfUtMxHBy+gU5qGi44amxsAIWmD854vLgMrEsCg65EvlLIiyhIePv+ScmmXflT/sgZODarc/+M5p3S7FoAP6vLgJxB43JH+2f3G5nVyTfDqyvgp7u3zeoxuGT9DmFahpjLhZRz4lMgQlM+URvXZHlls3NlDNeGOKP59cBBtbUEtqRPygswiDB9PBQ9pxc50avfBY+8t7bZhakmJ4d1/nfB9mfHyoNCOE/D+DFfhBlZoM9QlBbwJRyuMDmNoK1FsrUm0KonLLyUDBClcQfMVY9zpWDSS2Q2rOnMrwQOsrGBw8F/WkTcBLMJop6O/EOqEHBCk19Me7LdInhkv5vLd366fCf9XWpFLiSZpUeECNV9sqM9LMz5kgjTmicIeDDpBaOMYR+e5pXXVuOvAQ4walitmAMmokZjB+EIGGUOibs35M5q8+AREx9tvpD4pFxQKd8gSXiWPFM5h+wgtUA5ccnKhX88lmwkcdzCslvDwhEahBWC0dA/XklNasDjgUkBegvLJTPAlASlOYtduCY8xPrU6DnP9z7M/ICKRQXZIl4aQ735BcnOFlbCSUiF6TolTIbwXPZWEGj1j48GDQ7dHh08w66AyQjZ1Aj1PF7mxkx4uMnt/JTtHy+V8FTtEuLNGSg9SoIkGys8lQILcOLrvOeA89LrKHA7XkYxqecNvAYKDtBJOARtcr1ykO7uCDcZRPDiEkffXNXnxrJrKWFiiXoWXLaNLqSkQCz8KOI8F7JvCVgXBOXH+CX7eSVn+GX/CsofCtlvRZx0ER9pcIBUnPif1HOAvIBjNhW5ny6n29fnLKYhgoNqb+Px9ILRSF/QRkgnys0vXLwqt+8I+4tvkPwaaS0StYup+9Jmg5q6terJTndmJXeoTB/FyZnGzVvIy1/NK9zKL9krKFnHL1rKK5zNzZvAyenJydxpJWPzcr7WpUGKVQeqqdg9pFzbW43ldiw1tec1OHAYDOrp8fwS3UU6TQCVAxPL0t2HsroOZF+9AYKTw/LNiUxAKHFGVO0B1l7/tBz1oNeKxGG7L3WdH9i0v1eLNukSVd9FV2cXWD8/I0fCr4eHRNKWuB4qN+hVP1OYBgQOPJnUZPtfTiE7iFqIFS2xmH31emZn37I9RyS86jai4fDDnhbCTw5J0IjkkU3ahnYLjB2y/Xj7gBnOPTwNbAn46mrqOdoghZXTLk5OsACmwVHr5XNYrSoEgYIDUxj9HtV1VyWJpmSqW01T6mqtB6xbuN8ONp06CqlBXFyS5xdQuHi1uLAYyQe0/4tCVOfRXN9ms/fYmMHb97eZ0sHEGcjIO4qhniFdVZsU2XNgzmMlP7J8Ll84xRyAbccNLKbnz+66GgQ4KFbmzR6fQy13ct++z+ozgvsmHLPRQOcx5ElV56FPYUx16vakz+r7vf+a4thVm0zDlIeZPZ1V2lk1NjLS19OHU/20eSycI4og0HDOeyp+8vyl/sFBd3Vo9uQczc5a2hxicdm+oLyx08WFRVKmHOX7PGeX9cCvQ3dt9BrjrmcpF4/NaOnogB0hy0V2GyCGk6DhXRWgU11H1pe47K8gaqk3QVM3F6R8PYNDp6NPswdnyEYGcJkk7Mq8SbNLdx7ESRSuAnHF4l28ooHszOQTj+GEKhIudvaqSDo7Sg0OIM+Jq39wgGIwnEVO21l4ksKWATIadPUJDr1+XV1CDxOYUiNAVFScM3Q8N0zZTPWFsLI3J+OQoEyAx+18crfsc5JazWHr2EQVeTdnV1hMxKoUyhk9cOxPJnTbCZosY/+cTOsNHHp9uzif2UUgk+F6CtIycgb7CRIULkRmiQWzOTlTubm5EunS4c5te2ANiglpjJGDSuBwcZKatJzYeGn6BkCZjOSZ+WFsHmm8aPUDDi2vZmDKikdsofGiYnMH+4mychTV8BCvpE9lxkMRByWw7/nD4o9fUUwlQaa9lZJYOAppczQEgwMuGETYBHJ+wuS2HsBBc7R1DT1EoEj7jOLXb3NHThGXyZyzgloB+GUS0YjKrF2CEkUzx2079wIx1V03e2mvgJmKQqHYWEkN5AZicCCLCia3DutYJL26NU5/NjjIZsZu14+RdKUr08+yPnWN25dKwp7EZ4gFQyuzosTKloCOvHyqVufRysER2dDytLurG5LZAHsOUDyiFs52Ud0aHz8VHMD2BMigmJuAukHuc3HqyPtrkwUlcxe7Z8qtUHwScQEyMlVY8N64bRekUBW/qZ2DcjEXR5muhVP3JzmUl0dRrNEgvk5r7JdKURK1+D8PHGB13PXSQbqT1B7MYOX3v/1XpbCqV0gWls5d2iyPKi38fSF7HCe7HKdSz3nizYu8t1HSxEope0fpER5MQaTBIebxeamZmGJinnqnQzCV/CCzyZ+sujsZ9PPAYbNukXa7lnBblPJYvjf/LOBIj3rHC0v+WOoB4eMIv+QPbp5aL8WKTVtg5coJMwcpQDElkVMVbmIapgxgivn1Dw66ndhsLAcUpi7cTwKHdntvs5l+cAW4Qv7gO6tSvp/uhPmfRcWBS5vvIXF38EtgporEtejInLAaDoMBVYkVebeo2QvJ+pupRkeophdp5g/pVhFatvFM+zCGzXW65UmaWTcX6RI75pYb0NNwnNVsTt1YprifAQ6itpbjcZnXOvDV4Q8F2IsHQzy6Lr8a4mwotUtUfwwrt+/EFI4vzzmV+HzW62MtbizrcHv1kqiLHhYGw8g63chaLUl0GyKFia86e2xCILkSqR0oTH3EuWJufINYG8WsF8SsO8v0Z4Cjyfa/KGbGUE2Afzf9XUjcPUDIu0kOnWe69NJqYvno0tla4AN0HplP38Fq87lle77caXtrZac7a5Z8OBuaHp5TWT2KJVppwWIooup0ILEKKxCf0+DBAcoJLFOtpqqeUwHyKro6B4den85Go/rDpcmrLJn2ZAccRBKdTd3AnjvEgfBhp28IBVX3l27dLpSIbmVG+j3f3/z68o1R/6awCuSTZ9kq/DCOLGuRNMx5rHyN6sIyrVtwEOg0+/1rkTWZ+GhTKR/jPDDYVj3ZYSZ8KgckAfh4duGsuvgwTEobemGV/8vDD3OilZwwzbOQbuiAvJAOfXS0oc5jkWUGNLOZiKnpzqNuwWG5NAC547ov+trL3FhQE5Qzpumc7TSXSUYvdDAdbVTHhwuBco1u+TfNuPP1BJR++WCmvnTgQMUiew5eela9nA5EFUnFoOnI6s82VZSvUawOwUGxMjObMwEuAVjvWv0uGA7CBI1IvtRlvgVDH+YgCVXwwcDhV1AM/qVbNiVWrZNM+cxxE0lXYJHaYDqZgNF7QbHInoPTMHbqoYLV6Ov34pN0VVoWqlEVJFCH4LBdvxi56RrwbJdAjGE0rW050l1P2WaYcnz0ITIeMKwnU/SIeOmqw8grNezj65AZVyjcB0L2f4KKc/yyIH7pfl5JCL/0Kr+c4OwANQ3wuQ3gjA8ohoqOSMeZDNNk50FQMWN1xbS8mxkM7gWnAjOUyEKMo/2e+jaT7DvDYooITHwALKyhGu2jmxkTSKiEo5P4zQXozsOQyhxo7bXJa+yzvqs/D90RZmowh5u3hFewhl+0nV+8V1CygV+8W49A1pJOZDiYBgcqs4YUNBkFlps1dhSorsBht2sVstEwBxQCHr+3zWQ8HjxlpCw2DeHDSqd6lkHB4YNoZuPIOtjSONyk89VYBKbMGLt2od0WxQ7Zfqx9gL9TV1fdqjOF3naO8mmRa6Mgtt6PjoIyqOWo5mLd9motLCtTXyfgMBozUMtDepLqYuLTzyUYi9CzXXq7fXtOygqIiAP4CDt31lZXXw9HOEc370JiICLRZJ9MwUS25YG2/rGDt+1pPbmDiQseh0cKudtjnBdUa8tNDN5SpMaGQWvQLK0TcFgumwk3lFgs2vLhHByECUuGweJmA+CgioSOm93VkMNrLK09ieipDVJDjrjqzFhUyOvh1q1oRAoyCqYxt9+QW24iVqWwuHrRDE6FJCQNYG8FWR6I1uskoJhJT8pBzNr5mgeHTufWtCZSA7PywrWda9+NSWfQCRRkEXf4jKcreGxIMRTNFvKmZIXunuf+WVumG4DFeBLxAV5Jr8qqM2PhmWlf/3sAR6EIEweM7TfksFIZpcYBM5TyegziSTjTUZoxSzUPDrOZ4+GmkUgkZYdP2nFwq84kXN6RMiZTC4LIAGuvbuZNYTEVCZFYPCns4Ney7CwRa8EC5wSp4VitIE8sHMbJ2iMo4VczcAt275aIsWd32g4236Wk/yN7Dk7iT/1yWlqIH6YMusEN8EO6NAwOioWJXl/p7IP34rUwIwsqYBVETsVf2pkyOldnvcdwiKmWvzzi/Iu86rcZ4GP+Ird4ptQyjxJxh3IyE8Qy5hjoPGKv3sXMhUAle1vK4INCoVhbSvu8X26qAleTaivWyD6thsFhPmciHi/t8MtPoq0N+0qc4+E34/uN+3j+pkSIsewB1xBF7P9y71TSyN8XZgAAEABJREFUcyQzTVQ+f4Fbyjer9I6QNZaTXYh1I8Oc3TslIuwxuLXskbCmbu5I/b/WIgey5HgCTrulzEuCjFWd1iQ4wE6K8YRhcN6C9EzO0zA4CBNnBGWROZndVy7t22NgzOXbOAVPDpYHxMfi1H+iQgGBcuniinmL3A5JWPO5+YoaIzo3+9OlO6iEUNBD9jCpq5MLxId8zi+1PAqVGfaZHmq8eHAqFKFJcOj370bUlhoCrJDzqMxA8J2Qk/j9TCjo8zsvXzyg56Av1+7hFFgGIAkwXOa/CwEEpuvr3PaPc0fNmMpuJ56/fzdm5+FkL3NeEGmNVp0OTK8eEDHzbeBMbc+GBg7fbnCTgYfB+naXBsyBiLOCMoiA/VfpKR0WLxzaa0j89YeYEAlOegaMUFgeSfQy91jtOUy/mdPLs2eU4AN0HhHnqy72QKYFtJXshAVpjf66YwqoF3BazYQ//oMemus5CAT9vl1AsSDHexch/x1KoVh4X1QJCaD8Z6mJbRfOG953eMKtp8ivZIt4rI1R/6KEoSBYQDvafgYeX2Xi1IiPOXt3i+VuX9GXnbC4Ir9y+xXO+EDtgOkTaDgt5x/tPDQGDt2ubYHNARe08s5DmIaJC4IKbMvwu8STpLg282aP7jci+V61sbL209VyAcYBWrDLD/Zy6STp2gmED0P6NwP1u0L4//ii/Pfnr8NBiKCYGMDyBALB2dEJ4gP/lzgABsqpxP34fR4aA4c+ckyRSNhY4DgvRI8pmHV7kPDFZ/aMCQPHhF0LvZjyClNmd+uJJnRdVBTAx5vTp+HnjYqdd2CffOfR1an6+yUHO3si4nSgKkdHG+byOVzrH7dJNQeO/lKDgx8ZJZa7WuOegFWANdWEK4Mibn2Oyli57+jx/F4cA7zstkhHE9ee5h4oeSho2NJNET5A5/Hm1FVIDPa9v09YkGMKiOWocLGkoIj4toUh5N61MQhvr/++o/77Tnofuuh/6KYf0UMvopdeZF+9SF+9j8AN1P00WO/TUN2o4brRo3SiR+tGj9GN8dOJnaATO0nn8xSdz1O1v0zT/jJD++ss7a+zteP+YMbN145fyIxfxExYrJW4jJm4nJm4QitpFTN5tVbyGq2UdYyU9YzUjYzUzYy0bVUufScjfTc9Yw89Yz898yC9/L20WwU1qoXTDDhojrbII8SYY8pdEVut8hniiT2IjPZ5gt27ooOP5/lWGhDA/B2HI+EJO1tJF2HldSrBx+yD+8RcmdVDVwd7SANyqgI46u7HSnh4cSVBxCKIKojCMoKwhACgIygg8nOJ/GwiD7gMEjeNyE0hcZJIlfHkyjhS5VcSO5bMiiazPpErIskVHyjgcZa/o5S9ppS9opSGUUufUUqeUEseU4sf0oruUYvuUotu0wpvUAuu0wr+peWH0vOv0PMu0fMu0HPPVrmcU/ScYEb2SUb2MUZWECP/irLtJ1DHGh2hRglVBJhezZBinJdvkUGIfitSb8F/PEkH7OlDaX3yBNt2R58Jyh1UaRzg3MOWKT3LDgmgfEX4SC8rCQu+jBS2+T6bRU5VeKmZEr6idRNk6v9zWjPg0Gop3SgRc7mCrwmoZssUCwoRl2qgYuWDRBzOj4I+q9G8QPDPrkjexjsF76Lkk6A4ivAxL+igqFIKU+PvExYkODi/+FQF1RS1DmoGHMieQxD7FTkXhUoWoWa30YekpfftQyMoOezfFbIOfXjtMnbM8gmzCz9gnFWGJQEB4UOPSgc07EDn8Sz4Ehxk2lmCcQoE3ZxdgQ85jgoGByT5/+1rBhxantKW5X2KkW+y92qCYxwJ3W1AOs8Kqu/wCHr11HnUyFWT5xZ/ioOiMP0qfIQEo/Dxx5EDUOeRyS46mvTUdFwLhn8LvxdbAp7tWv/hzMvcGPYv0nMQtbWY3h5GYwdaLg0ASwmYLfAjTA2Ag+HhgqdR4ULwP8XCNEyoBQ49HKE1SeZ1h/QkivkfZKePB148chw2dN3URaXR6IEMSgJ8k1Yeb06e1KNLFeawyjec2tf/4RbvmytWRV7Kb6olcNR+lBlxNv7h5ojzfW4s6+744URvnRImHiRvOA7seOt0aWM6fUyTbSvc/jvq9fmBT/qrpg/POBxcb/XnbNdrR0CUZkurAXAwEQYHKJx8z1EqFiZK1LDvWnz7wgCoQrlTfOxlkt1P79oPGbxl1uLyL9jftZq08XxzIliPRpMQcHgvU9JCnwP6ie+LFF4+VkwXn+2pM+5P8z1D9Ap0Cahi/Jwg3dVBv393i8BpDkc2NntyvlXmm5axD9z+DWqy9U/TaaN1OrcmI645gYpkMmEoRGjK10DNaU7SI1VCsajXRC3/he7LJ9hv7WEc4kJ9oSd5JVHvsKW3giOAd4XKJsNb7t9uMqD/9jnLKuJS5FvHpLXHm+AQHRsDSt8mBGPsVVRUKj6ZcL09856PFoqv8SBRh8n08TAeN8j67/nOZ/c0D7/euuCD5+tQ5zO7rFfONRrVX6uFO0FL2vMpKgDV3lZRVO34GgAH2cQIzju7sihdVPGWXnbDmhfShrJ1uNHM2VbxBydFHDkaGrhi0/Axw5t7m2hpw/KYhBeBhsOhY8B8p1SFi1w23r1h69t/74JVrORMlIoyV2PiNE8xU72loZN9dM93reESflRGyoMUS1Pdbu3MAsY12f6X241jXl8f+aS9bPrgjP2BfywW+Ov7dgWLRngSSbkSzFiiFp2oW0PbYiZUxNQIOAxh7RmsfJiGCTNj8yY9O3SdPT5g6+qjoae/Rr3Nefk8NuT0vb/X7x03xb9tJ1djU1gYTGI9sYaVT+qYtGtuXG3Sq/f+BavZKdUQ4Yj4k57uYxOU7+3ApZAhjvfVfeMqNapk4moK0N0cDQb3slwywzFoU7OnF1plvWkZc9819LDt5mWmU0fpdGxFlvudoZpUVsWnVeQ9yPiwN/raqbj7VeHvf8grtb7zav+/BsCBXBvNZhfJl8WQin7zqGZG5h29W00cNv6fJdvPHnn15kl+5LuEK1efb96+3X/SsQ5Gd61IxQTpEUCgM1Kk3tgkxuFW37hi16vP4SXrKtOyN0RdS6qsuisdqFLXSQj4bSMN2LQa7FPw1jJbeRr7DbFZu9D53N7mH260KYzwfHXVKXi71Yo5hiN9tZq7ERg1jw5yxZOIxQKhgMPnlU96tLnt1T8MTwxpesF/6N3VK94c2/HxMlK+wYEDif1sNsYDMKTV3NeRdJhg2tlspK+Vf/+DXemBE007LbfqvdJlxsKma8bZHW9vRHCw0qGq/foKJZIVoResRg88Fod9EbZnFm/T9eJbh3Jf7cg+fKFw7HsWSSgDSqjpS7WJZ7vJ1IJiba7bvb3ZLD+7nSvdbx73in/ikxrW9P5p+/1rzedN1u/XhWZvg0Ps5EF6avQlAAkinlDA5nNLuZWFlRU57PIsDiuPxykS8MqfZX2MKU7hiaTWfU6lzNvYwMBBJJL0pbujmSwMcBhQ0T2HkjYq5FavZACZLDHrJb30chP+zq7UJVeOpcZGZD1+9OnYyRvLV20b6Te2ZRtr7eoP4ICwEgdmKBK5157OFy99UHo2pGBQDKdJiUiXJ+mUzFt5v+xicL5Lnsz+C6T5Vkc946XTHY9u9nj2bXSIuut69ZDtxqUmU0Zqd/AhG0uvb4fka/TFEjF4l0RCroBfweOUcNj57IrsyopsDrsABAV8FoiSyC4ry7dkpZBXirjSAkx3a8xXdYEfHVZIshZQHqdEPm/5KsnLwJwiBb/mZwS6Hzyebmtu3a1Nh+ljp27+68CVk58+vsp99+rL2QsP1m06NGn6zI7dmptZwapgguwmtYpg5rj37EnhbILsfi+Idc0X7gwtJsv1HyyyOHNyZ8MR/RietRkd+GLhp6Kky0nP/nl/euK30UHn2MD+N5aB7oHPLRMK2GIRH1fTrrX8AA0KXMaTTuKI2mq8hyCtckdQHl1zLF7mlRRjVc+QokaJMcGhTaaRCcBUxSgOxVDPtK2nt9/g0asXbgw58OTl/YKoiKRr117u2H165rxlvX07ujpLTNBzV5tiwR8vpF0USi/oSGa8woiNKlS4NILSUD068KWjw/IXezuEzpvyeOuWyAuhyS9iiqvm28UK3gSUNjiI+ZqJkG1O/OEHCmeG++EL4/CypcEYrnE4XQr62SAKgCaL+BVoFg5nQNGWZyriELVo+p4ubkN6918yc9mh7RvP7JOX7JLIpSiduPT9gnH8LJ2VJ68KcCRiIRgCpKNDeVb16MAtgUcHAyrGekkRnyWRYLYZ0IrhDLBeMwkO1oDDE7FfIQxdKrA0CTSQnXzPYUKTWiRAoEZXxMW4VgWzO61RFSSQjjWB8swSQLGK/CZFQqoAzHhk4tMqwEQdWIxg7lDJ55VzK4s4rFx2eWYlK5dbWSgdHRBPC05vQMXGd7FAOijAwooIAyzrDSw8KpL/Qf4PgwOPR5ZArfcAmRCm8XgZhRAf+XJAHNV9GpEsL1xBq6HifBKeT0SXBHQP7HJo7lAM5g4iIUeMdR2NfHaAo6gKeDmjBwir5ZDDSgPrOQgyrYwsKFTDfC72hggUK+8bYb1hBTyMsUY+LSZHn4eX5381rWEJMs6EDJY3UAn1BTKVRcUqDxZwsatgQMEYbhSpKsRqBzFyYMJ6tRRpq5Ff+9pCqvEEmabH42WCkEwJwpyGOEp8THDkcZRdhQBrk/AFFQlpSXdfPD10+vDitQHDJrp7tuneeyROgLYvbjZl5DGVDc+nW2MY0aeDLpo5eQzrOXjDjEX/bT4Qc/l24YdYYSn2U4dLBRGFHIyXRN0xtxALHEzERXt4cg2ghwqjov+j4BCxKpE5MUkY5xYL+So1H6SnasoKUQhfIBZVCKTHt6AYflFp/rvoj+dvhG7ct3bqggHdBxg3bWnbt1+rOQHDtm9ace3i5U/vc9kVeJFEkoJ+MJVUwvo+OpAeef+RM+2OO0OeL4kv4YtFT1MSdjy6O+Xogc7LFzuPGmni3cbbp+PcUVOOL18fFnQ+7dErdmoWTu4bz0I+hi2FWVn5fGFOEVb3Y6kl3dsSs2UeB5ywdsQPg6OsQiyQGnfmiILCBcKsEhyLIozBegaKhcPZUPUKY76k3H/x7NCZoKXrZg2b1NSzrVnr9q5jR3dfuWza8UN7nt5/lZYsVvBNpSgeY/XlsQtj4VD9fKZMC0hwkotejGWD9OWKgJPkV+JKsZfwU0qKz354u+TyuUFb/mk5Y5p1j14Wbi2H9x66eebiG1sOxV69WxT5RbuCTyWiX2tjrDFUPmuYg1whhJgMEpWMuBKNn1sA8TXiyzRN7TQKsoENX53UQgtjuQlz6aI6gdx/xlRdC7JOB6GhXzZz2Wvx4XOlr7Zm3fk7dtWYGd6zAoZu37j86oWLn8LBqrJcUmwGCY9fYdlBn0CXj77vxhg0w/Sv/rqXWzAeOtN2dNMePtVkXV99DgWjWRbot3Y1lm4QymtDcrgi4ZOkuFUkKsQAABAASURBVK0Pbk8K2tdp6SLnEcMXLrnzYV3qhaD8f+5xpydQ+7H03UkGFjSFvRdSG0wX89FTGxO6DI4bHjgQaLXAAkcBD2NBCa4wOyUz9eHLF0fOgW55zogpq3ynPlj7JWhr1IrguIlPcjqlsnW/fdXXkkCFk6hI4CWS1f2Hpty/F7h57XIv7IMwYNryb3PmGl/9+SMMT7TTiTOlYCr31LddMX5u2NO7N1f8ba+v9kq5M56sBawzPN6jUDDsQ9GCy8nb98ZcXhetPenouAGjt81Zdnv7kS//3gcdjBhx+BlVEjC2lgs4KKYJXWYDQZCLsX2BSqJ6EOMVUT0xJMnPkxbInIHRcxR+HymB7VYY8Tnm8u3rWw5uCggc3msIsO+se/b2Cpg+eOt60C2fj3z7qbQ4FSwkQ6oRfiusVx8RL0tKJGBtNPX27QV7N2h9+8W/yQ5deprJfD8hm0BZSJtAPdjOH0gQaNT2U0e/e/bwSuByS22ZpwJilTgfIoYpBuTDJdy7X6I33b0x/tCeDoELnEYMN/Lwat+2W+C46af+2vzmxKXMp+84Gbm4b8NlPta8DwUOfq60Fwf6f9BpAhw50gIhew5tAsVVrNOliM4/9XD+KP/WrTsD28155Ahgx00O2r/t4Z0nyfHAvpOvQIQYbXsCGXcSlY7DmAqBKJRb1L1v8n/XwdqotqvMDQsH20214Kvd/eDEkkNek5y0zeBcCFq07rMnfnzx8Py8QJOaDi5BqRSdbfuEdQ7ha0HeybcvF1w45bthjefUyZZduxs4NZs4aMy5Rf/0zaJ68XTMCNLZr72OOZQF5AsQLyrE+RFfA+DgJqfDJbBiGC15Idp2Jv/mjow361Oubv5y8Ehil1uxpz+8SSySdjCwPCYRLsK2+1rUNLLM6tgtMfTayqM79Tyc5DVHn7iWuukJ7pMUyvIyKA6xhCc4/PHUgm3CMvSEi6jN6DN/avTzh8Ez/tClYXcMsDYfIh2mYSJCyMGuJyyBIG7GRmU+eb0jJPn0ji+P1sfHbswKCspZeb18KF76AoBCisox5kQINeqRGgAH+9MXOE8CgRBQaeabLrDjSTW7EMG+gkovPaQnUoTRc4CovmSMtQfAB25S6/Zfz1/cEHLAoLkLCMq7F4fPDtq2Ac8TCS7GCUPjqTyJvIwMRyIRR+ZxDkTgMlm3PkdNGT9dVIExSyTraQ9aNjvu+eMg/wCZ5IhAcwLVDDGhgGPey56kh/mKCB/ZsalDoXhsTEULHekuNDu85m+9FCnH5EsfIWa0KsxK2SsZKZ4yN2tBGtqoYzEkSwQlsucYICVDSEwtuZFlcLMWUSdCdp0/ZtLaAxKT958dPDN42waYL3mf99Bl+ny3frZaGJ9VMojkwdY+t3otbxcuxld+M4ZxuCp8+E3FxAdQC3aGR/w1P/d12IEJU0EQ5caRtVEcKPhBwTsAxcr77eQ/18DjSS7SPhL5lsonrwVHA+AQc7jcBOmtjNRmGODwJqk32N/DOmhOxxOGkaQN3d/d8+PREyf/O2fVpZWSmoOFqaE7NiIF/Nt2cm7TaoXnkHcD1j/ps8o2NFtw7BPkjhn6fh26K6j9dB9D++3z5yFT3Yz9NHHMFGEFejIJy1BMDMauCcx+9nT7qPHk77sKujhCf0SZYWGWRBwmwuiKYAEUYYcny38CSHZxxH/PCMizo6RdOAj+uNMAOEAhkJjF7DlayXaJIIlyd0aAXtOE5CdSdAHR3cE1/MCR0zcu2HRvC4JKHEAGWJhCCaxYshDmuNJNE98n4ZLLIWeSwacSyVCs86Cene2k7yVg3vkaPWmMvxJ8ABmalYn/phUpD++tHzwKLLGMJmtT8BhD6jVBhXTpECSryflgHbqmuMn8/i3yKdSkT4V4HE5D4Pj4Gc6N7GiPlzvs2YJIV6vriBcLorB6XZ4u9fQ/y6/cu+rQtxOcoyICExnAaDVo4QonKY+X9nmAGZ8kc5xn20IpjEAscKrgA4gxbC1n71yTfPeOUWdpXoAPu/MK0A8LoAiUwQHFUtykBpaorIKXpuEb7jQEDlmzg9a+NVR6pN8C62sUpACKviCQWTpLZeDWTnUbNd9qjU6cAHn2CZXsexATGSBy6bJFwIddXnIaTAPiY3Ii8GHn1L8rqvMAUSriA0geF8Ru60EZvdLjgbN0NAT8D0IufKUiCKriWmHNd+gd28BpNd5tAM2aAQfrfZQYcaEFo28PoBrlWqk5stwSsiu/gSCPits6wXlkoN0l03KwSpjOLjwcp/BGcyhTRciY16WXrrsDJAP5KUlVx/UgGvivZcEBODuXLAE+yqmCj6zK4p2xt0DCGHHxghE605c3f21VPaFF4R7IKHdGeKIVoXqwgyWJxkZkRM9R9uwtHKUpQjPgADZp2SPp5V30Xl3ly9ebpCXPVMLh4CQ3acL9IxyGLnMMsWZXIpZNd8TezONgGyVAoSJkgKiFi2VsTMCJSZL5TSewACViyyxR2/fp2NcFY2m1RnysirzERXxD8IpQOG2iwcLFzcPNqXdELJC16s6XiNF0jAG9kRpKbj9BBjVCawYcoCglt6QfhhD19aitvQAT6VyJ1JYEVQ0Pez2DG8tXDbp76oSbsEwo87SATo5IsDJSescG4MBOCTICe/RFdRsgVXhSAvCRrjRBZqABUZsCFwBf3inBx5Pc2FuZkfJJ7lMKU3YHRF24OKK5j3ysIg5khqNiGT2lbyAvPYvzVQblKOHaBTUHjjtPJRLpyhKjT3f5Ao0j68gzURywZxG6+M93zx92mD7WysDsT48hKAEoeD3j/Xm5iwaVIAOkmr8U4xm/SpUxMoBYbpKMiQo4tj3aY3YeIAoTH/mcsrlvMX7qEMi76lgEOPc0aeURFHoq+mTwkKYtAFO5a0ug2ciNKXimFrWNN5yw5Kb0zYSZP05oDBzC4lLWa+m7wuiNAY5+JKae4vmRmZY22K34+PxB11kTwP4FVLcZTj1cdS0gGuUvCj/1Kj8eZipHxvI+A5iONrAwRFSmZbMRh1EgZlKizIQFYm5dhmF5QFHV+Pi+vs4W8kY921PAlbGmIUng720zmUiobnPLzq1PXD8XGXSsj7MbiFLkxmK9UYzunZHHRYvrYEwB5akuKKB+3BUjRhaSlQWtUzuUTgoePwJrRciARg+ZMTfq+UOwW0HUkRlfiQTCntaTUHqgoFgimfDiQHJF1ecCypEB5Gcv+gP4KFeYJN0VgqNik5NgGiasurQa6tESCsr7AB9jRk0SllWIJeLJYYe+lGFPKSc5dG5uYItKDrql87evvNt3qJuDdF4Kyxjiib2wbDXm8IGwjLCcVYF4LWH+jxOaBEfRtXvIAulMGI0MQjRYFIIIyNehUo/6B3x+/mjgslkkPZn5HiQA/BYGTSY7dgGEvGMJueA1fb03WH6lCym8yncIU67bAALpiTJTFcABLjwJPdAAJnDrF8vMgQEH6R4nfgX42PrqwvM87GVKQwpzVXMFvzKDxzv6drl69+qrnXs62Ngj1Y4mMcFKGpIDaFITG1rn9oCAXCnoNr7t6UNBDfoEDeoS5OQX33gIK6T17EI0Rx+dsiVSOn2bsjNI5H1+/vFPHg7/az7Ym4BTYRJrmo9w07XEjBr1qlzn6AUnuVEZFibg8AFL5sJBJBGXjDGChKUmSeROgIJU5h29lXQeYKI5OLPYe9VFY6wXnYQnHOsQoI04CQwUoh2B4Dq4142H/z3fvN3L3BrE4nG48eSqFWFAI53OpLHIYMEFjDv/kQK1pgm1TomZMC/oAszH4/GoakBR48i6O0ZNSHz8wG/dYoopxuEgSAzp00mUS13mG8sdqpsbS/G/lWpKIF2hW3b5hjlkKoheM3A4w0bm0APEB/5HrE5CKBGzU7NBrLzb+OcyeSbgAEPqPN0CWFQti0S7DiQZkNCHk/e1mdLeRGapG6TCdkRis5G+D57cerhu0xRDSyO57Vw8jaY1Wmqkc+KSy+tghQMqm4bBUR4WXomYUzHHjcBRwEsF5VXlX/E2PLK2bYslY2mWJlVhlf9M6LoAH3QiBU4x5zNl5n/V4wLYkztCM5tKQr9nBBzef9EsOAmKeJUstWeRUQVJ6AkLFGvaxhNs2kE07INO6z+Glef3JT6Aj+2HkpH4WOTuO8y2NSyvCoEnk7z8Bqeu77VjjGOu7PSfOXIwAXn53YHTqiisnQyhdsmUpMoLOg/HErSZzCH9oWBoC73Rqzz+7kOLFRUteBeCnPdCAjX67npWIR1n4b/t2gfEUWf/W40MKCEBj19GMzxBM7PASw95rx82mqGg2wCLXSmlGKfSgbb0RPRSB2BCDrlpR5RIZpF1Q+mW5rLvd5sC0Y5DKbrfdtj7W7Vc5jEYSquWfzzhyYuSpBP2nKHLHHaMdMijVC8TaE+bAOsRlpQVXqyrMQXkonlwFF64AexnoBpyunNnhLY0GL2y2SpfrRhRMcT8WpZ9IvEpRKvldzFz3+g9xj+eOu8qhrkAVHUkMe7QraaRdAkSCRjpJy9U2G0UxSYCeUz3JQVbORA2aOEa0KFq9cmDQL2lZb2QakjFY7Rh6wLhlqNp3fWcDratOnwKEqrl8rllG6Orf2WmXMg94cQdutxp+wg7/uBeZBvp6Z78E5clfLU2d9UqheJVB/XUIKTBUnrh2eqKATaY0+YuGRMjRr+joPKgCYCAus7hcXbFmbdKUtEJhKU0Q9DVbxw0iGaBcZwHSpuTpLB7wLRFoFTAnzJv6j8Uo6sMS3sCBQQVOXJGOXV7GKlC9aOAUk2rIy+zBDLH4cAy8WkXEX39UlhIIhTmHDkLB+uCwEB9bbORpsveFyLmShvlL+/x+nKfh4PK/x0pc5+VNL1i6un+kKFb1p8TVvhzcjjftuUUyZpTyLs7cHve33Au+SWmTAKWNQpJPk7Ano6+L0r+4+3JTklBrPbo9TQoIezfErD8uTnXk+PH+/kLv6+PwbHKiRd5X6+lh8vLzPEYYsWUYj0/+KqwoLonlhfWCKdOwAHmtDl7pevHOhTGcq9x8sUNTQ8Py1N2OTUqCVjpGrZrC8QME3FGcbILxdXH+CAm0j/Qz7pAyI4uSV8Yfsrt2qJ1UVejimW6iphkGZMFmbawks3Pl7Z7dmXJpdTXve5v7P9wy+XUN0DySl8zEWKvAHCQbi+veCEvHyrZ/a+xYP1DLXwEhp9BaoNoPQpzWcsxEA18UQU7Yz3GvSMgSoOuTsABype954QAgesZ7v1tmBjTk8DwU0BYFQeQgVrpihPzh1dmJSB2a2E9WRTJfy2lVn4xn33gy/1eDzaaXgzo92DzsvdnzyaHZSQnWOKJcBKYMMARXPDkBxHPNkf/N+75PvdrgS1vLJ/7NjiqRIqtdHHFwY6GcBIksZCbt18g89k3tD6mIj52xN5KY2N80rjKZwJ4x+CMsrYdEanZIcFpVSfqChziSm7GP1JokwmkLe1myBcrlV246F3N+JBHBqQqBycaysnA75QvAAAQAElEQVQ8yEMbNIcH2laIpOMaJAz5EcUpwUnPF4WfDqzAPdGyjWfav2XY3qBbXqKbP2VYg+AbZpMbWtYh6WG7Pt9+lBNThPUBNFB1rZuRQLbx3oo4/djpt7BOv6qIj/eFSTtjbwLlKGevYz7NrR/M5GXk5B6qW2sDyku2fhBPQ37BmWuVn6UzgoFN2vWxxjgJfDblpfLDO2FB51F9BrKAfBxut6CkBzv99fed/QSG5JYrHikjTxsRGCbC6rrrE4guRGoLIt2CQIYlTXPR5wTgKIjIE7N3dqu2APLFwkWcvAmcnKTvP5kLySD9GvGRzi4c93w/WIJDpgI0Hoc/0W0JkSDt5NJX7QDWKIiqa1fdQHWSjUSSumwzUvOxboEmdIyvCNd8vPokB+O3FkBa5cgAApDLkAgncXPmcHKzxIKgoXY8xQ8JkrflSHEAcVC+aTr2tipS7Ho7nWKC6CSvtHdlxk2RwlPpcBIl+KgQcEY93VMmwDiPvtJnvI+JdE+O9T66+L8aDsLBOf4gUZfgwOEqwsILL0r7SX2q9qkef8qXWIKTTH115HMpejPz3p7jSvoMeT0PRJUjBPkd+w20Q1j18mKAY1EAehzwv0Jnn4n+xA0lCtZqB9u1vtLBfZOguBLrEjCUPBRUhA//l0dSsG4Gb2fqvrTFaCgt5Kcs/AcifoJft+AAFUhdspGXmQsIyHU0b7akpUxtIT5byPN7vq/w+yfXgHl1496xe3cAQi23bfK0qR593vRff7XrooHWXkSsFSqg0CRL4SlDEAtc+zxotgFItHPRtdjoNSZ68LatPn7zFswnfFuxRQspDsvio0pu/ttgzL1cXYrWmZ4rwBZVldC3v5wDpypj1JjffUtUe49Q+6SqpQSTrsQpiyWIPeW/vPw8DWU2piFN2ZwSvxf7eN/OXQJkTD9+GOKr7uvTGP0DJkDyHU1djrUP+Dho85JmA80Z6LHMKr2GjoEpxpsSGZAqyAc29RAbn2vdFj/v+/dUp27a5KrvY5mONqsGDIUEVPeR+DiW8PhC6mvMtMDUMGXow1GsiJj0v3fDwZ9A1Dk4QB3AMJm9LQgQkCMRiFf6rDFnYEwFPxanzXlzonbIAMr3TJpG1pc5iWhC013cdEDkwM1P+qza5DV2sLWPKb1qc84tuwZ7E2izYZNoRDLYTQU7Zxe7zIsfuutIu+ntTWQ+cwJi0wPnENTsPEAqCB+Pkz6sjLgEgvIuoOmAPjZS+11UzkqYuEj+Nin5hBrkEDSoS4mqzC2H2YjvrS20DG/236BNpssnEb2MLjtzVZ5fIwd0G31nVncbKGFg8INNO3+nrkHtp0cN2vrYa97uwtxl3Pwt3KLDvJKr/PJHQlaYsPKmoCKEX7qLV7SaWzCXk+uXa5Y2Yv+1boFg56yrWVMGiYJSCwXBxt66wSMhWj0/OT154QY6UbpNCCfvaeW1ta3MzD9x5l/8rKozb7DMTyB+EjhwEknCpECwEQpXyUXP+nKfNSTZZSjfNPK2s6mDyNqX6RY6au77HJgaQJI9YgjnhSL0ctgvRJxrQtZxYdlOQcmf/MJZ3Hx/bu4iXsEGfvEhQdkFYcU9UWVWeiEqoaLg5AUBJAXGjaIkU0m6B+mmQ9L4G05mM2T3aLyNnS/0WoWcu4KN7tI7tdmnVJS7ivyfBQ4cjpeWlThVum8EygeM08Ndpd8bQsgAfOCaE2nXGJZWiM13wFTizJjaPadhrNBjJslUvOWGlH+fjP5qARmLpEHnsXEEhpWNlIFp0OL/UI2W0QwJeDxg9s7kbwjOYn7/FNZZ1+q673oaopdiR8SgVgRAqp/jQFF/TkZVuZTee54SuL6K+v43xrHb3z4TQWhIMgn0GYCAnTWBDPDhTZCugsNR8sSeqTNV7DZA2vgkhTvyIBZ2L1NUBQdIMn7eTFU6DwYOH0wzHy17oBzgY8vxDIAPM4bBrf4bwSQFKIQcNyXj64jZEP3z/Z8KDlC9/BOXwXwMELADM9sgw4EbLkh3LuAoXTzxFN3Cl6QFczAJ0G10nzYWMwqTGSH3zSOmGFsg4KTlYEbJM2kWxttG+cnzkRxzPPEKw7ItCcPS6pot2HWx5JbvRnMtqZ0ONqe+DpkhLKlh1o3MQrP0zwYHKH36yh0l954BAnbjhs3UC5wDB6uI739kPH43zXQuGT0X/R5f9f/BmX8QGVUTy6qACn+v5b5yU5SoMBnj2wVFwmMXBNBJZEWxTQmUawwrR1nzAhYmGBkO33fMRb/qXDHEBEsAXwZP46Vjn2aFZOrarwdwgColTF7CipRZL9f9Y7rhro04AnZ55lINztMsQPuCtChnp6ffefIoFFNJUFjOii9U9VqwDKwPnBQpp5gYbBmJYfdoSfDLyQYAGQay1jesh+xkb379HMXZAeaI+YKvo2ZzviTBnHohsB9GXRdFwuXFjZjNS8lAZsQc4mt68gCejt0HeJNooXTLzVQjY7xMmXfPmEOgq2SXQHmVJclkCjEV+XHJ2CeNFcmPmjedjug88BLJGJL2Iy0bf6rCno/axtv86imSucw3HIn+S1hvPirK5afxZRr6p+UKMhIWl8b0msCO/gpo2NE6tzO7EkLQlVnIgmPxePwwss4DuvVssi605mCjq99h0ghYQBUiJ0mN5x2p8gAEZU0xMdjhNxmiWxFoNxnW62jGBogNVSgK9hm+vUxPH8YjfntLzOPHjZtfckvzn8zDmapO1Bs4QBGFRSWf+0wqe/oG0LCjuLuY375E9VH4hTGDQFxANbzHsAaG6qE58wg0CCc4Ff9hfgqrKK2ibxcUyQP+8LlTXcmMQzSTswwLJ6LispFJBmuWGx/YhidLzRRhWcWXgVPrZUkDlFze1Sc4QGnEHO7X4bOK/r0PaNiRLMzMLhzXWzALp8AEAZKWBLKfudly8y8nEp5WyJ7FBbFKXExykpJYVFRySbFI9roOlAAq+CLv68wv51uOb9ODxERFIYMkBzuL25e0J0mP/YFYXlZebE8/VriGr4sEmmvt6hkcVeUWixOnLMnefaKKhv+IRN35AWZXgomW2J/YA8Ezo52/VuT8GXG++fWlS96fld/xBzLyLjxJDXCA5MUqWIXlAk5Q/KMOt1ePeLrrZkbEDRdcCq36MxOgAeUAJixuXSA7ymw9guE1tvtYruLvZVBKfk6wAYDjW0Uz1u4B62MS2VO71JaeFveugIH5m4iMF65PeGRQfb4GbPefSnre7d66gY+2hqaH8xWfOpaIRK/S1ANHjtLl1JiSjIXhpzz/W7oq8lJiRfXeB08sDB4svVgYLjdBT9fkzBEwmuBlL9QDAysYXgX5Mj8fDKdSg9C0aEMBB6gXWB/70t8fec0+YBK0GGBgNjmxj2Qnc3nBudHOEhz67XxXmDTr9TH3fwMnhx08mfg0lVUANCAdKyVL/hweUkCeTkpGH1JnCbh3sj4u+3Cu7a2VPe6vP5f8kiN3yPmmkyQVOesiErWnjLN8cp3eQXrFG8hLIhRmbTkMBlYwvIJgQ3MNCBygaSpeR0S1HlJ84xGgkY7erZPlg1CD9X+Blw/w3xsQHhgovFYLmCB3sj4t/3C+za2VrW+uXPb+7O3Mj4AJEuar329Hf1vqEEvEEcUpOz/fHvx4m/O1hZPDDgUnPkuRAx/IAnJcsTB4UHXnQe/V1fJ+qMHqpVDhIQHgc5PSYrr7ZW4+hEMcdgH8huMaFjhAu4jKKxImLkqatRIsEYKg1IGXz2+k1fNburOmXB7nLt9tSCURVBq7IDjp+ZSXhxxD5w94tPVJxKMRJGYHAs2+pi09MxyxJYEKJkS6n+OmvTridi2w34PNW6L/e1OQKFL6MRWc+S0XSX4ze9PLwSZBu0n2Mt0ekMk7fimqw4hK2Zk84Dco1+DAAbVO4YUbUR2Gs959goKwD5YE9JbO3zt7/3KvsQZUbZivChFemFSRmrqRZnKSYXFXyyaeaa/EPWfaXmRY7qaZ+lXiH2fHlmId/VWSqZOu5bYOs1rdCKXJzcmBbQHGkdTFGyS8Gs6xKtH/c6IaKDhA5fkZObF9JyX/8bcgB73abULXW+k9Ps4vZG/HP8BjAMIquiYZNZ8pl1dlj6th5w9OQsATBjVpf7P/xshRQZNc+sB8iABoyNkb/NF7QNlj6bWcUFTD9BsuOKraSyIpOPtvpNeAzE0HxXLrDXQi1d+tX8SoI9f6rutuqfDCrio93/9a5vK+k2r8b1WCtnzlE+tTmYEtRn0ee+Jcr7+6WjSXFyi6dg/AIv3vXWLZ39OUl2w4nIYNjm/tBDZisrYeiWzeLz/kqvwhSjwO38va+7rv+rhxVR2Jr20bAJpv6dCeBUmbKcajuSqEzXKr58zysqZ0/YCmA0DuyePPrm01yUrLWF4GbDHGdBub6L/055/zky+MWpxfABxQfcBae8qCdR+9B+YePivfiwAZSy0j0JFc6r26wD8UPK35nsO8jatvWgKxwNlyycCvhTOT+8DJx9gFGD2vhu1LGn9mR/tZoN8iy97fAuVSGROXFLAitvs4NuKHA6CoX8L/ZcABtSYvLSvtz60Rbj3SVmzjZyg86wCe1oY2U58N2QUBBTxI0NW781Q1HaC8YL9JZkUzA7uJLr33dPzj+ZDdrOm3ng7ZCYwezA8soFTF1x8Cgym606jCS7cgzq/o/2LggJoYzHJzD52J9OyXMDGw4lUExMT0wRADgAIeJDAS9yw4bPP1rcW9q8ZHduovmw+mxNoTxzBHDGL060nv0p7W1qfatW/NHDFYd94Mw21rTc8dtXx20+/luzfD9x/sPH+qWz8vY/SnCch8BQXFYASMcOmeMCmQ9bb+99yRZasF/UuCA65n8Y2Hn/tPie40MnvnMa4Kp7bAujXZ2YHRu7vOzClgSmywdrnhtnXGB7ebBB80PX+s2p0NArDQWzgbQITWrhXJxgrOThEBjAkA1i+Dpkc4dwO2M5isKpL8tfi/Njigtq6Mic/4Z98n74GfWg8GBFv2jBkko3lfImG9jwbZRbUfHtmsNxjmyl+803wu9arx/wEccANyE1JBFxLTfdwH+85xY+cBuuLle3ElBxb4QQIsVFS8jgAbyHFj5r636xTbazzIgvNFes3ED+pvaMn/r8ABN66wpKz07jPwWn8eMDXcsm1M1zGJ05dnbtgPVk3Kw8L5iA+74SRIQlTOApYvOyKm7OFLYFGC+VH6qp2f+01+Z9bqs+8UsIFceu+5qO4v1kEWqV7o/09woJqS/elL0ZU7WduPgvXWLwOnRXr0eavfPNy6HbAcP7bsH91xRGzvCbF9JoJR6YNTNxD13rbDxxa+MT38vo6cDeaiYH6Usz+k4k0kSu3/dxDU7rcAB6invAMrlcBy5KVmVsYmsMKjwD4OGJWEhdJ74uST/G6c3xccv9uTrkV9G8FRi0b7XZI0guN3edK1qGcjOGrRaL9LkkZw/C5Puhb1bARHLRrtd0nSCA51n/RvJN8Ijt/oYatbfusteQAAAGxJREFU1UZwqNtiv5F8Izh+o4etblUbwaFui/1G8o3g+I0etrpVbQSHui32G8k3guM3etjqVlVz4FA350b5Bt8CjeBo8I+o/grYCI76a/sGn3MjOBr8I6q/AjaCo/7avsHn3AiOBv+I6q+A/wMAAP//xxENUAAAAAZJREFUAwBAoHsJQRl2qgAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-title" content="Who Owns Darts">
+<style>
+:root{color-scheme: light; --paper:#ffffff; --ink:#06140d;           --ink-2:#3f4f47;         --rule:#d5ded9;          --rule-2:#b9b09a; --wash:#e8f2ec; --accent:#007a3d;         --turf:#07602c;          --sun:#ffe01b;           --live:#d3122a;          --turf-2:#0a7237;        --chalk:rgba(255,255,255,.16);    --band:clamp(80px,10vmax,160px);    --ring:clamp(140px,18vmax,300px);   --cx:50vw;               --cy:36vh;               --s1:#1267e8; --s2:#ff5f1f; --s3:#00ab7d; --s4:#f5a800; --rest:#c8d0cc;  --display:"DIN Condensed","DINCondensed-Bold","Bahnschrift","Roboto Condensed",sans-serif-condensed,"Arial Narrow","Liberation Sans Narrow",sans-serif; --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; --aside-w:360px; --tuck:clamp(70px,15vh,170px);    --gutter:16px; --bar:#03150c; --bar-h:calc(52px + env(safe-area-inset-top));}
+@media (min-width:1280px){
+:root{--aside-w:400px;}
+}
+@media (min-width:900px){
+:root{--cx:calc(var(--aside-w) + (100vw - var(--aside-w)) / 2); --cy:44vh; --chalk:rgba(255,255,255,.24);}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--bar-h) + 8px)}
+body{margin:0;background:var(--turf);color:var(--ink);font:400 16px/1.5 var(--sans);font-kerning:normal}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background: radial-gradient(90% 60% at 0 -8%,rgba(120,255,110,.2),rgba(120,255,110,0) 70%),radial-gradient(90% 60% at 100% -8%,rgba(120,255,110,.2),rgba(120,255,110,0) 70%), linear-gradient(rgba(0,0,0,0) 45%,rgba(0,0,0,.5)), radial-gradient(circle at var(--cx) var(--cy),rgba(255,255,255,.16) 0 3.5px,rgba(255,255,255,0) 4.5px), radial-gradient(circle at var(--cx) var(--cy),rgba(255,255,255,0) calc(var(--ring) - 1px),var(--chalk) calc(var(--ring) - 1px) calc(var(--ring) + 1px),rgba(255,255,255,0) calc(var(--ring) + 1px)), linear-gradient(var(--chalk),var(--chalk)) calc(var(--cx) - 1px) 0/2px 100% no-repeat, linear-gradient(90deg,var(--turf) 50%,var(--turf-2) 50%) var(--cx) 0/calc(var(--band) * 2) 100% repeat-x}
+a{color:inherit;text-underline-offset:2px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;padding:10px 14px;border:2px solid var(--ink);font-weight:700}
+.skip:focus{left:8px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.display{font-family:var(--display);font-weight:700;font-stretch:condensed;text-transform:uppercase;line-height:.9;letter-spacing:.005em;text-wrap:balance;text-box-trim:trim-both;text-box-edge:cap alphabetic}
+.app{min-height:100vh}
+.side{background:transparent}
+.main{min-width:0;padding:0 var(--gutter) calc(28px + env(safe-area-inset-bottom));container-type:inline-size}
+@media (min-width:900px){
+:root{--gutter:40px}
+.app{display:grid;grid-template-columns:var(--aside-w) minmax(0,1fr)}
+.side{position:sticky;top:var(--bar-h);height:calc(100vh - var(--bar-h));height:calc(100dvh - var(--bar-h));overflow-y:auto;overscroll-behavior:contain}
+.back{display:none!important}
+}
+@media (max-width:899.98px){
+body[data-view="club"] .side{display:none}
+}
+.topbar{position:sticky;top:0;z-index:40;background:var(--bar);-webkit-backdrop-filter:saturate(160%) blur(18px);backdrop-filter:saturate(160%) blur(18px);color:#fff;padding-top:env(safe-area-inset-top);box-shadow:inset 0 -1px 0 rgba(255,255,255,.1)}
+.tb-in{display:flex;align-items:center;justify-content:space-between;gap:10px;height:52px;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+.tb-word{flex:none;font-size:25px;color:#fff;text-decoration:none;white-space:nowrap;padding:6px 0}
+@media (max-width:599.98px){
+.tb-word{font-size:22px;line-height:.92}
+.tb-word span{display:block}
+}
+.topbar :focus-visible{outline-color:#fff}
+.tb-nav{position:relative;min-width:0}
+.tb-btn{display:inline-flex;align-items:center;gap:9px;max-width:100%;height:38px;padding:0 14px 0 15px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:999px;color:#fff;font-weight:600;font-size:15px;cursor:pointer}
+.tb-btn:hover{background:rgba(255,255,255,.2)}
+@media (max-width:389.98px){
+.tb-btn{padding:0 11px 0 12px;gap:7px;font-size:14px}
+}
+.tb-cur{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb-chev{flex:none;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s ease}
+.tb-nav.open .tb-chev{transform:translateY(2px) rotate(225deg)}
+.tb-list{list-style:none;margin:0;padding:6px 0;position:absolute;right:0;top:calc(100% + 8px);width:min(250px,calc(100vw - 32px));background:#fff;color:var(--ink);border-radius:14px;box-shadow:0 14px 36px rgba(2,18,11,.45);display:none}
+.tb-nav.open .tb-list{display:block}
+.tb-list a{display:flex;align-items:center;min-height:48px;padding:0 20px;text-decoration:none;font-size:16px;font-weight:600}
+.tb-list a:hover{background:var(--wash)}
+.tb-list a[aria-current]{box-shadow:inset 4px 0 0 var(--ink);font-weight:700}
+.tb-list a:focus-visible{outline-color:var(--accent);outline-offset:-3px}
+.tb-coffee{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:38px;min-width:38px;padding:0 8px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);color:#fff;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.tb-coffee:hover{background:rgba(255,255,255,.2)}
+.tb-coffee svg{display:block;flex:none;width:21px;height:21px}
+.tb-coffee span{display:none}
+@media (max-width:899.98px){
+.tb-in{gap:8px}
+.tb-nav{margin-left:auto}
+}
+@media (max-width:389.98px){
+.tb-word{font-size:19px}
+.tb-coffee{height:34px;min-width:34px;padding:0 6px}
+.tb-coffee svg{width:19px;height:19px}
+.tb-btn{height:34px}
+}
+@media (max-width:340px){
+.tb-in{gap:6px}
+.tb-word{font-size:17px}
+.tb-btn{padding:0 10px 0 11px;gap:6px;font-size:13.5px}
+.tb-coffee{height:32px;min-width:32px;padding:0 5px}
+.tb-coffee svg{width:18px;height:18px}
+}
+@media (min-width:900px){
+.tb-in{display:grid;grid-template-columns:var(--aside-w) minmax(0,1fr) auto;gap:0;padding:0}
+.tb-word{padding-left:16px;justify-self:start}
+.tb-nav{justify-self:end;margin-right:10px}
+.tb-coffee{margin-right:var(--gutter)}
+}
+@media (min-width:1500px){
+.tb-coffee{height:52px;padding:0 4px;background:none;border:0;border-radius:0;color:rgba(255,255,255,.8);font-size:14.5px}
+.tb-coffee:hover{background:none;color:#fff}
+}
+@media (min-width:1560px){
+.tb-coffee span{display:inline}
+}
+@media (min-width:1500px){
+.tb-btn{display:none}
+.tb-nav{justify-self:start;margin:0 0 0 calc(var(--gutter) - 14px)}
+.tb-list{display:flex;position:static;width:auto;background:none;color:#fff;box-shadow:none;padding:0;border-radius:0}
+.tb-list a{min-height:52px;padding:0 14px;font-size:14.5px;color:rgba(255,255,255,.8)}
+.tb-list a:hover{background:none;color:#fff}
+.tb-list a[aria-current]{color:#fff;box-shadow:inset 0 -3px 0 #fff}
+.tb-list a:focus-visible{outline-color:#fff}
+}
+.brand{padding:20px 16px 14px}
+.comp-title{font-size:clamp(46px,14vw,76px);margin:0;color:#fff}
+.brand .dek{margin:16px 0 0;color:rgba(255,255,255,.88);font-size:17px;font-weight:500;max-width:34ch}
+.back:focus-visible{outline-color:#fff}
+@media (min-width:900px){
+.brand{padding:20px 14px 12px}
+.comp-title{display:none}
+.brand .dek{margin:0 2px;font-size:15px}
+.league{margin:0 14px 14px}
+}
+.league{background:#fff;border-radius:16px;margin:0 16px 14px;padding:0 0 14px;overflow:clip}
+.league-head{position:sticky;top:var(--bar-h);z-index:3;background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px 20px 9px;border-bottom:1px solid var(--rule-2);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:12px;row-gap:2px}
+@media (min-width:900px){
+.league-head{top:0}
+}
+.league-head h2{margin:0;font:700 17px/1.2 var(--sans)}
+.league-head span{font-size:12.5px;color:var(--ink-2);white-space:nowrap}
+.league-head .asof.live::before{content:"";display:inline-block;width:7px;height:7px;margin-right:6px;border-radius:50%;background:#15a05a;vertical-align:1px}
+svg.flag{display:block;flex:none;border-radius:2px;overflow:hidden;box-shadow:0 0 0 .5px rgba(0,0,0,.28)}
+.home{padding-top:34px;max-width:920px}
+.home-title{font-size:clamp(60px,11.5cqi,150px);margin:0;color:#fff}
+.lede{font-size:clamp(18px,1.2cqi + 15px,24px);line-height:1.38;max-width:34ch;margin:20px 0 24px;color:#fff}
+.card{background:#fff;border-radius:18px;padding:18px 18px 20px;margin:0 0 14px}
+@media (min-width:900px){
+.card{padding:22px 26px 24px}
+}
+.card > h2:first-child{margin-top:0}
+@media (max-width:899.98px){
+.home{padding-top:6px}
+.home-title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lede.top{display:none}
+}
+.home h2{font:700 19px/1.3 var(--sans);margin:34px 0 6px}
+.home .note{font-size:13.5px;color:var(--ink-2);margin:0 0 12px;max-width:60ch}
+.club{position:relative;padding-top:6px}
+.credit-top{display:block;width:100%;height:16px;color:#fff}
+.back{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;text-decoration:none;padding-right:12px;color:#fff}
+.back::before{content:"";width:10px;height:10px;border-left:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg);margin-left:4px}
+.club-head{position:relative;z-index:3;margin-top:4px}
+.club-name{font-size:clamp(54px,12.5cqi,164px);margin:0;max-width:16ch;color:#fff}
+.club-meta{margin:12px 0 0;color:#fff;font-size:15px;max-width:62ch}
+.club-meta strong{color:#fff;font-weight:700}
+.boxes{position:relative;z-index:2;max-width:1180px;margin-top:calc(-1 * var(--tuck));display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(300px,calc(50% - 7px))),1fr));align-items:stretch;container-type:inline-size}
+@container (min-width:614px){
+.box.money,.box.players{grid-column:span 2}
+}
+.box{container-type:inline-size;min-width:0;background:#fff;border-radius:16px;padding:18px 20px 20px}
+.box h2{margin:0 0 8px;font:700 15px/1.25 var(--sans)}
+.fig{font:700 clamp(34px,14cqi,58px)/1.02 var(--sans);letter-spacing:-.025em;margin:4px 0 6px}
+.fig small{font-size:.42em;font-weight:600;color:var(--ink-2);letter-spacing:0}
+.rank{font-size:14.5px;margin:0 0 12px}
+.kv{display:grid;grid-template-columns:auto auto;gap:7px 14px;margin:0;font-size:14.5px;border-top:1px solid var(--rule);padding-top:11px}
+.kv dt{color:var(--ink-2);overflow-wrap:anywhere}
+.kv dd{margin:0;text-align:right;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.kv dd small{display:block;font-weight:400;color:var(--ink-2);font-size:12.5px;max-width:15ch;margin-left:auto}
+.box .note{font-size:13.5px;color:var(--ink-2);margin:10px 0 0}
+.box .note + .note{margin-top:6px}
+.fig.none{font-size:clamp(22px,8cqi,30px);color:var(--ink-2);letter-spacing:0}
+.home .scores h2{margin:0}
+.sc-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 14px;flex-wrap:wrap}
+.sc-day{font:600 12.5px/1.3 var(--sans);color:var(--ink-2);margin:10px 0 2px}
+.sc-head + .sc-day{margin-top:14px}
+.sc-list{list-style:none;margin:0;padding:0;max-width:640px}
+.sc-row{display:grid;grid-template-columns:minmax(0,1fr) 4.6em minmax(0,1fr);align-items:center;gap:8px;min-height:42px;border-bottom:1px solid var(--rule);font-size:14.5px}
+.sc-row:last-child{border-bottom:0}
+.sc-team{display:flex;align-items:center;gap:7px;min-width:0;color:var(--ink);text-decoration:none}
+.sc-team span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sc-team.win{font-weight:700}
+a.sc-team:hover span{text-decoration:underline}
+.sc-mid{text-align:center;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.15}
+.sc-mid small{display:block;font:500 11px/1.25 var(--sans);color:var(--ink-2)}
+.sc-row.live .sc-mid small{color:var(--live);font-weight:700}
+.sc-empty{font-size:14px;color:var(--ink-2);margin:12px 0 2px}
+.sc-note{font-size:12px;line-height:1.4;color:var(--ink-2);margin:14px 0 0}
+.dag{font-size:.72em;line-height:0;vertical-align:.42em;margin-left:.08em;font-weight:600;color:var(--ink-2)}
+.seg{display:flex;gap:2px;height:8px;margin:6px 0 14px}
+.seg span{display:block;height:100%;border-radius:4px;min-width:4px;cursor:default}
+.seg span:focus-visible{outline-offset:3px}
+.sources{margin:0 0 10px;max-width:80ch}
+.foot{margin-top:30px;font-size:13.5px;color:rgba(255,255,255,.8)}
+.foot-more{border-top:1px solid rgba(255,255,255,.16);border-bottom:1px solid rgba(255,255,255,.16)}
+.foot-more summary{display:flex;align-items:center;gap:10px;min-height:48px;cursor:pointer;list-style:none;font-weight:600;font-size:15px;color:#fff}
+.foot-more summary::-webkit-details-marker{display:none}
+.foot-more summary::before{content:'';width:7px;height:7px;margin-left:2px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s ease}
+.foot-more[open] summary::before{transform:rotate(45deg)}
+@media (prefers-reduced-motion:reduce){
+.foot-more summary::before{transition:none}
+}
+.foot-body{padding:0 0 6px}
+.foot p{max-width:76ch;margin:0 0 10px}
+.foot a{color:#fff}
+.foot :focus-visible{outline-color:#fff}
+.credit{display:block;width:100%;height:22px;margin-top:12px;color:rgba(255,255,255,.62)}
+.lock{position:fixed;inset:0;z-index:300;background:#fff;display:grid;place-items:center;padding:24px;text-align:center}
+.lock p{font-size:18px;max-width:30ch;margin:14px auto 0}
+.lock .display{font-size:56px}
+.topbar{-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 3px 0 var(--sun)}
+.tb-word{display:block;padding:0;line-height:0}
+@media (min-width:900px){
+.tb-word{padding-left:16px}
+}
+.logo{display:block;height:36px;width:auto}
+@media (max-width:599.98px){
+.logo{height:32px}
+.tb-btn{padding:0 10px 0 12px;gap:7px}
+.tb-in{gap:7px}
+}
+@media (max-width:389.98px){
+.logo{height:28px}
+}
+@media (max-width:340px){
+.logo{height:24px}
+}
+.tb-btn,.tb-coffee{background:#fff;border-color:#fff;color:var(--ink);font-weight:700}
+.tb-btn:hover,.tb-coffee:hover{background:var(--sun);border-color:var(--sun)}
+@media (min-width:1500px){
+.tb-list a{white-space:nowrap;padding:0 11px}
+.tb-coffee,.tb-coffee:hover{background:none;color:#fff}
+.tb-list a{color:#fff;font-weight:700;font-size:15px}
+.tb-list a:hover{color:var(--sun)}
+.tb-list a[aria-current]{background:var(--sun);color:var(--ink);box-shadow:none}
+}
+.comp-title,.home-title{text-shadow:0 .045em 0 #000}
+.comp-title{font-size:clamp(50px,16vw,84px)}
+.brand .dek{color:var(--sun);font-weight:700}
+.lede{font-weight:600}
+@media (min-width:1160px){
+.home .card{position:relative;z-index:1}
+}
+.league,.card,.box{border-radius:14px;box-shadow:0 0 0 1px rgba(0,0,0,.25),0 12px 28px -6px rgba(0,0,0,.6)}
+.league-head,.sc-head,.card > h2:first-child{background:var(--ink);color:#fff}
+.league-head{-webkit-backdrop-filter:none;backdrop-filter:none;border:0;align-items:center;padding:12px 20px 11px 14px}
+.league-head h2,.home h2,.home .scores h2,.box h2{font:700 25px/1 var(--display);font-stretch:condensed;text-transform:uppercase;letter-spacing:.01em}
+.league-head span{color:#fff;font-weight:600}
+.league-head .asof.live::before{background:#2be37f}
+.card{padding-top:0;overflow:clip}
+.sc-head,.card > h2:first-child{margin:0 -18px 14px;padding:13px 18px 12px}
+.home .scores .sc-head h2{margin:0}
+.home .card > h2:first-child{margin:0 -18px 14px}
+@media (min-width:900px){
+.sc-head,.home .card > h2:first-child{margin:0 -26px 18px;padding:15px 26px 13px}
+}
+.box{padding-top:0;overflow:clip}
+.box h2{margin:0 -20px 16px;padding:12px 20px 11px;background:var(--cp);color:var(--onp)}
+.sc-list{max-width:none}
+.sc-row{grid-template-columns:minmax(0,1fr) 64px minmax(0,1fr);gap:9px;min-height:54px;font-size:15px}
+.sc-team{font-weight:600}
+.sc-team.win{font-weight:800}
+.sc-mid{background:linear-gradient(#fff,#f6f2e6);color:var(--ink);box-shadow:0 0 0 1px #d0c9b4,0 3px 0 #b9b09a,0 6px 9px rgba(0,0,0,.2);border-radius:7px;padding:5px 2px;font-size:17px;font-weight:800;line-height:1.1}
+.sc-mid small{color:var(--ink-2);font-weight:600}
+.sc-row.live .sc-mid small{color:#fff}
+.sc-row.live .sc-mid{background:var(--live);color:#fff;box-shadow:0 3px 0 #8f0a1b,0 6px 9px rgba(0,0,0,.22)}
+.sc-row.pre .sc-mid{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule-2);font-size:15.5px;padding:7px 2px}
+.sc-day,.sc-head + .sc-day{font:700 13.5px/1.3 var(--sans);color:var(--ink);background:var(--wash);border-radius:6px;padding:6px 10px;margin:14px 0 2px}
+.sc-head + .sc-day{margin-top:0}
+.club-hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:26px;padding:24px 18px 24px 20px;border-radius:14px;background:var(--c1);box-shadow:inset 0 0 0 3px #fff,0 12px 28px -6px rgba(0,0,0,.6);max-width:1180px}
+.club-hero::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;right:-40px;width:106px;background:var(--c2);transform:skewX(-14deg);box-shadow:-9px 0 0 var(--c1),-16px 0 0 var(--c2)}
+.club-hero::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 3px #fff;pointer-events:none}
+.club-name{color:var(--on1);max-width:none}
+@media (min-width:900px){
+.club-hero{padding:38px 40px 38px 34px;gap:90px}
+.club-hero::before{width:220px;right:-50px;box-shadow:-18px 0 0 var(--c1),-32px 0 0 var(--c2)}
+}
+.club-meta{margin-top:16px;font-size:16px;font-weight:500}
+.fig{font-weight:800;color:var(--ink)}
+.seg{height:16px;gap:3px}
+.seg span{border-radius:4px}
+.kv dd{font-weight:700}
+.foot{color:#fff}
+.credit{color:rgba(255,255,255,.85)}
+@media (max-width:599.98px){
+.sc-row{grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr);gap:6px}
+.sc-row{font-size:14px}
+.sc-team{gap:5px}
+.sc-mid{font-size:16px}
+.sc-row.pre .sc-mid{font-size:14.5px}
+}
+.tb-cur{white-space:nowrap}
+@media (max-width:340px){
+.logo{height:23px}
+.tb-btn{padding:0 8px 0 9px;gap:5px;font-size:13px}
+.tb-in{gap:5px;padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+@media (forced-colors:active){
+.seg span{forced-color-adjust:none}
+}
+.drow{display:grid;grid-template-columns:27px 24px minmax(0,1fr) auto;column-gap:10px;align-items:center;min-height:45px;padding:0 16px 0 11px;border-bottom:1px solid var(--rule);font-size:15px;text-decoration:none;color:var(--ink)}
+.drow:last-child{border-bottom:0}
+.drow.head{min-height:30px;background:var(--wash);font-size:12px;font-weight:600;border-bottom:0}
+.drow .pos{text-align:center;font-weight:700;font-variant-numeric:tabular-nums;font-size:13.5px}
+.drow .pos b{display:block;height:22px;line-height:22px;border-radius:5px;background:var(--wash)}
+.drow .nm{font-weight:600;white-space:nowrap}
+.drow .amt{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.drow.head .nm,.drow.head .amt{font-weight:600}
+a.drow .nm{font-weight:800;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px}
+a.drow:hover,a.drow[aria-current="page"]{background:var(--wash)}
+a.drow[aria-current="page"]{box-shadow:inset 4px 0 0 var(--ink)}
+.d-all{display:block;width:calc(100% - 32px);min-height:44px;margin:14px 16px 2px;border:0;border-radius:8px;background:var(--ink);color:#fff;font-weight:700;cursor:pointer}
+.d-key{padding:12px 16px 0;margin:0;font-size:12.5px;line-height:1.45;color:var(--ink-2)}
+.d-cash{margin:0 -18px}
+.d-cash .drow{padding:0 18px 0 13px}
+@media (min-width:900px){
+.d-cash{margin:0 -26px}
+.d-cash .drow{padding:0 26px 0 21px}
+}
+.d-sess{margin:12px 0 0;padding:0 10px;font-size:13px;font-weight:600;color:var(--ink-2)}
+.d-tbd{margin:0;padding:13px 10px;font-size:14.5px;color:var(--ink-2)}
+.d-old{margin:0 0 6px}
+.d-old summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:0 12px;border-radius:8px;background:var(--ink);color:#fff;font-weight:700;font-size:14.5px;cursor:pointer;list-style:none}
+.d-old summary::-webkit-details-marker{display:none}
+.d-old summary::after{content:"";flex:none;width:9px;height:9px;border-right:2.5px solid var(--sun);border-bottom:2.5px solid var(--sun);transform:translateY(-3px) rotate(45deg)}
+.d-old[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.d-next{margin:16px 0 0;padding:14px 16px;border-radius:10px;background:var(--sun);color:var(--ink);font-size:15px;line-height:1.4}
+.d-next b{font-weight:800}
+.sc-row .sc-team .flag{align-self:center}
+.sc-row.wait .sc-mid{font-size:15px}
+.d-players{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.d-players a{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;min-height:104px;padding:14px 16px 13px;border-radius:12px;background:linear-gradient(112deg,var(--c1) 0 73%,var(--c2) 73.2% 77%,var(--c1) 77.2% 80%,var(--c2) 80.2%);color:var(--on1);text-decoration:none;box-shadow:0 3px 0 rgba(0,0,0,.28)}
+.d-players b{font:700 27px/1 var(--display);font-stretch:condensed;text-transform:uppercase;white-space:nowrap}
+.d-players span{display:block;margin-top:6px;font-size:13.5px;font-weight:600;max-width:72%}
+.d-players a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.d-sub{margin:22px 0 10px;font-size:15px;font-weight:700}
+.dart .club-hero .flag{width:66px;height:44px;border-radius:5px}
+@media (min-width:900px){
+.dart .club-hero .flag{width:120px;height:80px;border-radius:8px}
+}
+.dart .boxes{margin-top:18px}
+.dart .kv{border-top:0;padding-top:0}
+.dart .kv dd small{max-width:none}
+.dart .kv dd .flag{display:inline-block;vertical-align:-1px;margin-right:7px}
+.dart .box .sc-list{margin:0}
+.dart .d-wide{grid-column:1 / -1}
+.d-points{margin:0;padding:0;list-style:none;font-size:15px;line-height:1.45}
+.d-points li{padding:9px 0;border-top:1px solid var(--rule)}
+.d-points li:first-child{border-top:0;padding-top:0}
+.d-rd{margin:12px 0 0;font-size:12.5px;font-weight:700;color:var(--ink-2)}
+.d-rd:first-of-type{margin-top:0}
+@media (max-width:379.98px){
+.drow{font-size:14px;column-gap:8px}
+.kv{gap:7px 10px}
+}
+.d-cash .amt{position:relative;padding-right:9px}
+.d-cash .amt .dag{position:static;margin-right:-8px;display:inline-block;width:8px;text-align:right}
+#d-scores .sc-team span,#d-wc .sc-team span{white-space:nowrap}
+@media (max-width:599.98px){
+.sc-row .sc-team .flag{display:none}
+}
+/* ---------- Who Owns Darts: the board's own colours, on a dartboard under the stage lights ---------- */
+:root{--ink:#0e0e0c;--ink-2:#55503f;--rule:#e4decc;--rule-2:#c9c1aa;--wash:#f5f0e1;--accent:#c8102e;--bar:#0b0b0a;--turf:#0b0b0a}
+body{background:#0b0b0a}
+body::before{content:none}
+#oche{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:#0b0b0a}
+#oche svg{position:absolute;left:var(--cx);top:var(--cy);width:max(150vw,118vh);height:max(150vw,118vh);transform:translate(-50%,-50%)}
+#oche::after{content:"";position:absolute;inset:0;background:radial-gradient(75% 60% at var(--cx) 0,rgba(255,236,190,.13),rgba(255,236,190,0) 70%),linear-gradient(rgba(0,0,0,0) 40%,rgba(0,0,0,.55))}
+@media (min-width:900px){ #oche svg{width:max(74vw,122vh);height:max(74vw,122vh)} }
+.d-sess{color:var(--ink-2)}
+.foot-more{border-color:rgba(255,255,255,.28)}
+.tb-list .tb-out{border-top:1px solid var(--rule);margin-top:6px;padding-top:6px}
+.league,.card{scroll-margin-top:14px}
+/* a short menu, so it opens out along the bar well before the football site's does */
+@media (min-width:1180px){
+  .tb-btn{display:none}
+  .tb-nav{justify-self:start;margin:0 0 0 calc(var(--gutter) - 14px)}
+  .tb-list{display:flex;position:static;width:auto;background:none;color:#fff;box-shadow:none;padding:0;border-radius:0}
+  .tb-list a{min-height:52px;padding:0 14px;font-size:15px;font-weight:700;color:#fff;white-space:nowrap}
+  .tb-list a:hover{background:none;color:var(--sun)}
+  .tb-list a:focus-visible{outline-color:#fff}
+  .tb-list .tb-out{border-top:0;margin:0 0 0 11px;padding:0 0 0 11px;position:relative}
+  .tb-list .tb-out::before{content:"";position:absolute;left:0;top:17px;bottom:17px;width:1px;background:rgba(255,255,255,.35)}
+}
+.league,.card,.box{box-shadow:0 0 0 1px rgba(255,255,255,.13),0 12px 28px -6px rgba(0,0,0,.8)}
+.lede,.brand .dek,.club-meta,.back,.foot{text-shadow:0 1px 3px rgba(0,0,0,.9)}
+</style>
+<script>window.goatcounter = { path: p => 'whoownsdarts.com' + p };   // keeps this site's visits apart from the other sites on the same counter</script>
+<script data-goatcounter="https://s77ffy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body data-view="home">
+<div id="oche" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="tb-in">
+    <a class="tb-word" href="#/" aria-label="Who Owns Darts"><svg class="logo" viewBox="0 0 854 218" aria-hidden="true"><g transform="translate(-2 4) scale(2.18)"><path d="M43.2 7A43.5 43.5 0 0 1 56.8 7L51.3 42.1A8 8 0 0 0 48.7 42.1ZM93 56.8A43.5 43.5 0 0 1 88.8 69.7L57.1 53.6A8 8 0 0 0 57.9 51.3ZM80.8 80.8A43.5 43.5 0 0 1 69.7 88.8L53.6 57.1A8 8 0 0 0 55.7 55.7ZM56.8 93A43.5 43.5 0 0 1 43.2 93L48.7 57.9A8 8 0 0 0 51.3 57.9ZM30.3 88.8A43.5 43.5 0 0 1 19.2 80.8L44.3 55.7A8 8 0 0 0 46.4 57.1ZM11.2 69.7A43.5 43.5 0 0 1 7 56.8L42.1 51.3A8 8 0 0 0 42.9 53.6ZM7 43.2A43.5 43.5 0 0 1 11.2 30.3L42.9 46.4A8 8 0 0 0 42.1 48.7ZM19.2 19.2A43.5 43.5 0 0 1 30.3 11.2L46.4 42.9A8 8 0 0 0 44.3 44.3Z" fill="#06140d"/><path d="M93 43.2A43.5 43.5 0 0 1 93 56.8L57.9 51.3A8 8 0 0 0 57.9 48.7ZM88.8 69.7A43.5 43.5 0 0 1 80.8 80.8L55.7 55.7A8 8 0 0 0 57.1 53.6ZM69.7 88.8A43.5 43.5 0 0 1 56.8 93L51.3 57.9A8 8 0 0 0 53.6 57.1ZM43.2 93A43.5 43.5 0 0 1 30.3 88.8L46.4 57.1A8 8 0 0 0 48.7 57.9ZM19.2 80.8A43.5 43.5 0 0 1 11.2 69.7L42.9 53.6A8 8 0 0 0 44.3 55.7ZM7 56.8A43.5 43.5 0 0 1 7 43.2L42.1 48.7A8 8 0 0 0 42.1 51.3ZM11.2 30.3A43.5 43.5 0 0 1 19.2 19.2L44.3 44.3A8 8 0 0 0 42.9 46.4ZM30.3 11.2A43.5 43.5 0 0 1 43.2 7L48.7 42.1A8 8 0 0 0 46.4 42.9Z" fill="#f4f1e3"/><path d="M43.2 7A43.5 43.5 0 0 1 56.8 7L55.9 13A37.5 37.5 0 0 0 44.1 13ZM45.8 23.3A27 27 0 0 1 54.2 23.3L53.4 28.3A22 22 0 0 0 46.6 28.3ZM93 56.8A43.5 43.5 0 0 1 88.8 69.7L83.4 67A37.5 37.5 0 0 0 87 55.9ZM76.7 54.2A27 27 0 0 1 74.1 62.3L69.6 60A22 22 0 0 0 71.7 53.4ZM80.8 80.8A43.5 43.5 0 0 1 69.7 88.8L67 83.4A37.5 37.5 0 0 0 76.5 76.5ZM69.1 69.1A27 27 0 0 1 62.3 74.1L60 69.6A22 22 0 0 0 65.6 65.6ZM56.8 93A43.5 43.5 0 0 1 43.2 93L44.1 87A37.5 37.5 0 0 0 55.9 87ZM54.2 76.7A27 27 0 0 1 45.8 76.7L46.6 71.7A22 22 0 0 0 53.4 71.7ZM30.3 88.8A43.5 43.5 0 0 1 19.2 80.8L23.5 76.5A37.5 37.5 0 0 0 33 83.4ZM37.7 74.1A27 27 0 0 1 30.9 69.1L34.4 65.6A22 22 0 0 0 40 69.6ZM11.2 69.7A43.5 43.5 0 0 1 7 56.8L13 55.9A37.5 37.5 0 0 0 16.6 67ZM25.9 62.3A27 27 0 0 1 23.3 54.2L28.3 53.4A22 22 0 0 0 30.4 60ZM7 43.2A43.5 43.5 0 0 1 11.2 30.3L16.6 33A37.5 37.5 0 0 0 13 44.1ZM23.3 45.8A27 27 0 0 1 25.9 37.7L30.4 40A22 22 0 0 0 28.3 46.6ZM19.2 19.2A43.5 43.5 0 0 1 30.3 11.2L33 16.6A37.5 37.5 0 0 0 23.5 23.5ZM30.9 30.9A27 27 0 0 1 37.7 25.9L40 30.4A22 22 0 0 0 34.4 34.4Z" fill="#e0202f"/><path d="M93 43.2A43.5 43.5 0 0 1 93 56.8L87 55.9A37.5 37.5 0 0 0 87 44.1ZM76.7 45.8A27 27 0 0 1 76.7 54.2L71.7 53.4A22 22 0 0 0 71.7 46.6ZM88.8 69.7A43.5 43.5 0 0 1 80.8 80.8L76.5 76.5A37.5 37.5 0 0 0 83.4 67ZM74.1 62.3A27 27 0 0 1 69.1 69.1L65.6 65.6A22 22 0 0 0 69.6 60ZM69.7 88.8A43.5 43.5 0 0 1 56.8 93L55.9 87A37.5 37.5 0 0 0 67 83.4ZM62.3 74.1A27 27 0 0 1 54.2 76.7L53.4 71.7A22 22 0 0 0 60 69.6ZM43.2 93A43.5 43.5 0 0 1 30.3 88.8L33 83.4A37.5 37.5 0 0 0 44.1 87ZM45.8 76.7A27 27 0 0 1 37.7 74.1L40 69.6A22 22 0 0 0 46.6 71.7ZM19.2 80.8A43.5 43.5 0 0 1 11.2 69.7L16.6 67A37.5 37.5 0 0 0 23.5 76.5ZM30.9 69.1A27 27 0 0 1 25.9 62.3L30.4 60A22 22 0 0 0 34.4 65.6ZM7 56.8A43.5 43.5 0 0 1 7 43.2L13 44.1A37.5 37.5 0 0 0 13 55.9ZM23.3 54.2A27 27 0 0 1 23.3 45.8L28.3 46.6A22 22 0 0 0 28.3 53.4ZM11.2 30.3A43.5 43.5 0 0 1 19.2 19.2L23.5 23.5A37.5 37.5 0 0 0 16.6 33ZM25.9 37.7A27 27 0 0 1 30.9 30.9L34.4 34.4A22 22 0 0 0 30.4 40ZM30.3 11.2A43.5 43.5 0 0 1 43.2 7L44.1 13A37.5 37.5 0 0 0 33 16.6ZM37.7 25.9A27 27 0 0 1 45.8 23.3L46.6 28.3A22 22 0 0 0 40 30.4Z" fill="#0b9a4a"/><path d="M50 50L93 43.2A43.5 43.5 0 1 1 56.8 7Z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="50" r="8.5" fill="#0b9a4a"/><circle cx="50" cy="50" r="4" fill="#e0202f"/><path d="M62 38L61.8 2.1A43.5 43.5 0 0 1 97.9 38.2Z" fill="#ffe01b"/></g><g transform="translate(248 0)"><g transform="translate(38 0) skewX(-10)"><path d="M12 0L12 77L23 88L59 88L70 77L70 0M41 26L41 88M104.7 0L104.7 100M140.7 0L140.7 100M104.7 50L140.7 50M186.4 12L202.4 12L213.4 23L213.4 77L202.4 88L186.4 88L175.4 77L175.4 23ZM289.9 12L305.9 12L316.9 23L316.9 77L305.9 88L289.9 88L278.9 77L278.9 23ZM351.6 0L351.6 77L362.6 88L398.6 88L409.6 77L409.6 0M380.6 26L380.6 88M444.3 100L444.3 0M483.3 100L483.3 0M568 12L529 12L518 23L518 39L529 50L545 50L556 61L556 77L545 88L506 88" fill="none" stroke="#fff" stroke-width="24"/><path d="M445.5 0L458.3 0L482.1 100L469.3 100Z" fill="#fff"/><path d="M12 130L77 130L92 145L92 191L77 206L12 206ZM128 218L128 141L139 130L197 130L208 141L208 218M128 180L208 180M244 218L244 130L313 130L324 141L324 163L313 174L244 174M298 174L324 218M348 130L452 130M400 130L400 218M568 130L487 130L476 141L476 157L487 168L545 168L556 179L556 195L545 206L464 206" fill="none" stroke="#ffe01b" stroke-width="24"/></g></g></svg></a>
+    <nav class="tb-nav" id="tb-nav" aria-label="Site">
+      <button class="tb-btn" id="tb-btn" type="button" aria-expanded="false" aria-controls="tb-list"><span class="tb-cur">Menu</span><span class="tb-chev" aria-hidden="true"></span></button>
+      <ul class="tb-list" id="tb-list">
+        <li><a href="#/results">Results</a></li>
+        <li><a href="#/ranking">World ranking</a></li>
+        <li><a href="#/money">Prize money</a></li>
+        <li><a href="#/players">Players</a></li>
+        <li class="tb-out"><a href="https://whoownsfootball.com/">Who Owns Football</a></li>
+      </ul>
+    </nav>
+    <a class="tb-coffee" href="https://buymeacoffee.com/benstiffi" target="_blank" rel="noopener" aria-label="Buy me a coffee" title="Buy me a coffee" data-goatcounter-click="whoownsdarts-coffee" data-goatcounter-title="Who Owns Darts: buy me a coffee"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9.5h13v4.6a5.9 5.9 0 0 1-5.9 5.9H9.4a5.9 5.9 0 0 1-5.9-5.9Z" fill="currentColor"/><path d="M16.6 11.2h1.3a2.75 2.75 0 0 1 0 5.5h-1.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7.6 3.4c-1 1.1-1 2.3 0 3.4M11.6 3.4c-1 1.1-1 2.3 0 3.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Buy me a coffee</span></a>
+  </div>
+</header>
+<div class="app">
+  <aside class="side" id="side" aria-label="World ranking">
+    <div class="brand">
+      <p class="comp-title display" id="comp-title" aria-hidden="true"></p>
+      <p class="dek" id="dek"></p>
+    </div>
+    <div id="tables"></div>
+  </aside>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+<script>
+(() => {
+'use strict';
+
+/* ======================= Build & ownership protection ======================= */
+const APP_VERSION = '1.0.1';
+const BUILD_TAG = 'WOD·Ben Stiff @ Room46.uk·1.0.1·2026-12-31·d4a7c2';
+const LOCK_HOST = '';   // e.g. 'whoownsdarts.com'  (empty = no lock)
+const HOME_URL  = '';   // e.g. 'https://whoownsdarts.com/'
+const CREDIT = '© 2026 Ben Stiff @ Room46.uk';
+document.documentElement.setAttribute('data-build', BUILD_TAG);
+
+/* ======================= Dates the figures were taken: change these when the lists below are updated ======================= */
+const D_ASOF = '31/12/26', D_CAREER = '12/26';
+
+const r3 = n => (+n).toFixed(3).replace(/\.?0+$/, '');
+const hStripes = (cols) => cols.map((c, i) => `<rect y="${r3(20 / cols.length * i)}" width="30" height="${r3(20 / cols.length + .03)}" fill="${c}"/>`).join('');
+const vStripes = (cols) => cols.map((c, i) => `<rect x="${10 * i}" width="10.03" height="20" fill="${c}"/>`).join('');
+const nStripes = (n, a, b) => { let s = `<rect width="30" height="20" fill="${a}"/>`; for (let i = 1; i < n; i += 2) s += `<rect y="${r3(20 / n * i)}" width="30" height="${r3(20 / n)}" fill="${b}"/>`; return s; };
+function star(cx, cy, r, fill, rot = -90) {
+  const p = [];
+  for (let i = 0; i < 10; i++) { const rr = i % 2 ? r * .42 : r; const a = (rot + i * 36) * Math.PI / 180; p.push(r3(cx + rr * Math.cos(a)) + ',' + r3(cy + rr * Math.sin(a))); }
+  return `<polygon points="${p.join(' ')}" fill="${fill}"/>`;
+}
+const FLAGS = {
+  'gb-nir': ['Northern Ireland', `<rect width="30" height="20" fill="#fff"/><rect x="13" width="4" height="20" fill="#CE1124"/><rect y="8" width="30" height="4" fill="#CE1124"/><path d="M15 4.6L18.2 8.1H21.8L20 10L21.8 11.9H18.2L15 15.4L11.8 11.9H8.2L10 10L8.2 8.1H11.8Z" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#CE1124"/>`],
+  pl: ['Poland', `<rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#DC143C"/>`],
+  jp: ['Japan', `<rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="6" fill="#BC002D"/>`],
+  hk: ['Hong Kong', `<rect width="30" height="20" fill="#DE2910"/>${[0, 72, 144, 216, 288].map(a => `<ellipse cx="15" cy="6.6" rx="1.9" ry="3.3" fill="#fff" transform="rotate(${a} 15 10)"/>`).join('')}`],
+  us: ['United States', (() => { let s = nStripes(13, '#B22234', '#fff') + `<rect width="12" height="${r3(140 / 13)}" fill="#3C3B6E"/>`;
+        for (let r = 0; r < 5; r++) { const odd = r % 2; for (let c = 0; c < (odd ? 4 : 5); c++) s += `<circle cx="${r3((odd ? 2.55 : 1.4) + c * 2.3)}" cy="${r3(1.2 + r * 2.1)}" r=".55" fill="#fff"/>`; } return s; })()],
+  'gb-eng': ['England', `<rect width="30" height="20" fill="#fff"/><rect x="13" width="4" height="20" fill="#CE1124"/><rect y="8" width="30" height="4" fill="#CE1124"/>`],
+  gb: ['United Kingdom', `<rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.3"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6.5"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.8"/>`],
+  ae: ['United Arab Emirates', `<rect width="30" height="20" fill="#fff"/><rect width="30" height="6.67" fill="#00732F"/><rect y="13.33" width="30" height="6.67" fill="#000"/><rect width="7.5" height="20" fill="#EF3340"/>`],
+  sa: ['Saudi Arabia', `<rect width="30" height="20" fill="#006C35"/><path d="M8 8.4c1.2-1.6 2.4 1.6 3.6 0s2.4 1.6 3.6 0 2.4 1.6 3.6 0 2.4 1.6 3.6 0" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/><path d="M9 13.2H21.5" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/><path d="M20.4 12.1v2.2" stroke="#fff" stroke-width="1"/>`],
+  gr: ['Greece', nStripes(9, '#0D5EAF', '#fff') + `<rect width="11.11" height="11.11" fill="#0D5EAF"/><rect x="4.44" width="2.22" height="11.11" fill="#fff"/><rect y="4.44" width="11.11" height="2.22" fill="#fff"/>`],
+  eg: ['Egypt', hStripes(['#CE1126', '#fff', '#000']) + `<path d="M15 7.5l1.7 1.3-.45 2.5h-2.5l-.45-2.5z" fill="#C09300"/>`],
+  ch: ['Switzerland', `<rect width="30" height="20" fill="#DA291C"/><rect x="13" y="4" width="4" height="12" fill="#fff"/><rect x="9" y="8" width="12" height="4" fill="#fff"/>`],
+  fr: ['France', vStripes(['#0055A4', '#fff', '#EF4135'])],
+  uy: ['Uruguay', nStripes(9, '#fff', '#0038A8') + `<rect width="11.11" height="11.11" fill="#fff"/><circle cx="5.55" cy="5.55" r="2.7" fill="#FCD116" stroke="#7B3F00" stroke-width=".3"/>`],
+  tr: ['Turkey', `<rect width="30" height="20" fill="#E30A17"/><circle cx="11" cy="10" r="5" fill="#fff"/><circle cx="12.3" cy="10" r="4" fill="#E30A17"/>` + star(17.3, 10, 2.3, '#fff', 180)],
+  cz: ['Czech Republic', `<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#D7141A"/><path d="M0 0L15 10L0 20z" fill="#11457E"/>`],
+  cn: ['China', `<rect width="30" height="20" fill="#DE2910"/>` + star(5, 5, 3, '#FFDE00') + star(10, 2, 1, '#FFDE00', -60) + star(12, 4, 1, '#FFDE00', -80) + star(12, 7, 1, '#FFDE00', -100) + star(10, 9, 1, '#FFDE00', -120)],
+  in: ['India', hStripes(['#FF9933', '#fff', '#138808']) + `<circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width=".6"/><circle cx="15" cy="10" r=".6" fill="#000080"/>`],
+  br: ['Brazil', `<rect width="30" height="20" fill="#009C3B"/><path d="M15 2.2L27.6 10 15 17.8 2.4 10z" fill="#FFDF00"/><circle cx="15" cy="10" r="4.4" fill="#002776"/><path d="M10.8 9.2c2.8-.9 5.9-.6 8.4.9" fill="none" stroke="#fff" stroke-width=".7"/>`],
+  my: ['Malaysia', nStripes(14, '#CC0001', '#fff') + `<rect width="15" height="11.43" fill="#010066"/><circle cx="5.3" cy="5.7" r="3.3" fill="#FFCC00"/><circle cx="6.3" cy="5.7" r="2.75" fill="#010066"/>` + star(10.7, 5.7, 2.2, '#FFCC00')],
+  it: ['Italy', vStripes(['#009246', '#fff', '#CE2B37'])],
+  rs: ['Serbia', hStripes(['#C6363C', '#0C4076', '#fff']) + `<path d="M8 6.2h4v4.6c0 1.7-2 2.6-2 2.6s-2-.9-2-2.6z" fill="#C6363C" stroke="#EDB92E" stroke-width=".5"/><path d="M10 6.7v5.2M8.6 8.6h2.8" stroke="#fff" stroke-width=".6"/>`],
+  ca: ['Canada', `<rect width="30" height="20" fill="#fff"/><rect width="7.5" height="20" fill="#D52B1E"/><rect x="22.5" width="7.5" height="20" fill="#D52B1E"/><path d="M15 3.8L16.1 5.9 17.4 5.4 17 8.6 18.9 6.9 19.3 8 21.3 7.7 20.6 9.6 21.5 10.2 18.4 12.4 18.8 13.5 15.5 12.9 15.6 16.2H14.4L14.5 12.9 11.2 13.5 11.6 12.4 8.5 10.2 9.4 9.6 8.7 7.7 10.7 8 11.1 6.9 13 8.6 12.6 5.4 13.9 5.9Z" fill="#D52B1E"/>`],
+  at: ['Austria', hStripes(['#ED2939', '#fff', '#ED2939'])],
+  mx: ['Mexico', vStripes(['#006847', '#fff', '#CE1126']) + `<ellipse cx="15" cy="10" rx="1.9" ry="1.7" fill="#8C5A2B"/>`],
+  hr: ['Croatia', hStripes(['#FF0000', '#fff', '#171796']) + (() => { let s = ''; for (let r = 0; r < 6; r++) for (let c = 0; c < 5; c++) s += `<rect x="${12.5 + c}" y="${5.5 + r}" width="1" height="1" fill="${(r + c) % 2 ? '#fff' : '#FF0000'}"/>`; return s; })()],
+  es: ['Spain', `<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>`],
+  de: ['Germany', hStripes(['#000', '#DD0000', '#FFCE00'])],
+  pt: ['Portugal', `<rect width="30" height="20" fill="#DA291C"/><rect width="12" height="20" fill="#046A38"/><circle cx="12" cy="10" r="3.9" fill="none" stroke="#FFE900" stroke-width="1.2"/><path d="M10.3 7.9h3.4v2.9c0 1.3-1.7 2-1.7 2s-1.7-.7-1.7-2z" fill="#fff" stroke="#DA291C" stroke-width=".7"/>`],
+  nl: ['Netherlands', hStripes(['#AE1C28', '#fff', '#21468B'])],
+  be: ['Belgium', vStripes(['#000', '#FDDA24', '#EF3340'])],
+  ua: ['Ukraine', `<rect width="30" height="10" fill="#0057B7"/><rect y="10" width="30" height="10" fill="#FFD700"/>`],
+  az: ['Azerbaijan', hStripes(['#00B5E2', '#EF3340', '#509E2F']) + `<circle cx="14" cy="10" r="2.6" fill="#fff"/><circle cx="14.75" cy="10" r="2.1" fill="#EF3340"/>` + star(17.4, 10, 1.2, '#fff')],
+  sk: ['Slovakia', hStripes(['#fff', '#0B4EA2', '#EE1C25']) + `<path d="M7.2 4.6h6.6v6.6c0 2.7-3.3 4.1-3.3 4.1s-3.3-1.4-3.3-4.1z" fill="#EE1C25" stroke="#fff" stroke-width=".6"/><path d="M10.5 6v6.4M8.9 7.7h3.2M8.4 9.7h4.2" stroke="#fff" stroke-width=".8"/><path d="M7.9 13.2c.8-1 1.7-1 2.6 0 .9-1 1.8-1 2.6 0" fill="none" stroke="#0B4EA2" stroke-width="1.3"/>`],
+  qa: ['Qatar', `<rect width="30" height="20" fill="#8A1538"/>` + (() => { let d = 'M0 0H7.5'; for (let i = 0; i < 9; i++) d += `L10.6 ${r3((i + .5) * 20 / 9)}L7.5 ${r3((i + 1) * 20 / 9)}`; return `<path d="${d}H0Z" fill="#fff"/>`; })()],
+  id: ['Indonesia', `<rect width="30" height="10" fill="#CE1126"/><rect y="10" width="30" height="10" fill="#fff"/>`],
+  th: ['Thailand', `<rect width="30" height="20" fill="#A51931"/><rect y="3.33" width="30" height="13.34" fill="#F4F5F8"/><rect y="6.67" width="30" height="6.66" fill="#2D2A4A"/>`],
+  lu: ['Luxembourg', hStripes(['#EF3340', '#fff', '#00A3E0'])],
+  il: ['Israel', `<rect width="30" height="20" fill="#fff"/><rect y="2" width="30" height="2.6" fill="#0038B8"/><rect y="15.4" width="30" height="2.6" fill="#0038B8"/><path d="M15 6.1L18.4 11.9H11.6Z M15 13.9L11.6 8.1H18.4Z" fill="none" stroke="#0038B8" stroke-width=".9" stroke-linejoin="round"/>`],
+  ie: ['Ireland', vStripes(['#169B62', '#fff', '#FF883E'])],
+  au: ['Australia', `<rect width="30" height="20" fill="#012169"/><g transform="scale(.5)"><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.3"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6.5"/><path d="M15 0V20M0 10H30" stroke="#C8102E" stroke-width="3.8"/></g>` + star(7.5, 15, 2.3, '#fff') + star(22.5, 4.2, 1.05, '#fff') + star(19.2, 9, 1.05, '#fff') + star(25.8, 7.8, 1.05, '#fff') + star(22.5, 16, 1.15, '#fff')],
+  dk: ['Denmark', `<rect width="30" height="20" fill="#C8102E"/><rect x="9" width="3.4" height="20" fill="#fff"/><rect y="8.3" width="30" height="3.4" fill="#fff"/>`],
+  se: ['Sweden', `<rect width="30" height="20" fill="#006AA7"/><rect x="9" width="3.4" height="20" fill="#FECC02"/><rect y="8.3" width="30" height="3.4" fill="#FECC02"/>`],
+  no: ['Norway', `<rect width="30" height="20" fill="#BA0C2F"/><rect x="8.2" width="5" height="20" fill="#fff"/><rect y="7.5" width="30" height="5" fill="#fff"/><rect x="9.45" width="2.5" height="20" fill="#00205B"/><rect y="8.75" width="30" height="2.5" fill="#00205B"/>`],
+  is: ['Iceland', `<rect width="30" height="20" fill="#02529C"/><rect x="8.2" width="5" height="20" fill="#fff"/><rect y="7.5" width="30" height="5" fill="#fff"/><rect x="9.45" width="2.5" height="20" fill="#DC1E35"/><rect y="8.75" width="30" height="2.5" fill="#DC1E35"/>`],
+  fi: ['Finland', `<rect width="30" height="20" fill="#fff"/><rect x="8.5" width="4.2" height="20" fill="#002F6C"/><rect y="7.9" width="30" height="4.2" fill="#002F6C"/>`],
+  jo: ['Jordan', hStripes(['#000', '#fff', '#007A3D']) + `<path d="M0 0L14 10L0 20Z" fill="#CE1126"/>` + star(4.7, 10, 1.35, '#fff')],
+  kw: ['Kuwait', hStripes(['#007A3D', '#fff', '#CE1126']) + `<path d="M0 0L7.5 6.67V13.33L0 20Z" fill="#000"/>`],
+  ge: ['Georgia', `<rect width="30" height="20" fill="#fff"/><rect x="13" width="4" height="20" fill="#FF0000"/><rect y="8" width="30" height="4" fill="#FF0000"/>` + [[6.5, 4], [23.5, 4], [6.5, 16], [23.5, 16]].map(([x, y]) => `<path d="M${x} ${y - 2}v4M${x - 2} ${y}h4" stroke="#FF0000" stroke-width="1.2"/>`).join('')],
+  kz: ['Kazakhstan', `<rect width="30" height="20" fill="#00AFCA"/><circle cx="15.5" cy="8.6" r="2.8" fill="#FEC50C"/>` + (() => { let s = ''; for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8; s += `M${r3(15.5 + 3.5 * Math.cos(a))} ${r3(8.6 + 3.5 * Math.sin(a))}L${r3(15.5 + 4.6 * Math.cos(a))} ${r3(8.6 + 4.6 * Math.sin(a))}`; } return `<path d="${s}" stroke="#FEC50C" stroke-width=".7"/>`; })() + `<path d="M11.4 13.8c2.7 1.5 5.5 1.5 8.2 0" fill="none" stroke="#FEC50C" stroke-width="1"/><path d="M2.3 1.5V18.5" stroke="#FEC50C" stroke-width="1.1" stroke-dasharray="1.3 .9"/>`],
+  'gb-sct': ['Scotland', `<rect width="30" height="20" fill="#005EB8"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="3.4"/>`],
+  'gb-wls': ['Wales', `<rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#00B140"/><path d="M7.6 6.6L9.9 5.4L11.5 6.1L12.3 8L14 8.1L15 4.1L16.9 6L19.5 3.9L19.1 7.6L21 8.4L23.2 6.7L23.7 8.2L22.1 10.4L20.7 11.6L20.9 14.7L19.5 14.7L19.1 12.4L14.5 12.6L13.5 15L12 15L12.4 12.2L10.8 10.6L9.6 8.5L8.2 8.5Z" fill="#D30731"/>`],
+};
+function flag(code, w = 18) {
+  const f = FLAGS[code]; if (!f) return '';
+  return `<svg class="flag" viewBox="0 0 30 20" width="${w}" height="${r3(w * 2 / 3)}" role="img" aria-label="${f[0]}"><title>${f[0]}</title>${f[1]}</svg>`;
+}
+
+/* ======================= Helpers ======================= */
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const ordinal = n => { const s = ['th','st','nd','rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); };
+const lumOf = h => { const v = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(u => u <= .03928 ? u / 12.92 : Math.pow((u + .055) / 1.055, 2.4));
+  return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
+const onOf = hex => lumOf(hex) > .24 ? '#06140d' : '#fff';
+const UK_DAY = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short', day: 'numeric', month: 'short' });
+const UK_HM = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit' });
+const UK_YMD = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit' });
+const ukYmd = d => UK_YMD.format(d).replace(/\D/g, '');
+const ymdAdd = (d, n) => new Date(Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8) + n)).toISOString().slice(0, 10).replace(/-/g, '');
+function scDayLabel(date) {
+  const k = ukYmd(new Date(date)), t = ukYmd(new Date());
+  const word = k === t ? 'Today' : k === ymdAdd(t, -1) ? 'Yesterday' : k === ymdAdd(t, 1) ? 'Tomorrow' : '';
+  const day = UK_DAY.format(new Date(date));
+  return word ? `${word}, ${day}` : day;
+}
+const SQ_MIN_PX = 11;
+function sqTextW(el) { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect().width; }
+function sqShrink(el, room) {   // sets el's type just small enough for its contents to fit the room, down to 11px; true if they fit
+  el.style.fontSize = '';
+  const w = sqTextW(el);
+  if (w <= room) return true;
+  const base = parseFloat(getComputedStyle(el).fontSize), floor = Math.min(base, SQ_MIN_PX);
+  let px = Math.max(floor, Math.floor(base * room / w * 4) / 4);
+  el.style.fontSize = px + 'px';
+  while (px > floor && sqTextW(el) > room) { px = Math.max(floor, px - .25); el.style.fontSize = px + 'px'; }
+  return sqTextW(el) <= room;
+}
+
+/* ======================= The data =======================
+   PDC ranking tournaments only (no MODUS, Premier League or World Series matches).
+   Ranking and money are saved figures; World Championship results also load from Wikipedia while the page is open. */
+const D_DAG = '<sup class="dag" aria-hidden="true">†</sup><span class="vh"> (press figure, not confirmed)</span>';
+const dLink = (t, u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+const D_SRC = {
+  rank: ['Darts Rankings', 'https://www.dartsrankings.com/'],
+  pdc: ['PDC player profiles', 'https://www.pdc.tv/players'],
+  career: ['Compound, from PDC player profiles', 'https://compound.ie/sport/darts/world-darts-championship-prize-money-2027/'],
+  gms: ['GiveMeSport', 'https://www.givemesport.com/richest-darts-players-history-net-worth-ranked/'],
+  wc: ['Wikipedia, 2027 PDC World Darts Championship', 'https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship'],
+  ld: ['Live Darts', 'https://www.live-darts.com/pdc-darts-news/pdc-world-championship/world-championship-results-and-tournament-schedule-of-play-2027/'],
+  ap: ['Alexandra Palace', 'https://www.alexandrapalace.com/blog/all-you-need-to-know-world-darts-championship/'],
+  cal: ['Darts News, 2027 calendar', 'https://dartsnews.com/pdc/pdc-calendar-2027-unveiled-brand-new-major-unveiled-as-european-tour-also-takes-event-to-france-for-first-time'],
+  pl: ['Darts News, 2026 Premier League', 'https://dartsnews.com/pdc/premier-league-darts-2026-final-results-table-schedule-prize-money-and-how-to-watch-final-on-tv'],
+  self: ['Dart Rankings, Archie Self', 'https://dartrankings.co.uk/players/archie-self'],
+  target: ['Target Darts, Jayden Walker', 'https://www.target-darts.co.uk/jayden-walker'],
+  sky: ['Sky Sports, Jayden Walker', 'https://www.skysports.com/darts/news/13618807/jayden-walker-14-retains-international-darts-school-league-title-at-lakeside-with-unstoppable-performance'],
+  jdc: ['Junior Darts Corporation', 'https://www.juniordarts.com/blogs/news/jdc-world-championship-2026'],
+  espn: ['ESPN, Jayden Walker', 'https://www.espn.com/darts/story/_/id/50249361/beat-luke-littler-fallon-sherrock-mitchell-lawrie-darts-hopefuls-aiming-501000-prize']
+};
+const dSrc = ks => ks.map(k => dLink(...D_SRC[k])).join(', ');
+// name, country, ranking money in £ (prize money in ranking events over the last 2 years)
+const D_RANK = [
+  ['Luke Littler', 'gb-eng', 2547500], ['Gian van Veen', 'nl', 1151250], ['Luke Humphries', 'gb-eng', 1034500], ['Gerwyn Price', 'gb-wls', 999500],
+  ['Ross Smith', 'gb-eng', 767000], ['Jonny Clayton', 'gb-wls', 726750], ['James Wade', 'gb-eng', 678000], ['Martin Schindler', 'de', 643000],
+  ['Wessel Nijman', 'nl', 609250], ['Gary Anderson', 'gb-sct', 604500], ['Nathan Aspinall', 'gb-eng', 599000], ['Ryan Searle', 'gb-eng', 591000],
+  ['Danny Noppert', 'nl', 587000], ['Josh Rock', 'gb-nir', 584250], ['Stephen Bunting', 'gb-eng', 582750], ['Jermaine Wattimena', 'nl', 546000],
+  ['Kevin Doets', 'nl', 526750], ['Michael van Gerwen', 'nl', 519500], ['Krzysztof Ratajski', 'pl', 512750], ['Luke Woodhouse', 'gb-eng', 508000],
+  ['Chris Dobey', 'gb-eng', 490000], ['Rob Cross', 'gb-eng', 479250], ['Andrew Gilding', 'gb-eng', 434500], ['Ryan Joyce', 'gb-eng', 430250],
+  ['Damon Heta', 'au', 423750], ['Dirk van Duijvenbode', 'nl', 413750], ['Niels Zonneveld', 'nl', 393750], ['Cameron Menzies', 'gb-sct', 390000],
+  ['Niko Springer', 'de', 325750], ['Dave Chisnall', 'gb-eng', 325250], ['Daryl Gurney', 'gb-nir', 319500], ['William O’Connor', 'ie', 309000]
+];
+// name, country, career prize money in £, true = a rounded press figure
+const D_CASH = [
+  ['Michael van Gerwen', 'nl', 12580215], ['Phil Taylor', 'gb-eng', 8500000, true], ['Peter Wright', 'gb-sct', 6105255], ['Gary Anderson', 'gb-sct', 5747028],
+  ['Gerwyn Price', 'gb-wls', 5745750], ['James Wade', 'gb-eng', 5548482], ['Luke Littler', 'gb-eng', 4925425], ['Luke Humphries', 'gb-eng', 4550975],
+  ['Michael Smith', 'gb-eng', 4420050], ['Raymond van Barneveld', 'nl', 3688136], ['Rob Cross', 'gb-eng', 3683950], ['Adrian Lewis', 'gb-eng', 3600000, true],
+  ['Jonny Clayton', 'gb-wls', 3474250], ['Dave Chisnall', 'gb-eng', 3259700], ['Nathan Aspinall', 'gb-eng', 2887675], ['Stephen Bunting', 'gb-eng', 2669500],
+  ['Simon Whitlock', 'au', 2476635], ['Daryl Gurney', 'gb-nir', 2433900]
+];
+const D_CC = Object.assign({ 'Cor Dekker':'no', 'Ritchie Edhouse':'gb-eng', 'Scott Williams':'gb-eng', 'Justin Hood':'gb-eng', 'Alan Soutar':'gb-sct', 'Cam Crabtree':'gb-eng',
+  'Man Lok Leung':'hk', 'Max Hopp':'de', 'Adam Gawlas':'cz', 'Callan Rydz':'gb-eng', 'Jack Drayton':'gb-eng', 'Archie Self':'gb-eng', 'Beau Greaves':'gb-eng',
+  'Ryuta Arihara':'jp', 'Nitin Kumar':'in', 'Raymond Smith':'au', 'Keane Barry':'ie', 'Fallon Sherrock':'gb-eng' },
+  Object.fromEntries(D_CASH.concat(D_RANK).map(r => [r[0], r[1]])));
+// The 2 biggest ranking events after the World Championship, for the weeks with nothing on
+const D_NEXT = [
+  { n:'World Masters', from:'20270127', to:'20270131', when:'27 to 31 January 2027', at:'Milton Keynes' },
+  { n:'UK Open', from:'20270305', to:'20270307', when:'5 to 7 March 2027', at:'Minehead' }
+];
+/* World Championship 2026/27. m = match number (1-64 round 1, 65-96 round 2, 97-112 round 3, 113-120 last 16, 121-124 quarter-finals,
+   125-126 semi-finals, 127 final), d = UK day, s = session start */
+const D_EVENT = 'World Championship', D_PAGE = '2027 PDC World Darts Championship', D_LAST = '20270103';
+const dm = (m, d, s, a, b, x, y) => ({ m, d, s, a: a || null, b: b || null, x: x == null ? null : x, y: y == null ? null : y });
+const D_SAVED = [
+  dm(89,'20261223','12:30','Niko Springer','Ryuta Arihara',3,1), dm(90,'20261223','12:30','Ryan Joyce','Nitin Kumar',3,0), dm(91,'20261223','12:30','Raymond Smith','Alan Soutar',2,3), dm(92,'20261223','12:30','Luke Woodhouse','Man Lok Leung',2,3),
+  dm(93,'20261223','19:00','Wessel Nijman','Max Hopp',0,3), dm(94,'20261223','19:00','Ryan Searle','Cam Crabtree',1,3), dm(95,'20261223','19:00','Michael van Gerwen','Keane Barry',3,1), dm(96,'20261223','19:00','Damon Heta','Dave Chisnall',1,3),
+  dm(97,'20261227','12:30','Adam Gawlas','Jermaine Wattimena',2,4), dm(98,'20261227','12:30','Cor Dekker','Kevin Doets',4,1), dm(99,'20261227','12:30','Callan Rydz','Rob Cross',0,4),
+  dm(100,'20261227','19:00','Martin Schindler','Krzysztof Ratajski',4,2), dm(101,'20261227','19:00','Beau Greaves','Jack Drayton',4,2), dm(102,'20261227','19:00','Luke Littler','Scott Williams',4,2),
+  dm(103,'20261228','12:30','Alan Soutar','Niko Springer',4,1), dm(104,'20261228','12:30','Archie Self','Andrew Gilding',2,4), dm(105,'20261228','12:30','Justin Hood','Gary Anderson',1,4),
+  dm(106,'20261228','19:00','Ross Smith','Niels Zonneveld',4,1), dm(107,'20261228','19:00','Luke Humphries','Ritchie Edhouse',4,0), dm(108,'20261228','19:00','Gian van Veen','Daryl Gurney',3,4),
+  dm(109,'20261229','12:30','Cam Crabtree','Man Lok Leung',4,2), dm(110,'20261229','12:30','Max Hopp','Dave Chisnall',2,4), dm(111,'20261229','12:30','Stephen Bunting','Raymond van Barneveld',4,1),
+  dm(112,'20261229','19:00','Michael van Gerwen','Ryan Joyce',2,4), dm(113,'20261229','19:00','Beau Greaves','Rob Cross',2,4), dm(114,'20261229','19:00','Luke Littler','Cor Dekker',4,1),
+  dm(115,'20261230','12:30','Alan Soutar','Cam Crabtree',4,3), dm(116,'20261230','12:30','Andrew Gilding','Martin Schindler',4,3), dm(117,'20261230','12:30','Daryl Gurney','Gary Anderson',0,4),
+  dm(118,'20261230','19:00','Ross Smith','Stephen Bunting',4,2), dm(119,'20261230','19:00','Luke Humphries','Jermaine Wattimena',4,1), dm(120,'20261230','19:00','Ryan Joyce','Dave Chisnall',4,3),
+  dm(121,'20270101','12:30','Alan Soutar','Ryan Joyce'), dm(122,'20270101','12:30','Gary Anderson','Ross Smith'), dm(123,'20270101','19:00','Luke Humphries','Andrew Gilding'), dm(124,'20270101','19:00','Luke Littler','Rob Cross'),
+  dm(125,'20270102','19:30'), dm(126,'20270102','19:30'), dm(127,'20270103','20:00')
+];
+const dRound = m => m <= 64 ? 0 : m <= 96 ? 1 : m <= 112 ? 2 : m <= 120 ? 3 : m <= 124 ? 4 : m <= 126 ? 5 : 6;
+const D_ROUNDS = ['Round 1', 'Round 2', 'Round 3', 'Last 16', 'Quarter-finals', 'Semi-finals', 'Final'], D_ROUND1 = ['Round 1', 'Round 2', 'Round 3', 'Last 16', 'Quarter-final', 'Semi-final', 'Final'];
+const D_WIN = [3, 3, 4, 4, 5, 6, 7];   // sets needed to win, by round
+const dDone = g => g.x != null && Math.max(g.x, g.y) === D_WIN[dRound(g.m)];
+
+/* The players with a profile. c = colours for the page, born = date of birth (adults only) */
+const D_PLAYERS = [
+  { id:'littler', n:'Luke Littler', cc:'gb-eng', nick:'The Nuke', born:'2007-01-21', c:['#4a1d96','#ffe01b'], hand:'Right', card:'Since 2024', dart:'23g Target Signature Gen 1', brand:'Target', walk:'“Greenlight”, Pitbull', career:4925425, pl:'Winner',
+    t:[['World Championship','2025, 2026'],['World Matchplay','2025, 2026'],['UK Open','2025, 2026'],['Grand Slam','2024, 2025'],['Premier League','2024, 2026'],['World Grand Prix','2025'],['Players Championship Finals','2025'],['World Masters','2026'],['World Series Finals','2024']], o:[['World Cup (with Humphries)','2026']],
+    pts:['Youngest world champion ever, at 17.','Has hit 6 televised 9-dart finishes.'], deal:'10 years with Target from 01/26, worth up to £20m†. Xbox and KP Nuts also sponsor him.', w:'Luke_Littler' },
+  { id:'humphries', n:'Luke Humphries', cc:'gb-eng', nick:'Cool Hand', born:'1995-02-11', c:['#c8102e','#ffffff'], hand:'Right', card:'Since 2018', dart:'22g Red Dragon Signature', brand:'Red Dragon', walk:'“I Predict a Riot”, Kaiser Chiefs', career:4550975, pl:'Runner-up',
+    t:[['World Grand Prix','2023, 2026'],['Players Championship Finals','2023, 2024'],['World Championship','2024'],['World Matchplay','2024'],['Grand Slam','2023'],['Premier League','2025'],['World Masters','2025']], o:[['World Cup','2024, 2026']],
+    pts:['World number 1 from 01/24 to 11/25.'], w:'Luke_Humphries' },
+  { id:'van-veen', n:'Gian van Veen', cc:'nl', nick:'The Giant', born:'2002-04-23', c:['#f36c21','#10265c'], hand:'Right', card:'Since 2023', dart:'21g Winmau Signature', brand:'Winmau', walk:'“Astronomia”, Tony Igy and Vicetone', career:1736450, pl:'7th',
+    t:[['European Championship','2025']], pts:['Runner-up at the 2026 World Championship.','Runner-up at the 2026 Grand Slam.'], w:'Gian_van_Veen' },
+  { id:'van-gerwen', n:'Michael van Gerwen', cc:'nl', nick:'Mighty Mike', born:'1989-04-25', c:['#1f8f3a','#0b1f12'], hand:'Right', card:'Since 2011', dart:'21.5g Winmau Signature', brand:'Winmau', walk:'“Seven Nation Army”, The White Stripes', career:12580215, pl:'League stage',
+    t:[['Premier League','2013, 2016, 2017, 2018, 2019, 2022, 2023'],['Players Championship Finals','2013, 2015, 2016, 2017, 2019, 2020, 2022'],['World Grand Prix','2012, 2014, 2016, 2018, 2019, 2022'],['World Series Finals','2015, 2016, 2017, 2019, 2023, 2025'],['Masters','2015, 2016, 2017, 2018, 2019'],['European Championship','2014, 2015, 2016, 2017'],['World Championship','2014, 2017, 2019'],['World Matchplay','2015, 2016, 2022'],['UK Open','2015, 2016, 2020'],['Grand Slam','2015, 2016, 2017'],['Champions League','2019']], o:[['World Cup','2014, 2017, 2018']],
+    pts:['Has won more prize money than anyone else.','Out of the world’s top 16 for the first time since 10/12, after losing to Ryan Joyce on 29/12/26.'], w:'Michael_van_Gerwen' },
+  { id:'clayton', n:'Jonny Clayton', cc:'gb-wls', nick:'The Ferret', born:'1974-10-04', c:['#b3122b','#0f7a3c'], hand:'Right', card:'Since 2015', dart:'22g Red Dragon Signature', brand:'Red Dragon', walk:'“Johnny B. Goode”, Chuck Berry', career:3474250, pdc:'jonny-clayton', wc:'Out in round 1: lost 3–2 to Joe Hunt.', pl:'Semi-final',
+    t:[['Masters','2021'],['Premier League','2021'],['World Grand Prix','2021'],['World Series Finals','2021']], pts:['Won all 4 of his majors in 2021.','2nd in the 2026 Premier League table with 34 points.'], w:'Jonny_Clayton' },
+  { id:'bunting', n:'Stephen Bunting', cc:'gb-eng', nick:'The Bullet', born:'1985-04-09', c:['#14306b','#c9d3df'], hand:'Right', card:'Since 2014', dart:'23g Target Signature', brand:'Target', walk:'“Titanium”, David Guetta and Sia', career:2669500, pl:'League stage',
+    t:[['Masters','2024']], o:[['BDO World Championship','2014'],['BDO World Masters','2012, 2013'],['Finder Masters','2012']], pts:[], w:'Stephen_Bunting' },
+  { id:'rock', n:'Josh Rock', cc:'gb-nir', nick:'Rocky', born:'2001-04-13', c:['#0c6b74','#ffffff'], hand:'Right', card:'Since 2022', dart:'24g Target Signature Gen 1', brand:'Target', walk:'“Welcome to the Party”, DJ Krissy', career:1378500, pdc:'josh-rock', wc:'Out in round 1: lost 3–1 to Adam Gawlas.', pl:'8th',
+    t:[], o:[['World Cup (with Gurney)','2025']], pts:['Semi-finals at the 2025 World Matchplay, and at the UK Open in 2025 and 2026.'], w:'Josh_Rock' },
+  { id:'price', n:'Gerwyn Price', cc:'gb-wls', nick:'The Iceman', born:'1985-03-07', c:['#0b2545','#8fd6ff'], hand:'Right', card:'Since 2014', dart:'23g Red Dragon Signature', brand:'Red Dragon', walk:'“Ice Ice Baby”, Vanilla Ice', career:5745750, pdc:'gerwyn-price', wc:'Out in round 1: lost 3–2 to Raymond Smith.', pl:'Semi-final',
+    t:[['Grand Slam','2018, 2019, 2021, 2026'],['World Series Finals','2020, 2022'],['World Championship','2021'],['World Grand Prix','2020']], pts:['Played professional rugby before darts.'], w:'Gerwyn_Price' },
+  { id:'ross-smith', grp:'r', n:'Ross Smith', cc:'gb-eng', nick:'Smudger', born:'1989-01-12', c:['#6d1f3c','#f2c14e'], hand:'Right', card:'Since 2018', dart:'22g Unicorn', brand:'Unicorn', walk:'“Go Your Own Way”, Fleetwood Mac', career:1739370, pdc:'ross-smith',
+    t:[['European Championship','2022, 2026'],['World Series Finals','2026']], o:[['European Tour','2 titles in 2026'],['Players Championships','8 titles']],
+    pts:['Won 2 of his 3 majors in 2026.','Reached his first World Championship quarter-final in 12/26.'], w:'Ross_Smith_(darts_player)' },
+  { id:'wade', grp:'r', n:'James Wade', cc:'gb-eng', nick:'The Machine', born:'1983-04-06', c:['#515b66','#ff3b30'], hand:'Left', card:'Since 2011', dart:'20g Unicorn Signature', brand:'Unicorn', walk:'“I’m Still Standing”, Elton John', career:5548482, pdc:'james-wade', wc:'Out in round 1: lost 3–0 to Beau Greaves.',
+    t:[['UK Open','2008, 2011, 2021'],['World Grand Prix','2007, 2010'],['World Matchplay','2007'],['Premier League','2009'],['Championship League','2010'],['Masters','2014'],['European Championship','2018'],['World Series Finals','2018']], o:[['European Tour','3 titles'],['Players Championships','20 titles']],
+    pts:['4th on the all-time list of PDC major winners, behind Phil Taylor, Michael van Gerwen and Luke Littler.','World Championship semi-finalist in 2009, 2012, 2013 and 2022.'], w:'James_Wade' },
+  { id:'schindler', grp:'r', n:'Martin Schindler', cc:'de', nick:'The Wall', born:'1996-08-16', c:['#a3161b','#ffce00'], hand:'Right', card:'Since 2017', dart:'23g BEAZD Signature', brand:'BEAZD', walk:'“In the End”, Linkin Park', career:1442000, pdc:'martin-schindler',
+    t:[['Players Championship Finals','2026']], o:[['European Tour','2 titles in 2024, 1 in 2025'],['Players Championships','1 title in 2025']],
+    pts:['First German to win a PDC major.','First German to reach the world’s top 16, in 2025.','Hit a 9-dart finish at the World Championship in 12/26.'], w:'Martin_Schindler' },
+  { id:'nijman', grp:'r', n:'Wessel Nijman', cc:'nl', nick:'', born:'2000-06-26', c:['#1565a9','#ff7a00'], hand:'Right', card:'Since 2024', dart:'Mission Signature', brand:'Mission', walk:'“Summer of ’69”, Bryan Adams', career:796900, pdc:'wessel-nijman',
+    t:[], o:[['Players Championships','9 titles'],['European Tour','2 titles in 2026']],
+    pts:['Won 8 ranking titles in 2026.'], w:'Wessel_Nijman' },
+  { id:'anderson', grp:'r', n:'Gary Anderson', cc:'gb-sct', nick:'The Flying Scotsman', born:'1970-12-22', c:['#0b3d91','#ffffff'], hand:'Right', card:'Since 2011', dart:'23g Unicorn Signature', brand:'Unicorn', walk:'“Jump Around”, House of Pain', career:5747028, pdc:'gary-anderson',
+    t:[['World Championship','2015, 2016'],['Premier League','2011, 2015'],['Players Championship Finals','2014'],['World Matchplay','2018'],['UK Open','2018'],['Champions League','2018']], o:[['World Cup (with Wright)','2019'],['International Darts League','2007'],['World Darts Trophy','2007'],['Finder Masters','2007, 2008']],
+    pts:['Beat Phil Taylor and Adrian Lewis in his 2 winning World Championship finals.','Also a World Championship finalist in 2011, 2017 and 2021.'], w:'Gary_Anderson_(darts_player)' },
+  { id:'aspinall', grp:'r', n:'Nathan Aspinall', cc:'gb-eng', nick:'The Asp', born:'1991-07-15', c:['#0a5c36','#b7e04b'], hand:'Right', card:'Since 2018', dart:'26g Target Signature Gen 1', brand:'Target', walk:'“Mr. Brightside”, The Killers', career:2887675, pdc:'nathan-aspinall', wc:'Out in round 2: lost 3–1 to Callan Rydz.',
+    t:[['UK Open','2019'],['World Matchplay','2023']], o:[['US Darts Masters','2019'],['European Tour','4 titles']],
+    pts:['World Championship semi-finalist in 2019 and 2020.','Runner-up at the 2025 Players Championship Finals.'], w:'Nathan_Aspinall' },
+  { id:'searle', grp:'r', n:'Ryan Searle', cc:'gb-eng', nick:'Heavy Metal', born:'1987-10-21', c:['#3a3a46','#ff7a1a'], hand:'Right', card:'Since 2017', dart:'32g Harrows Signature', brand:'Harrows', walk:'“Paranoid”, Black Sabbath', career:1605850, pdc:'ryan-searle',
+    t:[], o:[['Players Championships','8 titles']],
+    pts:['World Championship semi-finalist in 2026.','Runner-up at the 2021 Players Championship Finals.'], w:'Ryan_Searle_(darts_player)' },
+  { id:'noppert', grp:'r', n:'Danny Noppert', cc:'nl', nick:'The Freeze', born:'1990-12-31', c:['#9fd8f0','#0d3b66'], hand:'Right', card:'Since 2018', dart:'23g Winmau Signature', brand:'Winmau', walk:'“High Hopes”, Panic! at the Disco', career:1976250, pdc:'danny-noppert', wc:'Out in round 2: lost 3–1 to Justin Hood.',
+    t:[['UK Open','2022']], o:[['Finder Masters','2017'],['Players Championships','5 titles']],
+    pts:['Runner-up at the 2017 BDO World Championship.','Reached world number 6 in 2025.'], w:'Danny_Noppert' },
+  { id:'wattimena', grp:'r', n:'Jermaine Wattimena', cc:'nl', nick:'The Machine Gun', born:'1988-03-09', c:['#4b5a24','#ffb200'], hand:'Right', card:'Since 2015', dart:'22g Winmau Signature', brand:'Winmau', walk:'“Bella Ciao”, Gunz for Hire', career:1325250, pdc:'jermaine-wattimena',
+    t:[], o:[['Players Championships','2 titles in 2025, 1 in 2026']],
+    pts:['Runner-up at the 2024 European Championship.','Reached the last 16 of the World Championship for the first time in 12/26.'], w:'Jermaine_Wattimena' },
+  { id:'greaves', grp:'w', n:'Beau Greaves', cc:'gb-eng', nick:'Beau ’n’ Arrow', born:'2004-01-09', c:['#0e7c86','#ff5fa2'], hand:'Right', card:'Since 2026', dart:'23g Target Signature Gen 1', brand:'Target', walk:'“Bitter Sweet Symphony”, The Verve', career:366125, rank:[55,161750],
+    t:[], o:[['WDF World Championship','2022, 2023, 2024'],['Women’s World Matchplay','2023, 2024, 2026'],['World Masters (women)','2022, 2024']],
+    pts:['First woman to win a PDC ranking title: Players Championship 11 in 04/26.','First woman to reach the last 16 of the PDC World Championship, in 12/26.','First woman to hit a 9-dart finish on the PDC Pro Tour.'], w:'Beau_Greaves' },
+  { id:'sherrock', grp:'w', n:'Fallon Sherrock', cc:'gb-eng', nick:'Queen of the Palace', born:'1994-07-02', c:['#d61f7a','#ffffff'], hand:'Right', card:'None', dart:'24g Winmau Signature', brand:'Winmau', walk:'“Last Friday Night (T.G.I.F.)”, Katy Perry', rank:[0,0], wc:'Out in round 1: lost 3–1 to Keane Barry.',
+    t:[], o:[['Women’s World Matchplay','2022'],['WDF World Trophy','2018'],['Finder Masters','2015'],['PDC Women’s Series','21 titles']],
+    pts:['First woman to win a match at the PDC World Championship.','Quarter-finalist at the 2021 Grand Slam.','Beat Luke Littler over 1 leg on Netflix in 10/26 to win £501,000. That isn’t ranking money.'], w:'Fallon_Sherrock' },
+  { id:'self', grp:'t', n:'Archie Self', cc:'gb-eng', nick:'The Archer', age:17, c:['#173f8a','#ffb200'], hand:'Left', dart:'24g Target', brand:'Target', walk:'“Have You Ever Seen the Rain?”, Creedence Clearwater Revival', rank:[98,41250],
+    t:[], o:[['WDF World Youth Championship','2024'],['PDC Challenge Tour','2 titles in 2026'],['PDC Development Tour','1 title']],
+    pts:['Reached round 3 on his World Championship debut.','Youngest player to hit a televised 9-dart finish†.'], src:['self'] },
+  { id:'walker', grp:'t', n:'Jayden Walker', cc:'gb-eng', nick:'The Young Gun', age:14, c:['#101820','#2fd07a'], brand:'Target',
+    t:[], o:[['England International Open','2026'],['International Darts School League','2025, 2026'],['JDC Advanced Tour','1 title in 2026']],
+    pts:['Youngest player to win a senior WDF title, a record Littler held before him.','Semi-finalist at the 2026 JDC World Championship.'], noRank:'Plays junior and WDF events, so he has no PDC ranking yet.', src:['target','sky','jdc','espn'] }
+];
+const D_BY = Object.fromEntries(D_PLAYERS.map(p => [p.id, p])), D_NAME = Object.fromEntries(D_PLAYERS.map(p => [p.n, p.id]));
+const gbp = v => '£' + Math.round(v).toLocaleString('en-GB');
+const gbpM = v => '£' + (v / 1e6).toFixed(2) + 'm';
+const gbpC = v => v >= 1e6 ? '£' + (v / 1e6).toFixed(1) + 'm' : '£' + Math.round(v / 1e3) + 'k';   // career money: £12.6m, £366k
+const dRankOf = p => { const i = D_RANK.findIndex(r => r[0] === p.n); return i >= 0 ? [i + 1, D_RANK[i][2]] : p.rank && p.rank[0] ? p.rank : null; };
+
+/* ======================= World Championship results, live from Wikipedia ======================= */
+async function wikiQuery(params) {
+  const qs = new URLSearchParams(Object.assign({ action:'parse', page: D_PAGE, format:'json', formatversion:'2', origin:'*', redirects:'1' }, params));
+  const ctl = typeof AbortController === 'function' ? new AbortController() : null, timer = ctl ? setTimeout(() => ctl.abort(), 12000) : 0;
+  try {
+    const res = await fetch('https://en.wikipedia.org/w/api.php?' + qs, ctl ? { signal: ctl.signal } : {});
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return await res.json();
+  } finally { clearTimeout(timer); }
+}
+const D_KEY = 'wod-results-v1';
+let D_LIVE = null, dBusy = false, dTried = 0, dLoaded = false, dSection = null;
+try { const v = JSON.parse(localStorage.getItem(D_KEY)); if (v && Array.isArray(v.g)) D_LIVE = v; } catch (e) { /* nothing saved */ }
+const D_MON = { january:'01', december:'12' };
+const FLAG_BY_NAME = Object.fromEntries(Object.entries(FLAGS).map(([k, f]) => [f[0], k]));
+const dFix = n => ({ 'Cameron Crabtree':'Cam Crabtree', 'Leung Man Lok':'Man Lok Leung' })[n] || n;
+function dName(cell) {
+  const c = cell.cloneNode(true);
+  c.querySelectorAll('.flagicon, sup, style, link, img, small').forEach(x => x.remove());
+  const fn = c.querySelector('.fn') || c;
+  const t = fn.textContent.replace(/\s*\(\d+\)|\d+(\.\d+)?/g, ' ').replace(/'/g, '’').replace(/\s+/g, ' ').trim();
+  return /[a-z]{2}/i.test(t) && !/^(tbd|tbc|to be|n\/a|winner|v)\b/i.test(t) ? dFix(t) : null;
+}
+const dFlag = cell => { const a = cell.querySelector('.flagicon a[title]'); return (a && FLAG_BY_NAME[a.title]) || ''; };
+// The table's cells by column, with a cell that spans several rows (the round) repeated in each of them
+function dGrid(tb) {
+  const rows = [], held = [];
+  [...tb.rows].forEach(tr => {
+    const row = []; let c = 0;
+    const carry = () => { while (held[c] && held[c].left > 0) { row[c] = held[c].el; held[c].left--; c++; } };
+    [...tr.cells].forEach(el => {
+      carry();
+      const n = Math.max(1, parseInt(el.getAttribute('colspan'), 10) || 1), down = Math.max(1, parseInt(el.getAttribute('rowspan'), 10) || 1);
+      for (let k = 0; k < n; k++, c++) { row[c] = el; held[c] = { el, left: down - 1 }; }
+    });
+    carry();
+    rows.push(row);
+  });
+  return rows;
+}
+// First and last day each round can be played on, so a misread date is never shown
+const D_SPAN = [['20261211','20261223'], ['20261211','20261223'], ['20261227','20261229'], ['20261229','20261230'], ['20270101','20270101'], ['20270102','20270102'], ['20270103','20270103']];
+function parseDarts(html) {
+  const doc = new DOMParser().parseFromString(html, 'text/html'), out = new Map();
+  const saved = new Map(D_SAVED.map(g => [g.m, g]));
+  let day = '';
+  // Each day is a title such as "Friday, 11 December 2026" with that day's sessions as tables under it
+  doc.querySelectorAll('.hidden-title, h3, h4, h5, th, p, div, table').forEach(el => {
+    if (el.tagName !== 'TABLE') {
+      if (el.children.length > 3) return;
+      const d = el.textContent.trim().match(/^(?:mon|tues|wednes|thurs|fri|satur|sun)day,?\s+(\d{1,2})\s+(December|January)\s+(20\d\d)\b/i);
+      if (d) day = d[3] + D_MON[d[2].toLowerCase()] + d[1].padStart(2, '0');
+      return;
+    }
+    const grid = dGrid(el), hi = grid.findIndex(r => r.some(c => c && /^match\s*no/i.test(c.textContent.trim())));
+    if (hi < 0) return;
+    const col = re => grid[hi].findIndex(c => c && re.test(c.textContent.trim()));
+    const cM = col(/^match\s*no/i), c1 = col(/^player\s*1/i), cS = col(/^score/i), c2 = col(/^player\s*2/i);
+    if (c1 < 0 || cS < 0 || c2 < 0) return;
+    const cap = el.caption ? el.caption.textContent : '', s = cap.match(/(\d{1,2})[:.](\d{2})/), sess = s ? s[1].padStart(2, '0') + ':' + s[2] : '';
+    grid.slice(hi + 1).forEach(r => {
+      if (!r[cM] || !r[c1] || !r[cS] || !r[c2]) return;
+      const m = parseInt(r[cM].textContent, 10); if (!(m >= 1 && m <= 127)) return;
+      const rd = dRound(m), ok = day >= D_SPAN[rd][0] && day <= D_SPAN[rd][1], old = saved.get(m);
+      if (!ok && !old) return;
+      const sc = r[cS].textContent.replace(/\[.*?\]/g, '').match(/^\s*(\d)\s*[–—:-]\s*(\d)\s*$/), w = D_WIN[rd];
+      let x = sc ? +sc[1] : null, y = sc ? +sc[2] : null;
+      if (sc && (Math.max(x, y) > w || (x === w && y === w))) x = y = null;
+      const g = dm(m, ok ? day : old.d, ok ? sess : old.s, dName(r[c1]), dName(r[c2]), x, y);
+      if (g.a) g.ca = dFlag(r[c1]);
+      if (g.b) g.cb = dFlag(r[c2]);
+      out.set(m, g);
+    });
+  });
+  return [...out.values()];
+}
+function dMatches() {
+  const by = new Map(D_SAVED.map(g => [g.m, g])), pair = g => [g.a, g.b].sort().join('|'), live = (D_LIVE && D_LIVE.g) || [];
+  live.forEach(w => {   // the same match under another number: the live number wins
+    if (!w.a || !w.b) return;
+    by.forEach((g, m) => { if (m !== w.m && g.a && dRound(m) === dRound(w.m) && pair(g) === pair(w)) by.set(m, Object.assign({}, g, { a: null, b: null, x: null, y: null })); });
+  });
+  live.forEach(w => {
+    const g = by.get(w.m);
+    if (!g) { by.set(w.m, w); return; }
+    const s = g.s || w.s;
+    if (!w.a && !w.b) { if (!g.a) by.set(w.m, Object.assign({}, g, { s })); return; }
+    if (dDone(g) && !dDone(w)) return;     // Wikipedia hasn't caught up with what's saved
+    by.set(w.m, Object.assign({}, w, { s }));
+  });
+  // Until every known tie in a round has its session, the round is listed as one group
+  const loose = new Set([...by.values()].filter(g => g.a && !g.s).map(g => dRound(g.m)));
+  by.forEach((g, m) => { if (g.s && loose.has(dRound(g.m))) by.set(m, Object.assign({}, g, { s: '' })); });
+  return [...by.values()].sort((p, q) => p.d.localeCompare(q.d) || (p.s || '99').localeCompare(q.s || '99') || p.m - q.m);
+}
+async function loadSchedule() {
+  try {   // just the schedule, about a third of the page
+    if (dSection === null) {
+      const j = await wikiQuery({ prop:'sections' }), s = ((j && j.parse && j.parse.sections) || []).find(x => /^schedule\b/i.test(x.line));
+      dSection = s ? s.index : '';
+    }
+    if (dSection) {
+      const j = await wikiQuery({ prop:'text', section: dSection, disableeditsection:'1', disabletoc:'1' }), g = parseDarts((j.parse && j.parse.text) || '');
+      if (g.filter(dDone).length >= 20) return g;
+    }
+  } catch (e) { /* try the whole page */ }
+  dSection = null;
+  const j = await wikiQuery({ prop:'text', disableeditsection:'1', disabletoc:'1' });
+  return parseDarts((j.parse && j.parse.text) || '');
+}
+async function refreshDarts() {
+  if (dBusy || document.visibilityState === 'hidden' || Date.now() - dTried < 240e3) return;
+  if (dLoaded && ukYmd(new Date()) > ymdAdd(D_LAST, 1)) return;   // once it's over, one look per visit is enough
+  dBusy = true; dTried = Date.now();
+  try {
+    const g = await loadSchedule();
+    if (g.filter(dDone).length < 20) throw new Error('no results read');
+    D_LIVE = { t: Date.now(), g }; dLoaded = true;
+    try { localStorage.setItem(D_KEY, JSON.stringify(D_LIVE)); } catch (e) { /* storage unavailable */ }
+    const box = $('#d-scores'); if (box) { const open = box.querySelector('.d-old[open]'); box.innerHTML = dScores(); if (open && box.querySelector('.d-old')) box.querySelector('.d-old').open = true; }
+    const wc = $('#d-wc'), p = wc && D_BY[wc.dataset.id]; if (p) wc.innerHTML = dRun(p);
+    fitDarts();
+  } catch (e) { /* the saved results stay */ } finally { dBusy = false; }
+}
+
+/* ======================= Pieces ======================= */
+// Names stay in full on one line: a long one gets smaller type rather than wrapping
+function fitDarts() {
+  document.querySelectorAll('.d-players b').forEach(el => { const cs = getComputedStyle(el.parentElement); sqShrink(el, el.parentElement.clientWidth * .72 - parseFloat(cs.paddingLeft)); });
+  document.querySelectorAll('#d-scores .sc-team span, #d-wc .sc-team span, .drow:not(.head) .nm').forEach(el => {
+    const team = el.closest('.sc-team'), fl = team && team.querySelector('.flag'), box = team || el, w = box.getBoundingClientRect().width;
+    el.style.whiteSpace = '';
+    if (w > 0 && !sqShrink(el, w - (fl && fl.getBoundingClientRect().width ? fl.getBoundingClientRect().width + 9 : 0) - .5)) el.style.whiteSpace = 'normal';   // the narrowest phones only
+  });
+}
+document.addEventListener('toggle', e => { if (e.target instanceof Element && e.target.matches('.d-old')) fitDarts(); }, true);
+function dTeam(n, side, win, code) {
+  const id = D_NAME[n], cc = D_CC[n] || code, fl = cc ? flag(cc, 20) : '', nm = `<span>${esc(n || 'To be decided')}</span>`;
+  const inner = side === 'h' ? nm + fl : fl + nm, cls = `sc-team sc-${side}${win ? ' win' : ''}`;
+  return id ? `<a class="${cls}" href="#/${id}">${inner}</a>` : `<span class="${cls}">${inner}</span>`;
+}
+function dRow(g) {
+  const done = dDone(g), some = !done && g.x != null && g.x + g.y > 0 && g.d === ukYmd(new Date());
+  const late = !done && !some && (g.d < ukYmd(new Date()));
+  const mid = done ? `${g.x}–${g.y}` : some ? `${g.x}–${g.y}<small>In play</small>` : late ? 'v<small>No result yet</small>' : 'v';
+  const said = done || some ? `${g.x}–${g.y} in sets` : 'not played yet';
+  return `<li class="sc-row${some ? ' live' : done ? '' : late ? ' pre wait' : ' pre'}" aria-label="${esc(`${g.a || 'To be decided'} v ${g.b || 'to be decided'}, ${said}`)}">${dTeam(g.a, 'h', done && g.x > g.y, g.ca)}<span class="sc-mid">${mid}</span>${dTeam(g.b, 'a', done && g.y > g.x, g.cb)}</li>`;
+}
+const dNoon = d => new Date(Date.UTC(+d.slice(0, 4), +d.slice(4, 6) - 1, +d.slice(6, 8), 12));
+function dDays(list) {
+  let html = '', day = '', grp = '', open = false, tbd = 0, lastR = 0, named = false;
+  const shut = () => { if (open) html += '</ul>'; open = false;
+    if (tbd) html += `<p class="d-tbd">${named ? tbd + ' more ' : tbd > 1 ? tbd + ' ' : ''}${named || tbd > 1 ? (tbd > 1 ? D_ROUNDS : D_ROUND1)[lastR].toLowerCase() : 'The ' + D_ROUND1[lastR].toLowerCase()}, players to be decided</p>`; named = false; tbd = 0; };
+  list.forEach(g => {
+    const r = dRound(g.m), k = g.d + g.s + r;
+    if (k !== grp) {
+      shut();
+      if (g.d !== day) { html += `<h3 class="sc-day">${esc(scDayLabel(dNoon(g.d)))}</h3>`; day = g.d; }
+      html += `<p class="d-sess">${D_ROUNDS[r]}, ${g.s ? `${r > 4 ? '' : 'session '}from ${esc(g.s)}` : 'sessions from 12:30 and 19:00'}</p>`; grp = k;
+    }
+    lastR = r;
+    if (!g.a && !g.b) { tbd++; return; }
+    if (!open) { html += '<ul class="sc-list">'; open = named = true; }
+    html += dRow(g);
+  });
+  shut();
+  return html;
+}
+function dScores() {
+  const now = ukYmd(new Date()), from = ymdAdd(now, -7), to = ymdAdd(now, 7), yday = ymdAdd(now, -1);
+  const all = dMatches().filter(g => g.d >= from && g.d <= to && !(g.d < now && !g.a));
+  const old = all.filter(g => g.d < yday), rest = all.filter(g => g.d >= yday);
+  const short = d => `${+d.slice(6, 8)} ${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+d.slice(4, 6) - 1]}`;
+  const head = `<div class="sc-head"><h2 id="h-dsc">Results and fixtures</h2></div>`;
+  let html = head;
+  if (old.length) { const a = short(old[0].d), b = short(old[old.length - 1].d); html += `<details class="d-old"><summary>${old.length} earlier result${old.length > 1 ? 's' : ''}, ${a === b ? a : `${a} to ${b}`}</summary>${dDays(old)}</details>`; }
+  html += dDays(rest);
+  const coming = all.some(g => g.d >= now && !dDone(g));
+  const nx = D_NEXT.find(e => e.to >= now);
+  if (!all.length) html += '<p class="sc-empty">No PDC ranking matches in the last 7 days or the next 7.</p>';
+  else if (!coming) html += '<p class="sc-empty">No PDC ranking matches in the next 7 days.</p>';
+  if (nx) html += `<p class="d-next">Next ranking major: <b>${esc(nx.n)}</b>, ${esc(nx.when)}, ${esc(nx.at)}.</p>`;
+  if (all.length) html += `<p class="sc-note">All ${D_EVENT}, Alexandra Palace. Scores are in sets and times are UK. Results from Wikipedia${D_LIVE ? `, last checked ${esc(UK_DAY.format(new Date(D_LIVE.t)))} at ${esc(UK_HM.format(new Date(D_LIVE.t)))}` : `, saved at 13:45 on ${D_ASOF}`}.</p>`;
+  return html;
+}
+const dLine = (i, r, amt) => {
+  const id = D_NAME[r[0]], inner = `<span class="pos"><b>${i}</b></span>${flag(r[1], 24)}<span class="nm">${esc(r[0])}</span><span class="amt">${amt}</span>`;
+  return id ? `<a class="drow" href="#/${id}" data-d="${id}">${inner}</a>` : `<div class="drow">${inner}</div>`;
+};
+let dAll = false;
+function dTable() {
+  const wide = window.matchMedia('(min-width: 900px)').matches, n = dAll || wide ? D_RANK.length : 16;
+  return `<section class="league" id="ranking" aria-labelledby="h-drank"><div class="league-head"><h2 id="h-drank">World ranking</h2><span class="asof">As of ${D_ASOF}</span></div>
+    <div><div class="drow head" aria-hidden="true"><span></span><span></span><span class="nm">Player</span><span class="amt">Ranking money</span></div>${D_RANK.slice(0, n).map((r, i) => dLine(i + 1, r, gbp(r[2]))).join('')}</div>
+    ${n < D_RANK.length ? `<button class="d-all" type="button">Show the top ${D_RANK.length}</button>` : ''}
+    <p class="d-key">Prize money won in PDC ranking events over the last 2 years. It decides who is world number 1. Underlined players have a profile.</p></section>`;
+}
+function renderSide() {
+  $('#comp-title').textContent = 'Who owns darts?';
+  $('#dek').textContent = 'Pick a player and follow the money.';
+  $('#tables').innerHTML = dTable();
+}
+document.addEventListener('click', e => { if (e.target instanceof Element && e.target.closest('.d-all')) { dAll = true; $('#tables').innerHTML = dTable(); fitDarts(); } });
+function footer(lead = '') {
+  return `<footer class="foot">
+    <details class="foot-more"><summary>Sources and notes</summary><div class="foot-body">${lead}
+    <p>World ranking: ${dSrc(['rank'])}, as of ${D_ASOF}, counting World Championship money won so far. Career prize money: ${dSrc(['pdc', 'career'])}, read between 25/12/26 and 31/12/26, and ${dSrc(['gms'])} for figures marked †. Money from this World Championship may not all be in the career totals yet. Results and fixtures: ${dSrc(['wc', 'ld', 'ap'])}. Next majors: ${dSrc(['cal'])}.</p>
+    <p>Only PDC ranking tournaments are in the results and fixtures. The Premier League, World Series and MODUS Super Series don’t count towards the ranking, so they’re left out. All money is prize money before tax. This site isn’t connected to the PDC or any player. For the football version, see <a href="https://whoownsfootball.com/">Who Owns Football</a>.</p>
+    </div></details>
+    <canvas class="credit" data-left="${esc(CREDIT)}" data-right="v${APP_VERSION}" role="img" aria-label="${esc(CREDIT)}, version ${APP_VERSION}"></canvas>
+  </footer>`;
+}
+
+/* ======================= Pages ======================= */
+function renderHome() {
+  const lede = `${D_RANK[0][0]} is world number 1 with ${gbpM(D_RANK[0][2])} over 2 years${D_RANK[0][2] > 2 * D_RANK[1][2] ? ', more than double' : ', ahead of'} ${D_RANK[1][0]} in 2nd.`;
+  const cards = g => D_PLAYERS.filter(p => (p.grp || '') === g).map(p => { const r = dRankOf(p);
+    return `<li><a href="#/${p.id}" style="--c1:${p.c[0]};--c2:${p.c[1]};--on1:${onOf(p.c[0])}"><b>${esc(p.n)}</b><span>${r ? `World number ${r[0]}` : p.age ? `Age ${p.age}` : 'No current ranking'}</span></a></li>`; }).join('');
+  $('#main').innerHTML = `<section class="home" aria-labelledby="home-title">
+    <h1 class="home-title display" id="home-title">Who owns darts?</h1>
+    <p class="lede top">${esc(lede)}</p>
+    <section class="card scores" id="d-scores" aria-labelledby="h-dsc">${dScores()}</section>
+    <section class="card" id="money" aria-labelledby="h-money"><h2 id="h-money">Most money earned</h2>
+      <p class="note">Prize money won over a whole career, as of ${D_CAREER}. Money from this World Championship may not all be counted yet.</p>
+      <div class="d-cash">${D_CASH.map((r, i) => dLine(i + 1, r, gbpC(r[2]) + (r[3] ? D_DAG : ''))).join('')}</div>
+      <p class="note dag-note">† Press figure, not from the PDC. We only have totals for some players, so the lower places may not be complete.</p></section>
+    <section class="card" id="players" aria-labelledby="h-players"><h2 id="h-players">Player profiles</h2>
+      <h3 class="d-sub" style="margin-top:0">2026 Premier League players</h3><ul class="d-players">${cards('')}</ul>
+      <h3 class="d-sub">The rest of the top 16</h3><ul class="d-players">${cards('r')}</ul>
+      <h3 class="d-sub">Beau Greaves and Fallon Sherrock</h3><ul class="d-players">${cards('w')}</ul>
+      <h3 class="d-sub">Upcoming talent</h3><ul class="d-players">${cards('t')}</ul></section>
+    ${footer()}
+  </section>`;
+}
+// A player's matches at this World Championship
+function dRun(p) {
+  const list = dMatches().filter(g => g.a === p.n || g.b === p.n);
+  const head = '<h2>World Championship 2026/27</h2>';
+  if (!list.length) return head + `<p class="note" style="margin-top:0">${esc(p.wc || 'Out before round 3.')}</p>`;
+  return head + list.map(g => `<p class="d-rd">${D_ROUND1[dRound(g.m)]}, ${esc(UK_DAY.format(dNoon(g.d)))}</p><ul class="sc-list">${dRow(g)}</ul>`).join('');
+}
+const dAge = b => { const [y, m, d] = b.split('-').map(Number), n = ukYmd(new Date()); return +n.slice(0, 4) - y - (+n.slice(4) < m * 100 + d ? 1 : 0); };
+function renderPlayer(p) {
+  const r = dRankOf(p), kv = rows => `<dl class="kv">${rows.filter(x => x && x[1]).map(x => `<dt>${x[0]}</dt><dd>${x[1]}</dd>`).join('')}</dl>`;
+  const born = p.born ? `${p.born.slice(8)}/${p.born.slice(5, 7)}/${p.born.slice(0, 4)} (${dAge(p.born)})` : '';
+  const years = v => (v.match(/\b20\d\d\b/g) || []).length, majors = p.t.reduce((a, x) => a + years(x[1]), 0);
+  const box = (cls, h, body) => `<section class="box ${cls}">${h ? `<h2>${h}</h2>` : ''}${body}</section>`;
+  const dg = s => esc(s).replace(/†/g, D_DAG), notes = [];
+  const about = box('', 'About', kv([['Country', flag(p.cc, 20) + esc(FLAGS[p.cc][0])], ['Born', born], ['Age', p.age ? `${p.age} in 12/26` : ''], ['Nickname', esc(p.nick)], ['Throws', p.hand ? esc(p.hand) + '-handed' : ''], ['PDC Tour Card', p.card ? esc(p.card) : '']]));
+  const cash = box('', 'The money', r || p.career ? kv([['World ranking', r ? ordinal(r[0]) : 'None'], ['Ranking money, 2 years', r ? gbp(r[1]) : ''], ['Career prize money', p.career ? gbpC(p.career) + (p.careerDag ? D_DAG : '') : '']])
+      + `<p class="note">Ranking as of ${D_ASOF}${p.career ? `, career money as of ${p.careerDag ? '12/26' : D_CAREER}` : ''}.</p>${p.careerDag ? '<p class="note dag-note">† Press figure, not from the PDC.</p>' : ''}`
+    : `<p class="note" style="margin-top:0">${esc(p.noRank || 'No PDC ranking at the moment.')}</p>`);
+  const kit = box('', 'Darts and sponsor', kv([['Darts', p.dart ? esc(p.dart) : ''], ['Dart sponsor', esc(p.brand)], ['Walk-on song', p.walk ? esc(p.walk) : '']])
+      + (p.deal ? `<p class="note">${dg(p.deal)}</p>${p.deal.includes('†') ? '<p class="note dag-note">† Reported in the press, not confirmed.</p>' : ''}` : ''));
+  const wins = box('', 'Titles', (majors ? `<p class="fig">${majors} <small>PDC major${majors > 1 ? 's' : ''}</small></p>` : p.grp && p.grp !== 'r' ? '' : '<p class="note" style="margin:0 0 12px">No PDC singles major yet.</p>')
+      + kv(p.t.concat(p.o || []).map(x => [esc(x[0]), esc(x[1])]).concat(p.pl ? [['2026 Premier League', esc(p.pl)]] : [])));
+  const pts = p.pts.length ? box('d-wide', 'Worth knowing', `<ul class="d-points">${p.pts.map(x => `<li>${dg(x)}</li>`).join('')}</ul>${p.pts.some(x => x.includes('†')) ? '<p class="note dag-note">† From 1 source, not confirmed by the PDC.</p>' : ''}`) : '';
+  const run = p.id === 'walker' ? '' : `<section class="box d-wide" id="d-wc" data-id="${p.id}">${dRun(p)}</section>`;
+  const src = `<p class="sources">Sources. ${p.w ? dLink('Wikipedia, ' + p.n, 'https://en.wikipedia.org/wiki/' + p.w) + (p.pdc ? ', ' + dLink('PDC, ' + p.n, 'https://www.pdc.tv/players/' + p.pdc) : '') + ', checked 12/26' : dSrc(p.src)}${p.pl ? '; ' + dSrc(['pl']) : ''}.</p>`;
+  $('#main').innerHTML = `<article class="club dart" style="--c1:${p.c[0]};--c2:${p.c[1]};--on1:${onOf(p.c[0])};--cp:${p.c[0]};--onp:${onOf(p.c[0])}" aria-labelledby="club-name">
+    <canvas class="credit-top" data-center="${esc(CREDIT)}" aria-hidden="true"></canvas>
+    <a class="back" href="#/">All players</a>
+    <header class="club-head"><div class="club-hero"><h1 class="club-name display" id="club-name">${esc(p.n)}</h1>${flag(p.cc, 66)}</div>
+      <p class="club-meta"><strong>${r ? `World number ${r[0]}` : esc(p.nick)}</strong>${r && r[1] ? `, with ${gbp(r[1])} in ranking money over 2 years` : ''}</p></header>
+    <div class="boxes">${about}${cash}${wins}${kit}${run}${pts}</div>
+    ${footer(src)}
+  </article>`;
+}
+
+/* ======================= The dartboard behind the page ======================= */
+function drawBoard() {
+  const N = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5], P = (a, r) => { const t = (a - 90) * Math.PI / 180; return `${r3(r * Math.cos(t))} ${r3(r * Math.sin(t))}`; };
+  const seg = (a, r0, r1) => `M${P(a - 9, r1)}A${r1} ${r1} 0 0 1 ${P(a + 9, r1)}L${P(a + 9, r0)}A${r0} ${r0} 0 0 0 ${P(a - 9, r0)}Z`;
+  const d = { k:'', c:'', r:'', g:'' }; let wires = '', nums = '';
+  N.forEach((n, i) => {
+    const a = i * 18, dark = i % 2 === 0;
+    d[dark ? 'k' : 'c'] += seg(a, 16, 170); d[dark ? 'r' : 'g'] += seg(a, 99, 107) + seg(a, 162, 170);
+    wires += `M${P(a + 9, 16)}L${P(a + 9, 172)}`;
+    const [x, y] = P(a, 193).split(' '); nums += `<text x="${x}" y="${y}" dy=".36em">${n}</text>`;
+  });
+  $('#oche').innerHTML = `<svg viewBox="-225 -225 450 450"><circle r="224" fill="#131311"/><path d="${d.k}" fill="#161614"/><path d="${d.c}" fill="#2b281e"/><path d="${d.r}" fill="#7a0e1e"/><path d="${d.g}" fill="#0a4e2a"/>
+    <path d="${wires}" stroke="#4b4739" stroke-width=".6"/><g fill="none" stroke="#4b4739" stroke-width=".7"><circle r="99"/><circle r="107"/><circle r="162"/><circle r="170"/><circle r="224" stroke="#2a2925"/></g>
+    <circle r="16" fill="#0b5a30" stroke="#6d6859" stroke-width=".7"/><circle r="6.4" fill="#8c1022" stroke="#6d6859" stroke-width=".7"/><g fill="#5a564b" font-family="DIN Condensed,Bahnschrift,Roboto Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="25" text-anchor="middle">${nums}</g></svg>`;
+}
+
+/* ======================= Keep display type inside its column ======================= */
+function fitDisplay() {
+  document.querySelectorAll('.club-name, .home-title, .comp-title').forEach(el => {
+    el.style.fontSize = '';
+    if (el.clientWidth < 10) return;   // hidden for screen readers only
+    const rg = document.createRange(); rg.selectNodeContents(el);
+    const cs = getComputedStyle(el), room = () => el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const over = () => el.scrollWidth > el.clientWidth + 1 || rg.getBoundingClientRect().width > room() + .25;
+    let size = parseFloat(cs.fontSize), guard = 0;
+    while (over() && size > 22 && guard++ < 40) { size *= .94; el.style.fontSize = size.toFixed(1) + 'px'; }
+  });
+  fitDarts();
+}
+
+/* ======================= Canvas credit + version ======================= */
+function drawCredits() {
+  const fam = getComputedStyle(document.body).fontFamily;
+  document.querySelectorAll('canvas.credit, canvas.credit-top').forEach(cv => {
+    const w = cv.clientWidth, h = cv.clientHeight; if (!w || !h) return;
+    const dpr = Math.min(3, window.devicePixelRatio || 1);
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+    const g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+    g.textBaseline = 'middle'; g.fillStyle = getComputedStyle(cv).color || '#4e6158';
+    if (cv.dataset.center) { g.globalAlpha = .3; g.font = `500 10.5px ${fam}`; g.textAlign = 'center'; g.fillText(cv.dataset.center, w / 2, h / 2); }
+    g.globalAlpha = 1; g.font = `500 11.5px ${fam}`;
+    if (cv.dataset.left) { g.textAlign = 'left'; g.fillText(cv.dataset.left, 0, h / 2); }
+    if (cv.dataset.right) { g.textAlign = 'right'; g.fillText(cv.dataset.right, w, h / 2); }
+  });
+}
+
+/* ======================= Top bar menu ======================= */
+const tbNav = $('#tb-nav'), tbBtn = $('#tb-btn');
+function setMenu(open) { tbNav.classList.toggle('open', open); tbBtn.setAttribute('aria-expanded', String(open)); }
+tbBtn.addEventListener('click', () => setMenu(!tbNav.classList.contains('open')));
+document.addEventListener('click', e => { if (tbNav.classList.contains('open') && !tbNav.contains(e.target)) setMenu(false); });
+$('#tb-list').addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && tbNav.classList.contains('open')) { setMenu(false); tbBtn.focus(); } });
+
+/* ======================= Router ======================= */
+// #/ is the home page, #/littler opens a player, #/results, #/ranking, #/money and #/players jump to a part of the home page.
+// #/darts and #/darts/littler, the addresses from Who Owns Football, still work.
+const PARTS = { results:'#d-scores', ranking:'#ranking', money:'#money', players:'#players' };
+let lastView = null, homeScroll = 0;
+const isPhone = () => window.matchMedia('(max-width: 899.98px)').matches;
+function route() {
+  if (location.hash === '#main') { $('#main').focus(); return; }
+  setMenu(false);
+  const key = (location.hash.match(/^#\/(?:darts\/?)?([a-z-]*)/) || [])[1] || '', p = D_BY[key], part = PARTS[key], view = p ? 'club' : 'home', first = lastView === null;
+  if (lastView === 'home') homeScroll = window.scrollY;
+  const same = view === 'home' && lastView === 'home';
+  document.body.dataset.view = view;
+  if (p) renderPlayer(p); else if (!same) renderHome();
+  document.querySelectorAll('a.drow').forEach(a => { if (p && a.dataset.d === p.id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.title = p ? `${p.n} | Who Owns Darts` : 'Who Owns Darts: world ranking, prize money and results';
+  const fromClub = lastView === 'club';
+  lastView = view;
+  fitDisplay();
+  if (part) {
+    history.replaceState(null, '', '#/');   // so the same menu link works again
+    if (key === 'ranking' && !isPhone()) { window.scrollTo(0, 0); $('#side').scrollTop = 0; } else $(PARTS[key]).scrollIntoView();
+  } else window.scrollTo(0, fromClub && view === 'home' && isPhone() ? homeScroll : 0);
+  if (!first && !same && window.goatcounter && typeof window.goatcounter.count === 'function') {
+    try { window.goatcounter.count({ path: 'whoownsdarts.com/' + (p ? p.id : ''), title: document.title }); } catch (e) {}
+  }
+  refreshDarts();
+  requestAnimationFrame(drawCredits);
+}
+
+/* ======================= Opt-in domain lock ======================= */
+function locked() {
+  if (!LOCK_HOST) return false;
+  const h = location.hostname;
+  if (location.protocol === 'file:' || h === 'localhost' || h === '127.0.0.1' || h === '') return false;
+  return h !== LOCK_HOST && h !== 'www.' + LOCK_HOST;
+}
+
+/* ======================= Start ======================= */
+if (locked()) {
+  document.body.innerHTML = `<div class="lock"><div><p class="display">Who owns darts</p><p>This is an unofficial copy. ${HOME_URL ? `See the real one at <a href="${esc(HOME_URL)}">${esc(HOME_URL)}</a>.` : ''}</p></div></div>`;
+  return;
+}
+drawBoard();
+renderSide();
+window.addEventListener('hashchange', route);
+let rz; window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { fitDisplay(); drawCredits(); }, 120); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitDisplay);
+route();
+setInterval(refreshDarts, 60e3);
+document.addEventListener('visibilitychange', refreshDarts);
+})();
+
+</script>
+</body>
+</html>
